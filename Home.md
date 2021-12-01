@@ -24,9 +24,9 @@ Permitir realizar un CRUD de las familias de artículos.
 ![](https://github.com/miw-upm/betca-tpv/blob/main/docs/family-crud.png)
 
 ## `story: Article Family View`
-> **Autor: Andrea Álvarez Mariño**   
-> **GitHub: [@aamarinho](https://github.com/aamarinho)**   
-> **User on commit: `aamarinho`**
+> **Autor:**   
+> **GitHub:**   
+> **User on commit: ` `**
 
 Permitir la búsqueda de productos mediante agrupaciones jerárquicas. Un artículo puede pertenecer a varias familias. Aquí se utiliza el **patrón Composite**. El modelo de entidades ya está resuelto en BD con un conjunto de datos para probar.
 - [ ] Cuando se pulsa el botón de agrupaciones (es un triangulo, cuadrado y circulo juntos) en la página del carrito de la compra, se muestra un dialogo con el contenido de `root`, que es el primer nivel.
@@ -37,21 +37,21 @@ Permitir la búsqueda de productos mediante agrupaciones jerárquicas. Un artíc
 ![](https://github.com/miw-upm/betca-tpv/blob/main/docs/family-view.png)
 
 ## `story: Budgets`
-> **Autor: yicheng**   
-> **GitHub: [@yicheng-Pan](https://github.com/yicheng-Pan)**   
-> **User on commit: `yicheng`**
+> **Autor:**   
+> **GitHub:**   
+> **User on commit: ` `**
 
 Gestionar los presupuestos. Es similar a un ticket, pero sin la gestión de pago.
 ```typescript
-interface Budget {id:string; creationDate:date; shoppings:Shopping[];}
+Model Budget {reference:String; creationDate:LocalDate; shoppings:Shopping[];}
 ```
 - [ ] Una vez relleno un carro de la compra, si se pulsa **Budge** se genera el presupuesto con código QR de la referencia.
-- [ ] Se permite rellenar un carro de la compra desde un presupuesto, la búsqueda es de tipo like, si la respuestas son varios, muestra un dialogo para que se elija entre las encontrados.
+- [ ] Se permite rellenar un carro de la compra desde un presupuesto, si el precio hubiese cambiado, se le aplica el descuento necesario. La búsqueda es de tipo __like__, si la respuestas son varios, muestra un dialogo para que se elija entre las encontrados. Tienen una caducidad de un mes.
 
 ## `story: Cashier`
-> **Autor: Daniel Gallardo Sáez**   
-> **GitHub: [@Crowded1984](https://github.com/Crowded1984)**   
-> **User on commit: `Daniel Gallardo`**
+> **Autor:**   
+> **GitHub:**   
+> **User on commit: ` `**
 
 Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Permitir procesar los cierres de caja.
 - [ ] Si se pulsa en el menú de administración **Cash Movement**, abre un dialogo para realizar un movimiento de efectivo de caja. En el proceso de cierre de caja, existe el botón **Cash movement** que lanza el mismo dialogo. Solo se permite si la caja está abierta.
@@ -60,28 +60,28 @@ Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Per
 - [ ] Después de buscar, muestra al principio de la página, los totales.
 
 ## `story: Complaints`
-> **Autor: Irene Vega Lago**   
-> **GitHub: [@ivlago](https://github.com/ivlago)**   
-> **User on commit: `ivlago`**
+> **Autor:**   
+> **GitHub:**   
+> **User on commit: ` `**
 
 Quejas de productos comprados. Son quejas por productos que no son satisfactorios, porque no cumplen las espectativas.
 ```typescript
-interface Complaint{id:string; registrationDate:date; mobile: number; barcode: string; description: string, state: OpenedClosed; reply: string;}
+Model Complaint{reference:String; registrationDate:LocalDate; mobile:String; barcode:String; description:String, state:Opened|Closed; reply:String;}
 ```
 - [ ] El cliente, una vez logeado, puede poner una reclamación.
-- [ ] El cliente puede ver sus quejas, y puede actualizar la descripción. Tambien puede eliminarla si se arrepiente.
+- [ ] El cliente puede ver sus quejas, y puede actualizar la descripción. También puede eliminarla si se arrepiente.
 - [ ] El empleado (MANAGER), puede establecer la respuesta y se evoluciona a cerrado. En este caso, el cliente, ya no la puede eliminar.
 
 
 ## `story: Credit Line`
-> **Autor: Pablo Guijarro Marco**   
-> **GitHub: [@PabloGuijarroMarco](https://github.com/PabloGuijarroMarco)**   
-> **User on commit: `PabloGuijarroMarco`**
+> **Autor:**   
+> **GitHub:**   
+> **User on commit: ` `**
 
 Gestionar una línea de crédito de clientes especiales.
 ```typescript
-interface Credit{reference:string; users:User; sales:CreditSale[] }
-interface CreditSale{ticket:Ticket, payed:boolean}
+Model Credit{user:User; creationDate:LocalDate; sales:CreditSale[] }
+Model CreditSale{ticket:Ticket, payed:Boolean}
 ```
 - [ ] En el menú de administración, crear una línea de crédito para un usuario.
 - [ ] En el proceso de pago de un ticket, ampliarlo para que se pueda pueda pagar con una línea de crédito. En este caso, el cash es 0, y no habrá ingresos en caja, pero se añade a la lista del cliente con el estado de no pagado.
