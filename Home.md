@@ -95,7 +95,7 @@ Model CreditSale{ticket:Ticket, payed:Boolean}
 
 Gestionar el descuento de los clientes especiales, tienen descuento en todas sus compras siempre que sean superiores a una cantidad.
 ```typescript
-Model CustomerDiscount {user:User; note:string; registrationDate:date; discount:number; minimmumPurchase:number; }
+Model CustomerDiscount {user:User; note:String; registrationDate:LocalDate; discount:Integer; minimmumPurchase:Integer; }
 ```
 - [ ] En la pantalla del carrito de la compra, se debe poder aplicar el descuento a un cliente especial, a través de su móvil.
 - [ ] Permitir CRUD sobre los descuentos de clientes.
@@ -105,9 +105,9 @@ Model CustomerDiscount {user:User; note:string; registrationDate:date; discount:
 > **GitHub: [@???](https://github.com/???)**   
 > **User on commit: `???`**
 
-Gestionar los puntos de clientes. En función de la compra del usuario (de la cantidad) se darán una serie de puntos. Se almacena la fecha de la última vez que se añadieron puntos. Si durante un año, no se realizan compras, se pierden los puntos. Cuando se leen los puntos o se modifican, es un buen momento para comprobar su validez, pero eisten otras opciones. Los puntos equivalen a dinero que se puede descontar en una compra, pero no puede superar al 50% del valor de la compra y hay un mínimo de puntos para canjear.
+Gestionar los puntos de clientes. En función de la compra del usuario (de la cantidad) se darán una serie de puntos. Se almacena la fecha de la última vez que se añadieron puntos. Si durante un año, no se realizan compras, se pierden los puntos. Cuando se leen los puntos o se modifican, es un buen momento para comprobar su validez, pero existen otras opciones. Los puntos equivalen a dinero que se puede descontar en una compra, pero no puede superar al 50% del valor de la compra y hay un mínimo de puntos para canjear.
 ```typescript
-interface CustomerPoints{value:number; lastDate:date; user:User;}
+Model CustomerPoints{user:User; value:Integer; lastDate:LocalDate; }
 ```
 - [ ] En el carrito de la compra, se permite el consumo de puntos de un usuario.
 - [ ] Cuando se realiza una compra, si el ticket tiene asociado un usuario, añadir los puntos.
@@ -121,7 +121,7 @@ interface CustomerPoints{value:number; lastDate:date; user:User;}
 
 Gestión de votaciones con comentarios de los productos comprados, con valores 1..5, utilizando algún elemento visual, por ejemplo estrellas. Esta funcionalidad se encuentra en la página de Home.
 ```typescript
-interface Review{user:User; article:Article; stars:number; opinion: string}
+Model Review{user:User; article:Article; stars:Integer; opinion:String}
 ```
 - [ ] El usuario puede ver sus productos comprados, y valorar cada uno de ellos con un voto (stars) (1..5) y un comentario.
 - [ ] El usuario puede cambiar sus valoraciones.
