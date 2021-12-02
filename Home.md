@@ -43,7 +43,7 @@ Permitir la búsqueda de productos mediante agrupaciones jerárquicas. Un artíc
 
 Gestionar los presupuestos. Es similar a un ticket, pero sin la gestión de pago.
 ```typescript
-Model Budget {reference:String; creationDate:LocalDate; shoppings:Shopping[];}
+class Budget {reference:String; creationDate:LocalDate; shoppings:Shopping[];}
 ```
 - [ ] Una vez relleno un carro de la compra, si se pulsa **Budge** se genera el presupuesto con código QR de la referencia.
 - [ ] Se permite rellenar un carro de la compra desde un presupuesto, si el precio hubiese cambiado, se le aplica el descuento necesario. La búsqueda es de tipo __like__, si la respuestas son varios, muestra un dialogo para que se elija entre las encontrados. Tienen una caducidad de un mes.
@@ -80,7 +80,7 @@ Model Complaint{reference:String; registrationDate:LocalDate; mobile:String; bar
 
 Gestionar una línea de crédito de clientes especiales.
 ```typescript
-Model Credit{user:User; creationDate:LocalDate; sales:CreditSale[] }
+class Credit{user:User; creationDate:LocalDate; sales:CreditSale[] }
 Model CreditSale{ticket:Ticket, payed:Boolean}
 ```
 - [ ] En el menú de administración, crear una línea de crédito para un usuario.
@@ -95,7 +95,7 @@ Model CreditSale{ticket:Ticket, payed:Boolean}
 
 Gestionar el descuento de los clientes especiales, tienen descuento en todas sus compras siempre que sean superiores a una cantidad.
 ```typescript
-Model CustomerDiscount {user:User; note:String; registrationDate:LocalDate; discount:Integer; minimmumPurchase:Integer; }
+class CustomerDiscount {user:User; note:String; registrationDate:LocalDate; discount:Integer; minimmumPurchase:Integer; }
 ```
 - [ ] En la pantalla del carrito de la compra, se debe poder aplicar el descuento a un cliente especial, a través de su móvil.
 - [ ] Permitir CRUD sobre los descuentos de clientes.
@@ -107,7 +107,7 @@ Model CustomerDiscount {user:User; note:String; registrationDate:LocalDate; disc
 
 Gestionar los puntos de clientes. En función de la compra del usuario (de la cantidad) se darán una serie de puntos. Se almacena la fecha de la última vez que se añadieron puntos. Si durante un año, no se realizan compras, se pierden los puntos. Cuando se leen los puntos o se modifican, es un buen momento para comprobar su validez, pero existen otras opciones. Los puntos equivalen a dinero que se puede descontar en una compra, pero no puede superar al 50% del valor de la compra y hay un mínimo de puntos para canjear.
 ```typescript
-Model CustomerPoints{user:User; value:Integer; lastDate:LocalDate; }
+class CustomerPoints{user:User; value:Integer; lastDate:LocalDate; }
 ```
 - [ ] En el carrito de la compra, se permite el consumo de puntos de un usuario.
 - [ ] Cuando se realiza una compra, si el ticket tiene asociado un usuario, añadir los puntos.
@@ -121,7 +121,7 @@ Model CustomerPoints{user:User; value:Integer; lastDate:LocalDate; }
 
 Gestión de votaciones con comentarios de los productos comprados, con valores 1..5, utilizando algún elemento visual, por ejemplo estrellas. Esta funcionalidad se encuentra en la página de Home, está programado en Python.
 ```typescript
-Model Review{user:User; article:Article; stars:Integer; opinion:String}
+class Review{user:User; article:Article; stars:Integer; opinion:String}
 ```
 - [ ] El usuario puede ver sus productos comprados, y valorar cada uno de ellos con un voto (stars) (1..5) y un comentario.
 - [ ] El usuario puede cambiar sus valoraciones.
@@ -154,7 +154,7 @@ class Rgpd{user:User, type:RgpdType, agreement:byte[]}
 
 Es un documento que referencia a un ticket con una `reference` no predecible. Se puede añadir un mensaje personalizado. La `reference` se imprime con el código QR
 ```typescript
-interface GiftTicket {reference:String; message:String; ticket:Ticket;}
+class GiftTicket {reference:String; message:String; ticket:Ticket;}
 ```
 - [ ] En el proceso de Check-out se puede activar y se imprime aparte, debe aparecer los datos básicos de la empresa y la fecha de caducidad.
 - [ ] Debe ser posible localizar un ticket a partir del ticket-regalo, en el CRUD tickets.
@@ -165,12 +165,13 @@ interface GiftTicket {reference:String; message:String; ticket:Ticket;}
 > **User on commit: `???`**
 
 Conectar con GitHUb para la publicación de un issue por problemas con la aplicación.
-- [x] En el menú de administración, **Publish a Issue**, saca un formulario para rellenar y publicar un Error/Mejora de la aplicación como un `issue`, en el repositorio betca-tpv. Debería tener `title`, `body` con el conenido del issue, `label` (bug, enhancement).
-- [x] En el menú de administración, te permite leer los issues (bug, enhancement), indicando si esta asignado, si esta abierto/cerrado, el hito asociado estimado y la fecha de creación, además de los datos enviados.
+- [ ] En el menú de administración, **Publish a Issue**, saca un formulario para rellenar y publicar un Error/Mejora de la aplicación como un `issue`, en el repositorio betca-tpv. Debería tener `title`, `body` con el conenido del issue, `label` (bug o enhancement).
+- [ ] En el menú de administración, te permite leer los issues (bug, enhancement), indicando si esta asignado, si esta abierto/cerrado, el hito asociado estimado y la fecha de creación, además de los datos enviados.
 - [ ] Cuando se ejecutan los test, se utilizan mooks, y no se envía a GitHub, y no pueden fallar aunque no se tenga la variable de entorno GITHUB_SECRET definida.
 
 Para mas información: https://docs.github.com/en/free-pro-team@latest/rest/reference/issues#create-an-issue.
-Para la autenticación se realiza mediante Basic Auth, con usuario:'miw-upm' y clave '${GITHUB_SECRET}'. La api-key se debe solicitar al profesor y tenerla siempre oculta mediante variable de entorno. Si se utiliza ejecución en el perfil `dev` y no existe la variable de entorno, debe lanzar una excepción indicando el problema.
+
+Para la autenticación se realiza mediante Basic Auth, con usuario:'miw-upm' y clave '${GITHUB_SECRET}'. La api-key se debe solicitar al profesor y tenerla siempre oculta mediante variable de entorno. Se consigue en la ruta: `Perfil de cunta >> Settings > Developer settings > Personal access tokens` Si se utiliza en ejecución local, y no existe la variable de entorno, debe lanzar una excepción indicando el problema.
 
 ## `story: Invoices`
 > **Autor: ???**   
@@ -180,7 +181,7 @@ Para la autenticación se realiza mediante Basic Auth, con usuario:'miw-upm' y c
 Implementar la creación de facturas. Deberá tener los datos completos del usuario (DNI, nombre completo y dirección completa). Cuando se cree una factura se debe calcular **baseTax** & **tax**. Un ticket puede tener solo una factura positiva y varias negativas. Tener en cuenta que cada artículo puede tener un Tax diferente. El precio de los artículos es con Tax incluido.
 Por cada articulo, se calcula: **baseTax=retailPrice/(1+Tax/100)** & **taxValue=retailPrice-baseTax**, se suma todo y en la factura se pone los totales.
 ```typescript
-interface GiftTicket {number:number; creationDate:date; baseTax:number; taxValue:number; user: User; ticket: Ticket;}
+class GiftTicket {identity:Integer; creationDate:date; baseTax:BigDecimal; taxValue:BigDecimal; user: User; ticket: Ticket;}
 ```
 - [ ] Implementar la creación de facturas a partir de un ticket, en el proceso de creación del ticket.
 - [ ] En el menú de administración, **invoices**, se enlaza a la gestión de facturas
@@ -188,7 +189,7 @@ interface GiftTicket {number:number; creationDate:date; baseTax:number; taxValue
 - [ ] Permitir la creación de facturas a partir de un ticket, se debe asegurar que no tiene factura previa creada.
 - [ ] Permitir la reimpresión de facturas existentes.
 - [ ] Se puede modificar una factura, pero sólo los datos del usuario.
-- [ ] en el servicio de facturas, se podrá crear una factura negativa a partir de una devolución. Se debe sincronizar con la práctica de `Ticket`.
+- [ ] En el servicio de facturas, se podrá crear una factura negativa a partir de una devolución. Se debe sincronizar con la práctica de `Ticket`.
 
 ## `story: Messengers`
 > **Autor: ???**   
