@@ -36,6 +36,17 @@ Permitir la búsqueda de productos mediante agrupaciones jerárquicas. Un artíc
 
 ![](https://github.com/miw-upm/betca-tpv/blob/main/docs/family-view.png)
 
+## `story: Article Size Family Creation`
+> **Autor: ???**   
+> **GitHub: [@???](https://github.com/???)**   
+> **User on commit: `???`**
+
+Permitir realizar una creación rápida de familias de tallas de artículos de un solo proveedor, incluyendo la creación de artículos con asignación automática de código, 840000000000x y hasta el 840000099999x (EAN13), Habrá que consultar la BD y controlar su valor. Las tallas podrían ser 0..60, se podrá configurar la distancia entre tallas, o "XXS", "XS", "S", "M", "L", "XL", "XXL", "XXXL", "Especial".
+- [ ] En el menú de administración, al pulsar **Articles Sizes Family Creator**, muestra un dialogo para la creación.
+- [ ] Una vez rellenado se crea la familia de tallas.
+
+![](https://github.com/miw-upm/betca-tpv/blob/main/docs/family-creator.png)
+
 ## `story: Budgets`
 > **Autor: ???**   
 > **GitHub: [@???](https://github.com/???)**   
@@ -198,7 +209,7 @@ class GiftTicket {identity:Integer; creationDate:date; baseTax:BigDecimal; taxVa
 
 Crear notas internas entre vendedores.
 ```typescript
-interface Message{fromUser:User; toUser:User; subject:string; text:string;}
+class Message{fromUser:User; toUser:User; subject:String; text:String;}
 ```
 - [ ] Cuando se realiza el login, si existe mensaje pendiente, se muestra con un dialogo emergente.
 - [ ] En el menú de administración, Se puede crear un mensaje nuevo.
@@ -211,23 +222,23 @@ interface Message{fromUser:User; toUser:User; subject:string; text:string;}
 
 Gestión de noticias en la pantalla principal
 - [ ] En el menú segundario, `adviser` si se elige `New` aparecen los productos nuevos, se presenta en tipo carrusel. Este se ejecuta de forma automática al cargar la página. Se considera nuevo si su fecha de creación esta entre los X días anteriores.
-- [ ] En el menú segundario, `adviser` si se elige `Popular` aparecen los productos más populares, se presenta en tipo carrusel. Los más populares son aquellos con mejores votaciones, pero esto se debe calcular en la historia `Reviews`, en esta historia simplemente se realiza un método mock de devuelve una lista fija de artículos.
-- [ ] En el menú segundario, `Top 5` aparecen los productos mas vendidos, en la última semana. Se deben mirar los tickets para calcular dicho valor
+- [ ] En el menú segundario, `adviser` si se elige `Popular` aparecen los productos más populares, se presenta en tipo carrusel. Los más populares son aquellos con mejores votaciones, pero esto se debe calcular en la historia `Reviews`, en esta historia, si no esta realizado el servicio, simplemente se realiza un método mock de devuelve una lista fija de artículos.
+- [ ] En el menú segundario, `Top 5` aparecen los productos mas vendidos, en la última semana. Se deben mirar los tickets para calcular dicho valor.
 
 ## `story: Offers`
 > **Autor: ???**   
 > **GitHub: [@???](https://github.com/???)**   
 > **User on commit: `???`**
 
-Una oferta es un conjunto de artículos donde se aplica un descuento (%) igual para todos los artículos. Se identifican por **reference**, que debe ser de tipo UUID.
+Una oferta es un conjunto de artículos donde se aplica un descuento (%) igual para todos los artículos. Se identifican por `reference`, que debe ser de tipo UUID.
 
 ```typescript
-interface Offer {reference:string; description:string; creationDate:date; expiryDate:date; discount:number; articles: Article;}
+class Offer {reference:String; description:String; creationDate:LocalDate; expiryDate:LocalDate; discount:Integer; articles: Article;}
 ```
 - [ ] En el menu de administración, **offers**, enlazar con el CRUD ofertas.
 - [ ] En la pantalla del carrito de la compra, si se escribe la referencia de la oferta, revisa el carrito de la compra y se lo aplica a los artículos que la tienen.
-- [ ] Se permite imprimir, código QR de la URL, con la referencia de la oferta, descripción, fecha caducidad.
-- [ ] Se permite conocer los detalles completos a través de la URL: http://localhost:4200/home/offers/WNX5uTC5SIeC60M6noyhWg
+- [ ] Se permite imprimir con código QR de la URL, con la referencia de la oferta, descripción, fecha caducidad.
+- [ ] Se permite conocer los detalles completos a través de la URL, en entorno `dev`, http://localhost:4200/home/offers/WNX5uTC5SIeC60M6noyhWg. Esta URL debe ser pública.
 
 ## `story: Online Orders`
 > **Autor: ???**   
@@ -236,7 +247,7 @@ interface Offer {reference:string; description:string; creationDate:date; expiry
 
 Gestionar la compra realizada directamente por nuestros clientes en la Web.
 ```typescript
-interface OnlineOrder {reference:string; state:OnlineOrderState; deliveryDate:date; ticket:Ticket;}
+class OnlineOrder {reference:String; state:OnlineOrderState; deliveryDate:LocalDate; ticket:Ticket;}
 enum OnlineOrderState{PREPARING, SENT, DELIVERED}
 ```
 - [ ] Realizar la cesta de la compra. Al final se utiliza el recurso Ticket para crear primero un ticket, con todos sus productos a no entregados, y luego se crea el pedido. El pago es contra rembolso.
@@ -253,7 +264,7 @@ enum OnlineOrderState{PREPARING, SENT, DELIVERED}
 Gestionar las facturas de los proveedores.
 
 ```typescript
-interface ProviderInvoice{number:number; creationDate:date; baseTax:number; taxValue:number; provider:Provider; orderId:string}
+class ProviderInvoice{identity:Integer; creationDate:LocalDate; baseTax:BigDecimal; taxValue:BigDecimal; provider:Provider; order:Order}
 ```
 - [ ] En el menú de administración, **Provider Invoice**, realizar el CRUD.
 - [ ] Dado un trimestre del año, devuelve el total de baseTax & taxValue.
@@ -265,8 +276,8 @@ interface ProviderInvoice{number:number; creationDate:date; baseTax:number; taxV
 
 Gestión de pedidos. Se organizarán por proveedor, es decir, un pedido solo puede tener productos de un proveedor. Deberá tener una lista de artículos con una cantidad pedida. Un pedido sin cerrar se podrá eliminar. Se permite modificar la cantidad pedida, antes de cerrar el pedido. Se podrá cerrar un pedido, poniendo la cantidad que realmente llego a tienda. Un vez cerrado no se puede modificar ni eliminar.
 ```typescript
-interface Order{reference:string, description:string, providerCompany:string, openingDate:date, closingDate:date, orderLines:OrdenLine[]}
-interface OrderLine{articleBarcode:string, requiredAmount:number, finalAmount:number}
+class Order{reference:String, description:String, provider:String, openingDate:LocalDate, closingDate:LocalDate, orderLines:OrdenLine[]}
+class OrderLine{article:Article, requiredAmount:Integer, finalAmount:Integer}
 ```
 - [ ] Realizar el CRUD con las limitaciones expuestas.
 - [ ] Permitir crear un pedido a partir de algún pedido anterior.
@@ -289,23 +300,14 @@ Gestión de devoluciones de pedidos on-line
 
 Asociar los tickets a los vendedores.
 ```typescript
-interface Salesperson{salesperson:User; ticket:Ticket}
+class Salesperson{salesperson:User; ticket:Ticket}
 ```
 - [ ] En el proceso de creación de tickets, **check-out**, asociar al ticket el vendedor. Debe aparecer en la impresión del ticket el nombre del vendedor, dentro del campo **note** del ticket.
 - [ ] En el menú de administración, **Salespeople**, se pueden realizar buscas varias.
 - [ ] Dado un vendedor y un rango de fechas, ver sus ventas por días, especificando: tickets, artículos y valor final.
-- [ ] Dado un mes o el mes en curso, ver las ventas de cada vendedor en el mes indicado, en orden descendiente por valor final vendido.
+- [ ] Dado un mes o el mes en curso, ver las ventas de cada vendedor en el mes indicado, en orden descendiente por valor final vendido o cantidad de artículos vendidos.
 
-## `story: Size Family Creation`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
-> **User on commit: `???`**
 
-Permitir realizar una creación rápida de familias de tallas de artículos de un solo proveedor, incluyendo la creación de artículos con asignación automática de código, 840000000000x y hasta el 840000099999x (EAN13), Habrá que consultar la BD y controlar su valor. Las tallas podrían ser 0..60, se podrá configurar la distancia entre tallas, o "XXS", "XS", "S", "M", "L", "XL", "XXL", "XXXL", "Especial".
-- [ ] En el menú de administración, al pulsar **Articles Sizes Family Creator**, muestra un dialogo para la creación.
-- [ ] Una vez rellenado se crea la familia de tallas.
-
-![](https://github.com/miw-upm/betca-tpv/blob/main/docs/family-creator.png)
 
 ## `story: Slack Webhook`
 > **Autor: ???**   
