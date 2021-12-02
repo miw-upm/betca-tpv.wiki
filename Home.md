@@ -37,7 +37,7 @@ Permitir la búsqueda de productos mediante agrupaciones jerárquicas. Un artíc
 ![](https://github.com/miw-upm/betca-tpv/blob/main/docs/family-view.png)
 
 ## `story: Article Size Family Creation`
-> **Autor: ???**   
+> **Autor: Hao Liu**   
 > **GitHub: [@???](https://github.com/???)**   
 > **User on commit: `???`**
 
@@ -241,7 +241,7 @@ class Offer {reference:String; description:String; creationDate:LocalDate; expir
 - [ ] Se permite conocer los detalles completos a través de la URL, en entorno `dev`, http://localhost:4200/home/offers/WNX5uTC5SIeC60M6noyhWg. Esta URL debe ser pública.
 
 ## `story: Online Orders`
-> **Autor: ???**   
+> **Autor: Wang Zhengrong**   
 > **GitHub: [@???](https://github.com/???)**   
 > **User on commit: `???`**
 
@@ -440,7 +440,7 @@ Gestionar la cuenta de los clientes, con auto registro y recuperación de contra
 - [ ] Permitir la creación y actualización de usuarios, incluido el rol, cumpliendo una lógica de autorizaciones. Un `admin` puede todo. Un `manager` puede modificar `manager`, `operator` y `customer`. Un `operator` no puede alterar roles pero si activación de `customer`.
 
 ## `story: VAT Management`
-> **Autor: ???**   
+> **Autor: Xuran Liu**   
 > **GitHub: [@???](https://github.com/???)**   
 > **User on commit: `???`**
 
