@@ -307,8 +307,6 @@ class Salesperson{salesperson:User; ticket:Ticket}
 - [ ] Dado un vendedor y un rango de fechas, ver sus ventas por días, especificando: tickets, artículos y valor final.
 - [ ] Dado un mes o el mes en curso, ver las ventas de cada vendedor en el mes indicado, en orden descendiente por valor final vendido o cantidad de artículos vendidos.
 
-
-
 ## `story: Slack Webhook`
 > **Autor: ???**   
 > **GitHub: [@???](https://github.com/???)**   
@@ -321,12 +319,11 @@ Conectar con Slack para la publicación de mensajes.
 
 Para mas información: https://api.slack.com/messaging/webhooks. Habrá que realizar la publicación con formato (https://api.slack.com/reference/surfaces/formatting) y diseño (https://api.slack.com/messaging/composing/layouts).
 
-Para la autenticación, Slack funciona mediante api-key en la url de la petición, se debe mantener oculta mediante variable de entorno: ${SLACK_URI}. La URL se debe solicitar al profesor y tenerla siempre oculta. Si se utiliza ejecución en el perfil `dev` y no existe la variable de entorno, debe lanzar una excepción indicando el problema.
+Para la autenticación, Slack funciona mediante api-key en la url de la petición, se debe mantener oculta mediante variable de entorno: ${SLACK_URI}. La URL se debe solicitar al profesor y tenerla siempre oculta. Si se utiliza ejecución en el perfil `dev` y si no existe la variable de entorno, debe lanzar una excepción indicando el problema.
 
 Mostramos abajo un ejemplo sencillo, metiendo en el cuerpo el mensaje.
+`POST https://hooks.slack.com/services/T00000000/B00000000/XXXXXXXXXXXXXXXXXXXXXXXX`
 ```json
-POST https://hooks.slack.com/services/T00000000/B00000000/XXXXXXXXXXXXXXXXXXXXXXXX
-Content-type: application/json
 {
     "text": "Hello, world."
 }
@@ -339,7 +336,7 @@ Content-type: application/json
 
 Gestionar vendedores (operator & Manager). Gestiona la ficha de entrada y salida por día. Tiene que ser automático con el login-logout, pero se debe tener en cuenta que puede haber varios login-logout al día, pero sólo se almacena el primer login y el último logout.
 ```typescript
-interface Staff{login:date; logout:date; user:User;}
+class Staff{ user:User; login:LocalDate; logout:LocalDateate;}
 ```
 - [ ] Dado un empleado y un rango de días, listar las horas trabajadas de cada día.
 - [ ] Dado un empleado y un rango de meses, listar las horas trabajadas de cada mes.
@@ -352,8 +349,8 @@ interface Staff{login:date; logout:date; user:User;}
 
 Establecer valores mínimos (con nivel WARNING y CRITICAL) de un conjunto de artículos. Los warning-critical específicos predominan respecto a los genéricos.
 ```typescript
-interface StockAlarm{name:string; description:string; warning:number; critical:number; stockAlarmLines:StockAlarmLine[];}
-interface StockAlarmLine{barcode:string; warning:number; critical:number;}
+class StockAlarm{name:String; description:String; warning:Integer; critical:Integer; stockAlarmLines:StockAlarmLine[];}
+class StockAlarmLine{Article:Article; warning:number; critical:number;}
 ```
 - [ ] Realizar el CRUD. Al trabajar con alarmas, siempre se debe mostrar el stock actual de cada artículo
 - [ ] Realizar una consulta de artículos que se encuentran en **WARNING** o **CRITICAL**
@@ -365,8 +362,8 @@ interface StockAlarmLine{barcode:string; warning:number; critical:number;}
 
 Auditar el stock existente, en un momento dado. Cuando se abre una auditoría, se crea con la lista de todos los artículos. Poco a poco, se va mirando artículo a artículo el stock existente y si coincide con el teórico. Cuando se cierra deben quedar los artículos no auditados y la lista de artículo con su cantidad, que han tenido perdidas, y con el valor monetario de la perdida total. Una vez cerrado ya no se puede alterar.
 ```typescript
-interface StockAudit {creationDate:date; closeDate:date; barcodesWithouAudit:string[]; lossValue:number; losses:ArticleLoss[];}
-interface ArticleLoss {barcode:string; amount:number;}
+class StockAudit {creationDate:LocalDate; closeDate:LocalDate; articlesWithouAudit:Article[]; lossValue:number; losses:ArticleLoss[];}
+class ArticleLoss {barcode:string; amount:number;}
 ```
 - [ ] En la administración, **Stock Audit**, realizar la gestión de la auditoría.
 - [ ] Realizar el CRUD, pero update solo antes de cerrar la auditoria.
@@ -389,7 +386,7 @@ Ayudar a gestionar el stock.  Permite realizar búsquedas variadas.
 
 Agrupar artículos. Una etiqueta, se referencia por un nombre.
 ```typescript
-interface Tag {name:string; group:string; description:string, articles:Article[];}
+class Tag {name:String; group:String; description:String, articles:Article[];}
 ```
 - [ ] En el menú de administración, permitir la creación, lectura, modificación y borrado de etiquetas (CRUD).
 - [ ] Dar funcionalidad al menú `Adviser` de la página `Home` listando un conjunto de artículos asociados a la etiqueta. Permitir añadir a la cesta de la compra el artículo (**ShoppingBasketService**).
@@ -410,7 +407,7 @@ Asistencia técnica vía chat
 > **GitHub: [@???](https://github.com/???)**   
 > **User on commit: `???`**
 
-facilitar la lectura y modificación de tickets, permitiendo sólo la reducción de la cantidad y el estado. Si se tiene que devolver dinero se llamara a: **SharedVoucherService::printVoucher** para la impresión de uno. Cuando un producto pase a estado de commited, se debe cobrar el dinero que falta.
+Facilitar la lectura y modificación de tickets, permitiendo sólo la reducción de la cantidad y el estado. Si se tiene que devolver dinero se llamara a: **SharedVoucherService::printVoucher** para la impresión de uno. Cuando un producto pase a estado de commited, se debe cobrar el dinero que falta.
 - [ ] En el menú de administración, al pulsar **Tickets**, cambia la vista para su gestión.
 - [ ] Se realizará una búsqueda por `id` de ticket o `reference` o `mobile`, pero utilizando la función like y un sola caja de entrada.
 - [ ] Se puede realizar modificaciones de ticket solo con la caja abierta.
@@ -457,7 +454,7 @@ Gestionar el Tax trimestral: A partir de un trimestre introducido por el usuario
 
 Gestionar los vales. En la tienda no se devuelve dinero, se dan vales. Su referencia debe ser tipo UUID
 ```typescript
-interface Voucher{reference:string; value:number; creationDate:date; dateOfUse:date;}
+class Voucher{reference:String; value:BigDecimal; creationDate:LocalDate; dateOfUse:LocalDate; user:User}
 ```
 - [ ] Realizar la creación y lectura. No se debe permitir el borrado ni cambiar su contenido.
 - [ ] Permitir la impresión de vales.
