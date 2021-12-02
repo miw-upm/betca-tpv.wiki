@@ -119,7 +119,7 @@ Model CustomerPoints{user:User; value:Integer; lastDate:LocalDate; }
 > **GitHub: [@???](https://github.com/???)**   
 > **User on commit: `???`**
 
-Gestión de votaciones con comentarios de los productos comprados, con valores 1..5, utilizando algún elemento visual, por ejemplo estrellas. Esta funcionalidad se encuentra en la página de Home.
+Gestión de votaciones con comentarios de los productos comprados, con valores 1..5, utilizando algún elemento visual, por ejemplo estrellas. Esta funcionalidad se encuentra en la página de Home, está programado en Python.
 ```typescript
 Model Review{user:User; article:Article; stars:Integer; opinion:String}
 ```
@@ -141,7 +141,7 @@ Ley de Protección de Datos. existen tres niveles:
 
 ```typescript
 enum RgpdType{BASIC,MEDIUM,AVANCE}
-interface Rgpd{type:RgpdType, agreement:byte[], user:User}
+class Rgpd{user:User, type:RgpdType, agreement:byte[]}
 ```
 - [ ] En el menú de administración, en **Data Protection Act**, dado un usuario, te informa si tiene aceptado el tratamiento de datos, y te deja bajarte el texto firmado.
 - [ ] Además, te permite imprimir un texto con los datos del usuario y el texto legal.
@@ -152,9 +152,9 @@ interface Rgpd{type:RgpdType, agreement:byte[], user:User}
 > **GitHub: [@???](https://github.com/???)**   
 > **User on commit: `???`**
 
-Es un documento que referencia a un ticket con una `id` no predecible. Se puede añadir un mensaje personalizado. La id se imprime con el código QR
+Es un documento que referencia a un ticket con una `reference` no predecible. Se puede añadir un mensaje personalizado. La `reference` se imprime con el código QR
 ```typescript
-interface GiftTicket {id:string; message:string; ticket:Ticket;}
+interface GiftTicket {reference:String; message:String; ticket:Ticket;}
 ```
 - [ ] En el proceso de Check-out se puede activar y se imprime aparte, debe aparecer los datos básicos de la empresa y la fecha de caducidad.
 - [ ] Debe ser posible localizar un ticket a partir del ticket-regalo, en el CRUD tickets.
