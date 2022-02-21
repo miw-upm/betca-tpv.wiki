@@ -449,7 +449,7 @@ Gestionar el Tax trimestral: A partir de un trimestre introducido por el usuario
 
 ## `story: Vouchers`
 > **Autor: Andrés Torrecillas**   
-> **GitHub: [@???](https://github.com/andresTorrecillas)**   
+> **GitHub: [@andresTorrecillas](https://github.com/andresTorrecillas)**   
 > **User on commit: `???`**
 
 Gestionar los vales. En la tienda no se devuelve dinero, se dan vales. Su referencia debe ser tipo UUID
