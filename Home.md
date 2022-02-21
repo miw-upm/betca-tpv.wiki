@@ -24,8 +24,8 @@ Permitir realizar un CRUD de las familias de artículos.
 ![](https://github.com/miw-upm/betca-tpv/blob/main/docs/family-crud.png)
 
 ## `story: Article Family View`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
+> **Autor: Mª Eugenia Martínez**   
+> **GitHub: [@mEugeniaMartinez](https://github.com/???)**   
 > **User on commit: `???`**
 
 Permitir la búsqueda de productos mediante agrupaciones jerárquicas. Un artículo puede pertenecer a varias familias. Aquí se utiliza el **patrón Composite**. El modelo de entidades ya está resuelto en BD con un conjunto de datos para probar.
