@@ -448,8 +448,8 @@ Gestionar el Tax trimestral: A partir de un trimestre introducido por el usuario
 - [ ] Se solicita un trimestre de un año, y devuelve: año, trimestre, baseTax(4):?, valueTax(4):?, baseTax(10):?, valueTax(10):?, baseTax(21):?, valueTax(21):?, totalBaseTax y totalValueTax.
 
 ## `story: Vouchers`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
+> **Autor: Andrés Torrecillas**   
+> **GitHub: [@???](https://github.com/andresTorrecillas)**   
 > **User on commit: `???`**
 
 Gestionar los vales. En la tienda no se devuelve dinero, se dan vales. Su referencia debe ser tipo UUID
