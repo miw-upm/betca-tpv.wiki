@@ -185,14 +185,14 @@ Para mas información: https://docs.github.com/en/free-pro-team@latest/rest/refe
 Para la autenticación se realiza mediante Basic Auth, con usuario:'miw-upm' y clave '${GITHUB_SECRET}'. La api-key se debe solicitar al profesor y tenerla siempre oculta mediante variable de entorno. Se consigue en la ruta: `Perfil de cunta >> Settings > Developer settings > Personal access tokens` Si se utiliza en ejecución local, y no existe la variable de entorno, debe lanzar una excepción indicando el problema.
 
 ## `story: Invoices`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
-> **User on commit: `???`**
+> **Autor: Marina Sayols**   
+> **GitHub: [@???](https://github.com/marinasayols)**   
+> **User on commit: `msayols`**
 
 Implementar la creación de facturas. Deberá tener los datos completos del usuario (DNI, nombre completo y dirección completa). Cuando se cree una factura se debe calcular **baseTax** & **tax**. Un ticket puede tener solo una factura positiva y varias negativas. Tener en cuenta que cada artículo puede tener un Tax diferente. El precio de los artículos es con Tax incluido.
 Por cada articulo, se calcula: **baseTax=retailPrice/(1+Tax/100)** & **taxValue=retailPrice-baseTax**, se suma todo y en la factura se pone los totales.
 ```typescript
-class GiftTicket {identity:Integer; creationDate:date; baseTax:BigDecimal; taxValue:BigDecimal; user: User; ticket: Ticket;}
+class Invoice {identity:Integer; creationDate:date; baseTax:BigDecimal; taxValue:BigDecimal; user: User; ticket: Ticket;}
 ```
 - [ ] Implementar la creación de facturas a partir de un ticket, en el proceso de creación del ticket.
 - [ ] En el menú de administración, **invoices**, se enlaza a la gestión de facturas
