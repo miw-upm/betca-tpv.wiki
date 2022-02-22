@@ -259,7 +259,7 @@ enum OnlineOrderState{PREPARING, SENT, DELIVERED}
 ## `story: Provider Invoices`
 > **Autor: Jano Martín   
 > **GitHub: [@JanoGit](https://github.com/JanoGit)**   
-> **User on commit: `???`**
+> **User on commit: `Jano Martín`
 
 Gestionar las facturas de los proveedores.
 
