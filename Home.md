@@ -308,9 +308,9 @@ class Salesperson{salesperson:User; ticket:Ticket}
 - [ ] Dado un mes o el mes en curso, ver las ventas de cada vendedor en el mes indicado, en orden descendiente por valor final vendido o cantidad de artículos vendidos.
 
 ## `story: Slack Webhook`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
-> **User on commit: `???`**
+> **Autor: Álvaro Tango Fernández   
+> **GitHub: [@tangotelli](https://github.com/tangotelli)**   
+> **User on commit: Alvaro Tango Fernandez**
 
 Conectar con Slack para la publicación de mensajes.
 - [ ] En el menú de administración, **Publish on Slack**, saca un formulario para rellenar y publicar en Slack, en el canal #betca-tpv. Debería tener nivel del mensaje (info, warning, critical), varios campos... El mensaje debiera tener aspecto gráfico del TPV, UPM con iconos o imágenes.
