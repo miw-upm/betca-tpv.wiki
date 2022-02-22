@@ -160,7 +160,7 @@ class Rgpd{user:User, type:RgpdType, agreement:byte[]}
 
 ## `story: Gift Tickets`
 > **Autor: María Vernia**   
-> **GitHub: [@???](https://github.com/Mariavernia)**   
+> **GitHub: [@Mariavernia](https://github.com/Mariavernia)**   
 > **User on commit: `???`**
 
 Es un documento que referencia a un ticket con una `reference` no predecible. Se puede añadir un mensaje personalizado. La `reference` se imprime con el código QR
