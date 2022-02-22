@@ -37,9 +37,9 @@ Permitir la búsqueda de productos mediante agrupaciones jerárquicas. Un artíc
 ![](https://github.com/miw-upm/betca-tpv/blob/main/docs/family-view.png)
 
 ## `story: Article Size Family Creation`
-> **Autor: Hao Liu**   
-> **GitHub: [@???](https://github.com/???)**   
-> **User on commit: `???`**
+> **Autor: Hao Li**   
+> **GitHub: [@lihao1214](https://github.com/lihao1214)**   
+> **User on commit: `lihao`**
 
 Permitir realizar una creación rápida de familias de tallas de artículos de un solo proveedor, incluyendo la creación de artículos con asignación automática de código, 840000000000x y hasta el 840000099999x (EAN13), Habrá que consultar la BD y controlar su valor. Las tallas podrían ser 0..60, se podrá configurar la distancia entre tallas, o "XXS", "XS", "S", "M", "L", "XL", "XXL", "XXXL", "Especial".
 - [ ] En el menú de administración, al pulsar **Articles Sizes Family Creator**, muestra un dialogo para la creación.
