@@ -308,7 +308,7 @@ class Salesperson{salesperson:User; ticket:Ticket}
 - [ ] Dado un mes o el mes en curso, ver las ventas de cada vendedor en el mes indicado, en orden descendiente por valor final vendido o cantidad de artículos vendidos.
 
 ## `story: Slack Webhook`
-> **Autor: Álvaro Tango Fernández   
+> **Autor: Álvaro Tango Fernández**   
 > **GitHub: [@tangotelli](https://github.com/tangotelli)**   
 > **User on commit: `Alvaro Tango Fernandez`**
 
