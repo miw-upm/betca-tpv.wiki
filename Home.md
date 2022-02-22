@@ -257,8 +257,8 @@ enum OnlineOrderState{PREPARING, SENT, DELIVERED}
 ![](https://github.com/miw-upm/betca-tpv/blob/main/docs/online-order.png)
 
 ## `story: Provider Invoices`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
+> **Autor: Jano Martín   
+> **GitHub: [@JanoGit](https://github.com/JanoGit)**   
 > **User on commit: `???`**
 
 Gestionar las facturas de los proveedores.
