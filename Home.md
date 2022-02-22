@@ -85,8 +85,8 @@ class Complaint{reference:String; registrationDate:LocalDate; mobile:String; bar
 
 
 ## `story: Credit Line`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
+> **Autor: Raúl Calderón Álvarez**   
+> **GitHub: [@raul99calderon](https://github.com/raul99calderon)**   
 > **User on commit: `???`**
 
 Gestionar una línea de crédito de clientes especiales.
