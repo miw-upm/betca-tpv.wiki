@@ -26,7 +26,7 @@ Permitir realizar un CRUD de las familias de artículos.
 ## `story: Article Family View`
 > **Autor: Mª Eugenia Martínez**   
 > **GitHub: [@mEugeniaMartinez](https://github.com/???)**   
-> **User on commit: `???`**
+> **User on commit: `Mariu`**
 
 Permitir la búsqueda de productos mediante agrupaciones jerárquicas. Un artículo puede pertenecer a varias familias. Aquí se utiliza el **patrón Composite**. El modelo de entidades ya está resuelto en BD con un conjunto de datos para probar.
 - [ ] Cuando se pulsa el botón de agrupaciones (es un triangulo, cuadrado y circulo juntos) en la página del carrito de la compra, se muestra un dialogo con el contenido de `root`, que es el primer nivel.
