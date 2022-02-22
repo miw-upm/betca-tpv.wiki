@@ -310,7 +310,7 @@ class Salesperson{salesperson:User; ticket:Ticket}
 ## `story: Slack Webhook`
 > **Autor: Álvaro Tango Fernández   
 > **GitHub: [@tangotelli](https://github.com/tangotelli)**   
-> **User on commit: Alvaro Tango Fernandez**
+> **User on commit: `Alvaro Tango Fernandez`**
 
 Conectar con Slack para la publicación de mensajes.
 - [ ] En el menú de administración, **Publish on Slack**, saca un formulario para rellenar y publicar en Slack, en el canal #betca-tpv. Debería tener nivel del mensaje (info, warning, critical), varios campos... El mensaje debiera tener aspecto gráfico del TPV, UPM con iconos o imágenes.
