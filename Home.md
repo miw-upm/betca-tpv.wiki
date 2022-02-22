@@ -242,8 +242,8 @@ class Offer {reference:String; description:String; creationDate:LocalDate; expir
 
 ## `story: Online Orders`
 > **Autor: Wang Zhengrong**   
-> **GitHub: [@???](https://github.com/???)**   
-> **User on commit: `???`**
+> **GitHub: [@Patricia403](https://github.com/Patricia403)**   
+> **User on commit: `zhengrongwang`**
 
 Gestionar la compra realizada directamente por nuestros clientes en la Web.
 ```typescript
