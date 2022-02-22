@@ -415,7 +415,7 @@ Facilitar la lectura y modificación de tickets, permitiendo sólo la reducción
 ## `story: Ticket Tracking`
 > **Autor: Wael Louati**   
 > **GitHub: [@wzzzzwwzw](https://github.com/wzzzzwwzw)**   
-> **User on commit: `Wael Louati`**
+> **User on commit: `wzzzzwwzw`**
 
 Facilitar el seguimiento de artículos por falta de stock de los clientes. Cuando se cree un ticket con una compra no entregada, se habilitará la referencia del ticket para que el cliente pueda acceder al ticket vía Internet para comprobar su estado. El usuario podrá escanear la referencia del ticket mediante un código QR, la cual referencia una URL en la que podrá seguir el estado de los artículos que no se le entregaron por falta de stock.
 - [ ] Permitir el acceso mediante la URL: http://localhost:4200/home/ticket-traking/xxxxxxxxxxxxxx, siendo xxxx una referencia generada automáticamente al crear el ticket, no hace falta logearse para ver su contenido.
