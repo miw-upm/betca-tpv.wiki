@@ -100,8 +100,8 @@ class CreditSale{ticket:Ticket, payed:Boolean}
 - [ ] En la administración, permitir que el cliente pague un conjunto de tickets pendientes. Esto solo se puede realizar con la caja abierta, y se debe alterar el estado de **cash** y **card**, dependiendo como pague, y añadiendo un mensaje al campo **note**, de la operación realizada.
 
 ## `story: Customer Discount`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
+> **Autor: Isabel Díaz Márquez**   
+> **GitHub: [@isadiamar](https://github.com/isadiamar)**   
 > **User on commit: `???`**
 
 Gestionar el descuento de los clientes especiales, tienen descuento en todas sus compras siempre que sean superiores a una cantidad.
