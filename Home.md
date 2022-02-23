@@ -130,7 +130,7 @@ class CustomerPoints{user:User; value:Integer; lastDate:LocalDate; }
 > **GitHub: [@sosossss](https://github.com/sosossss)**   
 > **User on commit: `Wenxiang`**
 
-Gestión de votaciones con comentarios de los productos comprados, con valores 1..5, utilizando algún elemento visual, por ejemplo estrellas. Esta funcionalidad se encuentra en la página de Home, está programado en Python.
+Gestión de votaciones con comentarios de los productos comprados, con valores 1..5, utilizando algún elemento visual, por ejemplo estrellas. Esta funcionalidad se encuentra en la página de Home, está programado en Spring.
 ```typescript
 class Review{user:User; article:Article; stars:Integer; opinion:String}
 ```
