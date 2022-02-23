@@ -102,7 +102,7 @@ class CreditSale{ticket:Ticket, payed:Boolean}
 ## `story: Customer Discount`
 > **Autor: Isabel Díaz Márquez**   
 > **GitHub: [@isadiamar](https://github.com/isadiamar)**   
-> **User on commit: `???`**
+> **User on commit: `Isabel  Diaz`**
 
 Gestionar el descuento de los clientes especiales, tienen descuento en todas sus compras siempre que sean superiores a una cantidad.
 ```typescript
