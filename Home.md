@@ -71,7 +71,7 @@ Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Per
 - [ ] Después de buscar, muestra al principio de la página, los totales.
 
 ## `story: Complaints`
-> **Autor: Piero Rodriguez Angulo**
+> **Autor: Piero Rodriguez Angulo**   
 > **GitHub: [@prodang](https://github.com/prodang)**   
 > **User on commit: `piero.rodriguez09`**
 
