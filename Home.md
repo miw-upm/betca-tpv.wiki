@@ -395,9 +395,9 @@ class Tag {name:String; group:String; description:String, articles:Article[];}
 
 
 ## `story: Technical Support`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
-> **User on commit: `???`**
+> **Autor: Sergio Merayo Alba**   
+> **GitHub: [@Sergiomerayo](https://github.com/Sergiomerayo)**   
+> **User on commit: `sergiomerayo`**
 
 Asistencia técnica vía chat
 - [ ] El cliente inicia un chat realizando una consulta técnica sobre un producto. El Empleado ve los chats abiertos y puede contestar a las consultas realizadas.
