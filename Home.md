@@ -343,9 +343,9 @@ class Staff{ user:User; login:LocalDate; logout:LocalDateate;}
 - [ ] Dar un informe mensual de las horas trabajadas por día entre todos los empleados, se puede elegir un mes cualquiera.
 
 ## `story: Stock Alarms`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
-> **User on commit: `???`**
+> **Autor: Alexander Pinheiro**   
+> **GitHub: [@netoap](https://github.com/netoap)**   
+> **User on commit: `netoap`**
 
 Establecer valores mínimos (con nivel WARNING y CRITICAL) de un conjunto de artículos. Los warning-critical específicos predominan respecto a los genéricos.
 ```typescript
