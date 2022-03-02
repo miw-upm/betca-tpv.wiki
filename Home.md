@@ -191,9 +191,11 @@ Para la autenticación se realiza mediante Basic Auth, con usuario:'miw-upm' y c
 
 Implementar la creación de facturas. Deberá tener los datos completos del usuario (DNI, nombre completo y dirección completa). Cuando se cree una factura se debe calcular **baseTax** & **tax**. Un ticket puede tener solo una factura positiva y varias negativas. Tener en cuenta que cada artículo puede tener un Tax diferente. El precio de los artículos es con Tax incluido.
 Por cada articulo, se calcula: **baseTax=retailPrice/(1+Tax/100)** & **taxValue=retailPrice-baseTax**, se suma todo y en la factura se pone los totales.
+
 ```typescript
 class Invoice {identity:Integer; creationDate:date; baseTax:BigDecimal; taxValue:BigDecimal; user: User; ticket: Ticket;}
 ```
+- [ ] Identity tiene que ser secuencial por años
 - [ ] Implementar la creación de facturas a partir de un ticket, en el proceso de creación del ticket.
 - [ ] En el menú de administración, **invoices**, se enlaza a la gestión de facturas
 - [ ] Permitir la búsqueda de facturas por móvil o por ticket.
