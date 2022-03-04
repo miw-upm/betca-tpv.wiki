@@ -171,9 +171,9 @@ class GiftTicket {reference:String; message:String; ticket:Ticket;}
 - [ ] Debe ser posible localizar un ticket a partir del ticket-regalo, en el CRUD tickets.
 
 ## `story: Github Issues`
-> **Autor: ???**   
+> **Autor: Blanca  Castaño**   
 > **GitHub: [@???](https://github.com/???)**   
-> **User on commit: `???`**
+> **User on commit: `Eywen`**
 
 Conectar con GitHUb para la publicación de un issue por problemas con la aplicación.
 - [ ] En el menú de administración, **Publish a Issue**, saca un formulario para rellenar y publicar un Error/Mejora de la aplicación como un `issue`, en el repositorio betca-tpv. Debería tener `title`, `body` con el conenido del issue, `label` (bug o enhancement).
