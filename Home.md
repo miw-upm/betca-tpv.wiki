@@ -272,9 +272,9 @@ class ProviderInvoice{identity:Integer; creationDate:LocalDate; baseTax:BigDecim
 - [ ] Dado un trimestre del año, devuelve el total de baseTax & taxValue.
 
 ## `story: Provider Orders`
-> **Autor: Mario Morales   
-> **GitHub: [@MarioIrving](https://github.com/MarioIrving)**   
-> **User on commit: mario morales
+> **Autor: ???**   
+> **GitHub: [@???](https://github.com/???)**   
+> **User on commit: `???`**
 
 Gestión de pedidos. Se organizarán por proveedor, es decir, un pedido solo puede tener productos de un proveedor. Deberá tener una lista de artículos con una cantidad pedida. Un pedido sin cerrar se podrá eliminar. Se permite modificar la cantidad pedida, antes de cerrar el pedido. Se podrá cerrar un pedido, poniendo la cantidad que realmente llego a tienda. Un vez cerrado no se puede modificar ni eliminar.
 ```typescript
@@ -371,9 +371,9 @@ class ArticleLoss {barcode:string; amount:number;}
 - [ ] Realizar el CRUD, pero update solo antes de cerrar la auditoria.
 
 ## `story: Stock Manager`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
-> **User on commit: `???`**
+> **Autor: Jaime Chacón**  
+> **GitHub: [@jaimesones](https://github.com/jaimesones)**   
+> **User on commit: `jaimesones`**
 
 Ayudar a gestionar el stock.  Permite realizar búsquedas variadas.
 - [ ] Productos por debajo de un stock. El stock puede ser negativo, indicando que existen reservas del mismo.
