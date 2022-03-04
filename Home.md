@@ -205,7 +205,7 @@ class Invoice {identity:Integer; creationDate:date; baseTax:BigDecimal; taxValue
 - [ ] En el servicio de facturas, se podrá crear una factura negativa a partir de una devolución. Se debe sincronizar con la práctica de `Ticket`.
 
 ## `story: Messengers`
-> **Autor: ???**   
+> **Autor: Yolanda Sabuco**   
 > **GitHub: [@???](https://github.com/???)**   
 > **User on commit: `???`**
 
@@ -332,7 +332,7 @@ Mostramos abajo un ejemplo sencillo, metiendo en el cuerpo el mensaje.
 ```
 
 ## `story: Staff`
-> **Autor: Yolanda Sabuco**   
+> **Autor: ???**   
 > **GitHub: [@???](https://github.com/???)**   
 > **User on commit: `???`**
 
