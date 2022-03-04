@@ -48,9 +48,9 @@ Permitir realizar una creación rápida de familias de tallas de artículos de u
 ![](https://github.com/miw-upm/betca-tpv/blob/main/docs/family-creator.png)
 
 ## `story: Budgets`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
-> **User on commit: `???`**
+> **Autor: Miguel Ángel Sánchez Ordaz**   
+> **GitHub: [@mangelsanchezUPM](https://github.com/mangelsanchezUPM)**   
+> **User on commit: `Miguel Angel`**
 
 Gestionar los presupuestos. Es similar a un ticket, pero sin la gestión de pago.
 ```typescript
