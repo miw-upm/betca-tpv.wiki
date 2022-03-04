@@ -332,7 +332,7 @@ Mostramos abajo un ejemplo sencillo, metiendo en el cuerpo el mensaje.
 ```
 
 ## `story: Staff`
-> **Autor: ???**   
+> **Autor: Yolanda Sabuco**   
 > **GitHub: [@???](https://github.com/???)**   
 > **User on commit: `???`**
 
