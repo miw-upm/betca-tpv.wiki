@@ -272,9 +272,9 @@ class ProviderInvoice{identity:Integer; creationDate:LocalDate; baseTax:BigDecim
 - [ ] Dado un trimestre del año, devuelve el total de baseTax & taxValue.
 
 ## `story: Provider Orders`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
-> **User on commit: `???`**
+> **Autor: MarioIrving**   
+> **GitHub: [@MarioIrving](https://github.com/MarioIrving)**   
+> **User on commit: `mario irving`**
 
 Gestión de pedidos. Se organizarán por proveedor, es decir, un pedido solo puede tener productos de un proveedor. Deberá tener una lista de artículos con una cantidad pedida. Un pedido sin cerrar se podrá eliminar. Se permite modificar la cantidad pedida, antes de cerrar el pedido. Se podrá cerrar un pedido, poniendo la cantidad que realmente llego a tienda. Un vez cerrado no se puede modificar ni eliminar.
 ```typescript
