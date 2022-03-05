@@ -73,7 +73,7 @@ Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Per
 ## `story: Complaints`
 > **Autor: Piero Rodriguez Angulo**   
 > **GitHub: [@prodang](https://github.com/prodang)**   
-> **User on commit: `piero.rodriguez09`**
+> **User on commit: `pierorodriguez09`**
 
 Quejas de productos comprados. Son quejas por productos que no son satisfactorios, porque no cumplen las espectativas.
 ```typescript
