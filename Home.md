@@ -377,7 +377,7 @@ class ArticleLoss {barcode:string; amount:number;}
 
 Ayudar a gestionar el stock.  Permite realizar búsquedas variadas.
 - [ ] Productos por debajo de un stock. El stock puede ser negativo, indicando que existen reservas del mismo.
-- [ ] Productos vendidos en un determinado rango.
+- [ ] Productos vendidos en un determinado rango de tiempo.
 - [ ] Ayuda a predecir el stock de futuro. Dado un producto, te indica que stock va haber a lo largo del tiempo.
 - [ ] Dado un producto, te dice cuando llegará a stock 0
 
