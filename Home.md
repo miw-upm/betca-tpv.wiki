@@ -373,7 +373,7 @@ class ArticleLoss {barcode:string; amount:number;}
 ## `story: Stock Manager`
 > **Autor: Jaime Chacón**  
 > **GitHub: [@jaimesones](https://github.com/jaimesones)**   
-> **User on commit: `jaimesones`**
+> **User on commit: `Jaime`**
 
 Ayudar a gestionar el stock.  Permite realizar búsquedas variadas.
 - [ ] Productos por debajo de un stock. El stock puede ser negativo, indicando que existen reservas del mismo.
