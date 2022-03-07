@@ -68,7 +68,7 @@ Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Per
 - [ ] Si se pulsa en el menú de administración **Cash Movement**, abre un dialogo para realizar un movimiento de efectivo de caja. En el proceso de cierre de caja, existe el botón **Cash movement** que lanza el mismo dialogo. Solo se permite si la caja está abierta.
 - [ ] Si se pulsa en el menú de administración **Cashier Closure**, se cambia de visualización para ver los cierres de caja.
 - [ ] Tiene un filtro para buscar el mes presente, un mes concreto, año presente o un año concreto.
-- [ ] Después de buscar, muestra al principio de la página, los totales.
+- [X] Después de buscar, muestra al principio de la página, los totales.
 
 ## `story: Complaints`
 > **Autor: Piero Rodriguez Angulo**   
