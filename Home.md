@@ -94,7 +94,7 @@ Gestionar una línea de crédito de clientes especiales.
 class Credit{user:User; creationDate:LocalDate; sales:CreditSale[] }
 class CreditSale{ticket:Ticket, payed:Boolean}
 ```
-- [ ] En el menú de administración, crear una línea de crédito para un usuario.
+- [X] En el menú de administración, crear una línea de crédito para un usuario.
 - [ ] En el menú de administración, se podrá listar los usuarios con deuda, y su deuda total.
 - [ ] En el proceso de pago de un ticket, ampliarlo para que se pueda pueda pagar con una línea de crédito. En este caso, el cash es 0, y no habrá ingresos en caja, pero se añade a la lista del cliente con el estado de no pagado.
 - [ ] En la administración, permitir que el cliente pague un conjunto de tickets pendientes. Esto solo se puede realizar con la caja abierta, y se debe alterar el estado de **cash** y **card**, dependiendo como pague, y añadiendo un mensaje al campo **note**, de la operación realizada.
