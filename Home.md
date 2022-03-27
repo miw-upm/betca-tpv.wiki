@@ -97,7 +97,7 @@ class CreditSale{ticket:Ticket, payed:Boolean}
 - [X] En el menú de administración, crear una línea de crédito para un usuario.
 - [X] En el menú de administración, se podrá listar los usuarios con deuda, y su deuda total.
 - [X] En el proceso de pago de un ticket, ampliarlo para que se pueda pueda pagar con una línea de crédito. En este caso, el cash es 0, y no habrá ingresos en caja, pero se añade a la lista del cliente con el estado de no pagado.
-- [ ] En la administración, permitir que el cliente pague un conjunto de tickets pendientes. Esto solo se puede realizar con la caja abierta, y se debe alterar el estado de **cash** y **card**, dependiendo como pague, y añadiendo un mensaje al campo **note**, de la operación realizada.
+- [X] En la administración, permitir que el cliente pague un conjunto de tickets pendientes. Esto solo se puede realizar con la caja abierta, y se debe alterar el estado de **cash** y **card**, dependiendo como pague, y añadiendo un mensaje al campo **note**, de la operación realizada.
 
 ## `story: Customer Discount`
 > **Autor: Isabel Díaz Márquez**   
