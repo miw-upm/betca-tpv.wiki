@@ -79,9 +79,9 @@ Quejas de productos comprados. Son quejas por productos que no son satisfactorio
 ```typescript
 class Complaint{reference:String; registrationDate:LocalDate; mobile:String; barcode:String; description:String, state:Opened|Closed; reply:String;}
 ```
-- [ ] El cliente, una vez logeado, puede poner una reclamación.
-- [ ] El cliente puede ver sus quejas, y puede actualizar la descripción. También puede eliminarla si se arrepiente.
-- [ ] El empleado (MANAGER), puede establecer la respuesta y se evoluciona a cerrado. En este caso, el cliente, ya no la puede eliminar.
+- [X] El cliente, una vez logeado, puede poner una reclamación.
+- [X] El cliente puede ver sus quejas, y puede actualizar la descripción. También puede eliminarla si se arrepiente.
+- [X] El empleado (MANAGER), puede establecer la respuesta y se evoluciona a cerrado. En este caso, el cliente, ya no la puede eliminar.
 
 
 ## `story: Credit Line`
