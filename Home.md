@@ -23,9 +23,12 @@ Modelo recomendado:
 ```typescript
 class Advertising{reference:String; articleBarcode:String; userMobile:String; discount:Double; expiryDate:LocalDate }
 ```
-- [ ] 
-Si un cliente ha comprado un artículo mas de dos veces y lleva mas de 3 meses sin comprar, se le manda un email con un descuento por email
-- [ ] Se permite realizar las funciones CRUD.
+- [ ] En el menu de administración de **Shop**, en el menú **Products**, crear un submenú llamado **Run Advertising**,  cuando se pulsa, se lanza la publicidad con la oferta cuando se cumple una de estas dos condiciones:
+   - [ ] Si un cliente ha comprado un artículo mas de dos veces y lleva mas de 3 meses y menos de un año sin comprar, se le manda un email con un código de descuento (este código es el atributo _Reference_ del modelo y es de tipo hash), para que se le pueda aplicar el 15% a ese artículo.
+   - [ ] Si un cliente lleva 12 meses sin comprar, se le manda un email con un código de descuento de un 20%.
+
+- [ ] En el menu de administración de **Shop**, en el menú **Products**, crear un submenú llamado **Advertising**,  te muestra una lista de las publicidades mandadas, se puede eliminar cualquiera de ellas, es decir, de las funciones CRUD, solo se implementa Read & Delete.
+- [ ] En la página del carrito de la compra de Shop, añadir una nueva caja de texto para poder introducir el código promocional, y si se introduce, se aplica el descuento a los artículos del carrito cuando proceda.
 
 ## `story: Article Family CRUD`
 > **Autor: ???**   
