@@ -12,6 +12,21 @@
 
 - [X] Crear las arquitecturas de los proyectos & Core.
 
+## `story: Advertising`
+> **Autor: Xuran Liu**   
+> **GitHub: [@???](https://github.com/???)**   
+> **User on commit: `???`**
+
+Permitir mandar publicidad y ofertas a los clientes mediante email que llevan tiempo sin comprar.
+
+Modelo recomendado:
+```typescript
+class Advertising{reference:String; articleBarcode:String; userMobile:String; discount:Double; expiryDate:LocalDate }
+```
+- [ ] 
+Si un cliente ha comprado un artículo mas de dos veces y lleva mas de 3 meses sin comprar, se le manda un email con un descuento por email
+- [ ] Se permite realizar las funciones CRUD.
+
 ## `story: Article Family CRUD`
 > **Autor: ???**   
 > **GitHub: [@???](https://github.com/???)**   
