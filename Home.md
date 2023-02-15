@@ -153,20 +153,6 @@ class Offer {reference:String; description:String; creationDate:LocalDate; expir
 - [ ] Se permite imprimir con código QR de la URL, con la referencia de la oferta, descripción, fecha caducidad.
 - [ ] Se permite conocer los detalles completos a través de la URL, en entorno `dev`, http://localhost:4200/home/offers/WNX5uTC5SIeC60M6noyhWg. Esta URL debe ser pública.
 
-
-## `story: Provider Invoices`
-> **Autor: Jano Martín   
-> **GitHub: [@JanoGit](https://github.com/JanoGit)**   
-> **User on commit: `Jano Martín`
-
-Gestionar las facturas de los proveedores.
-
-```typescript
-class ProviderInvoice{identity:Integer; creationDate:LocalDate; baseTax:BigDecimal; taxValue:BigDecimal; provider:Provider; order:Order}
-```
-- [ ] En el menú de administración, **Provider Invoice**, realizar el CRUD.
-- [ ] Dado un trimestre del año, devuelve el total de baseTax & taxValue.
-
 ## `story: Slack Webhook`
 > **Autor: ???**   
 > **GitHub: [???](???)**   
