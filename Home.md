@@ -30,45 +30,10 @@ class Advertising{reference:String; articleBarcode:String; userMobile:String; di
 - [ ] En el menu de administración de **Shop**, en el menú **Products**, crear un submenú llamado **Advertising**,  te muestra una lista de las publicidades mandadas, se puede eliminar cualquiera de ellas, es decir, de las funciones CRUD, solo se implementa Read & Delete.
 - [ ] En la página del carrito de la compra de Shop, añadir una nueva caja de texto para poder introducir el código promocional, y si se introduce, se aplica el descuento a los artículos del carrito cuando proceda.
 
-## `story: Article Family CRUD`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
-> **User on commit: `???`**
-
-Permitir realizar un CRUD de las familias de artículos.
-- [ ] En el menú de administración, al pulsar **Article Family**, cambia a la vista de la pantalla principal para su gestión.
-- [ ] Se permite realizar las funciones CRUD.
-
-![](https://github.com/miw-upm/betca-tpv/blob/main/docs/family-crud.png)
-
-## `story: Article Family View`
-> **Autor: Mª Eugenia Martínez**   
-> **GitHub: [@mEugeniaMartinez](https://github.com/???)**   
-> **User on commit: `Mariu`**
-
-Permitir la búsqueda de productos mediante agrupaciones jerárquicas. Un artículo puede pertenecer a varias familias. Aquí se utiliza el **patrón Composite**. El modelo de entidades ya está resuelto en BD con un conjunto de datos para probar.
-- [ ] Cuando se pulsa el botón de agrupaciones (es un triangulo, cuadrado y circulo juntos) en la página del carrito de la compra, se muestra un dialogo con el contenido de `root`, que es el primer nivel.
-- [ ] Si se pulsa sobre uno de tipo `ARTICLE` se añade al carro de la compra.
-- [ ] Si se pulsa sobre un `SIZES` se muestra dialogo con todas las tallas con su stock que son de tipo `ARTICLE`. La talla se encuentra al final de la descripción del artículo. Al elegir uno se cierra el dialogo y se añade al carro de la compra.
-- [ ] Si se pulsa sobre un tipo `ARTICLES`, se cambia el contenido de la familia dentro del dialogo.
-
-![](https://github.com/miw-upm/betca-tpv/blob/main/docs/family-view.png)
-
-## `story: Article Size Family Creation`
-> **Autor: Hao Li**   
-> **GitHub: [@lihao1214](https://github.com/lihao1214)**   
-> **User on commit: `lihao`**
-
-Permitir realizar una creación rápida de familias de tallas de artículos de un solo proveedor, incluyendo la creación de artículos con asignación automática de código, 840000000000x y hasta el 840000099999x (EAN13), Habrá que consultar la BD y controlar su valor. Las tallas podrían ser 0..60, se podrá configurar la distancia entre tallas, o "XXS", "XS", "S", "M", "L", "XL", "XXL", "XXXL", "Especial".
-- [ ] En el menú de administración, al pulsar **Articles Sizes Family Creator**, muestra un dialogo para la creación.
-- [ ] Una vez rellenado se crea la familia de tallas.
-
-![](https://github.com/miw-upm/betca-tpv/blob/main/docs/family-creator.png)
-
 ## `story: Budgets`
-> **Autor: Miguel Ángel Sánchez Ordaz**   
-> **GitHub: [@mangelsanchezUPM](https://github.com/mangelsanchezUPM)**   
-> **User on commit: `Miguel Angel`**
+> **Autor: ???**   
+> **GitHub: [???](???)**   
+> **User on commit: `???`**
 
 Gestionar los presupuestos. Es similar a un ticket, pero sin la gestión de pago.
 ```typescript
