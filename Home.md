@@ -189,9 +189,9 @@ class StockAlarmLine{Article:Article; warning:number; critical:number;}
 - [ ] Realizar una consulta de artículos que se encuentran en **WARNING** o **CRITICAL**
 
 ## `story: Stock Audit`
-> **Autor: ???**   
-> **GitHub:[???](???)**   
-> **User on commit: `???`
+> **Autor: Juan Carlos Márquez**   
+> **GitHub:[@jcmquintero](https://github.com/jcmquintero)**   
+> **User on commit: `Juan Carlos`
 
 Auditar el stock existente, en un momento dado. Cuando se abre una auditoría, se crea con la lista de todos los artículos. Poco a poco, se va mirando artículo a artículo el stock existente y si coincide con el teórico. Cuando se cierra deben quedar los artículos no auditados y la lista de artículo con su cantidad, que han tenido perdidas, y con el valor monetario de la perdida total. Una vez cerrado ya no se puede alterar.
 ```typescript
