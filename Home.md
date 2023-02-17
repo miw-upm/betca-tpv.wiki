@@ -93,9 +93,9 @@ class Review{user:User; article:Article; stars:Integer; opinion:String}
 - [ ] Implementar un método que devuelve los artículos mas valorados, debe situarse en Home, y se resuelve en el menú secundario `adviser - Popular`. Esta relacionada con la historia `News`
 
 ## `story: Gift Tickets`
-> **Autor: ???**   
-> **GitHub: [???](???)**   
-> **User on commit: `???`**
+> **Autor: Shenhui Cheng**   
+> **GitHub: [@shenHui-Cheng](https://github.com/shenHui-Cheng)**   
+> **User on commit: `shenHui-Cheng`**
 
 Es un documento que referencia a un ticket con una `reference` no predecible. Se puede añadir un mensaje personalizado. La `reference` se imprime con el código QR
 ```typescript
