@@ -54,9 +54,9 @@ Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Per
 - [X] Después de buscar, muestra al principio de la página, los totales.
 
 ## `story: Customer Discount`
-> **Autor: Jon Ander Gainzarain**   
-> **GitHub: [jonander-upm](???)**   
-> **User on commit: `jonander-upm`**
+> **Autor: ???**   
+> **GitHub: [???](???)**   
+> **User on commit: `???`**
 
 Gestionar el descuento de los clientes especiales, tienen descuento en todas sus compras siempre que sean superiores a una cantidad.
 ```typescript
@@ -119,7 +119,7 @@ Para mas información: https://docs.github.com/en/free-pro-team@latest/rest/refe
 Para la autenticación se realiza mediante Basic Auth, con usuario:'miw-upm' y clave '${GITHUB_SECRET}'. La api-key se debe solicitar al profesor y tenerla siempre oculta mediante variable de entorno. Se consigue en la ruta: `Perfil de cunta >> Settings > Developer settings > Personal access tokens` Si se utiliza en ejecución local, y no existe la variable de entorno, debe lanzar una excepción indicando el problema.
 
 ## `story: Invoices`
-> **Autor: ???**   
+> **Autor: David López Gracia**   
 > **GitHub: [???](???)**   
 > **User on commit: `???`**
 
