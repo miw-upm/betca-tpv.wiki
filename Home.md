@@ -174,11 +174,10 @@ Mostramos abajo un ejemplo sencillo, metiendo en el cuerpo el mensaje.
     "text": "Hello, world."
 }
 ```
-
 ## `story: Stock Alarms`
-> **Autor: ???**   
-> **GitHub: [???](???)**   
-> **User on commit: `???`**
+> **Autor: Luis Enrique Lemus**   
+> **GitHub: [luisEnriqueLemus](https://github.com/luisEnriqueLemus)**   
+> **User on commit: `Luis Lemus`**
 
 Establecer valores mínimos (con nivel WARNING y CRITICAL) de un conjunto de artículos. Los warning-critical específicos predominan respecto a los genéricos.
 ```typescript
