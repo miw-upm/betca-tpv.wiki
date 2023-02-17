@@ -211,9 +211,9 @@ Asistencia técnica vía chat
 - [ ] El cliente inicia un chat realizando una consulta técnica sobre un producto. El Empleado ve los chats abiertos y puede contestar a las consultas realizadas.
 
 ## `story: Tickets`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
-> **User on commit: `???`**
+> **Autor: Diego Padilla**   
+> **GitHub: [@dieegopa](https://github.com/dieegopa)**   
+> **User on commit: `dieegopa`**
 
 Facilitar la lectura y modificación de tickets, permitiendo sólo la reducción de la cantidad y el estado. Si se tiene que devolver dinero se llamara a: **SharedVoucherService::printVoucher** para la impresión de uno. Cuando un producto pase a estado de commited, se debe cobrar el dinero que falta.
 - [ ] En el menú de administración, al pulsar **Tickets**, cambia la vista para su gestión.
