@@ -66,9 +66,9 @@ class CustomerDiscount {user:User; note:String; registrationDate:LocalDate; disc
 - [ ] Permitir CRUD sobre los descuentos de clientes.
 
 ## `story: Customer Points`
-> **Autor: ???**   
-> **GitHub: [???](???)**   
-> **User on commit: `???`**
+> **Autor: David Bausela**   
+> **GitHub: [unmandao](https://github.com/unmandao)**   
+> **User on commit: `unmandao`**
 
 Gestionar los puntos de clientes. En función de la compra del usuario (de la cantidad) se darán una serie de puntos. Se almacena la fecha de la última vez que se añadieron puntos. Si durante un año, no se realizan compras, se pierden los puntos. Cuando se leen los puntos o se modifican, es un buen momento para comprobar su validez, pero existen otras opciones. Los puntos equivalen a dinero que se puede descontar en una compra, pero no puede superar al 50% del valor de la compra y hay un mínimo de puntos para canjear.
 ```typescript
