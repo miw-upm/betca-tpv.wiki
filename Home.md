@@ -31,8 +31,8 @@ class Advertising{reference:String; articleBarcode:String; userMobile:String; di
 - [ ] En la página del carrito de la compra de Shop, añadir una nueva caja de texto para poder introducir el código promocional, y si se introduce, se aplica el descuento a los artículos del carrito cuando proceda.
 
 ## `story: Budgets`
-> **Autor: ???**   
-> **GitHub: [???](???)**   
+> **Autor: Taras Podolchak 
+> **GitHub: taras-podolchak   
 > **User on commit: `???`**
 
 Gestionar los presupuestos. Es similar a un ticket, pero sin la gestión de pago.
