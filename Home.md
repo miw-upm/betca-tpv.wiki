@@ -120,8 +120,8 @@ Para la autenticación se realiza mediante Basic Auth, con usuario:'miw-upm' y c
 
 ## `story: Invoices`
 > **Autor: David López Gracia**   
-> **GitHub: [???](???)**   
-> **User on commit: `???`**
+> **GitHub: [daviwix](https://github.com/daviwix)**   
+> **User on commit: `https://github.com/daviwix`**
 
 Implementar la creación de facturas. Deberá tener los datos completos del usuario (DNI, nombre completo y dirección completa). Cuando se cree una factura se debe calcular **baseTax** & **tax**. Un ticket puede tener solo una factura positiva y varias negativas. Tener en cuenta que cada artículo puede tener un Tax diferente. El precio de los artículos es con Tax incluido.
 Por cada articulo, se calcula: **baseTax=retailPrice/(1+Tax/100)** & **taxValue=retailPrice-baseTax**, se suma todo y en la factura se pone los totales.
