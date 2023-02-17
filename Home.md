@@ -43,9 +43,9 @@ class Budget {reference:String; creationDate:LocalDate; shoppings:Shopping[];}
 - [ ] Se permite rellenar un carro de la compra desde un presupuesto, si el precio hubiese cambiado, se le aplica el descuento necesario. La búsqueda es de tipo __like__, si la respuestas son varios, muestra un dialogo para que se elija entre las encontrados. Tienen una caducidad de un mes.
 
 ## `story: Cashier`
-> **Autor: ???**   
-> **GitHub: [???](???)**   
-> **User on commit: `???`**
+> **Autor: Adrián Callejo**   
+> **GitHub: [AdrianCV412](https://github.com/AdrianCV412)**   
+> **User on commit: `adrian`**
 
 Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Permitir procesar los cierres de caja.
 - [X] Si se pulsa en el menú de administración **Cash Movement**, abre un dialogo para realizar un movimiento de efectivo de caja. En el proceso de cierre de caja, existe el botón **Cash movement** que lanza el mismo dialogo. Solo se permite si la caja está abierta.
