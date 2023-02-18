@@ -230,6 +230,23 @@ Facilitar el seguimiento de artículos por falta de stock de los clientes. Cuand
 - [ ] Incluir un servicio en el back-end, por el cual, a partir de una lista de `barcode - amount`, modifica el estado de los artículos del ticket a **REQUIRE_PROVIDER**,  por orden de antigüedad del ticket.
 - [ ] Incluir un servicio en el back-end, por el cual, a partir de una lista de `barcode - amount`, modifica el estado de los artículos del ticket a **IN_STOCK**,  por orden de antigüedad del ticket. En este caso, enviar un email al cliente. Para los test se debe emplear un **mock**. Cuidado de no exponer la cuenta y clave personal de Gmail!
 
+## `story: Users`
+> **Autor: ???**   
+> **GitHub: [@???](https://github.com/???)**   
+> **User on commit: `???`**
+
+
+Gestionar la cuenta de los clientes, con auto registro y recuperación de contraseña.
+- [ ] Crear un recurso independiente "/customers", facilita toda la gestión de permisos, aunque se pueden reutilizar el resto de capa si asi se prefiere.
+- [ ] En el dialogo de login, surge la posibilidad de darse de alta como nuevo usuario, mostrando un dialogo independiente.
+- [ ] En el dialogo de login, surge la posibilidad de recuperar la contraseña.
+
+
+- [ ] Permitir que los usuarios cambien sus datos personales a través de su perfil`, tanto en **home** como en **shop**, pero el rol, la fecha de creación y la desactivación de la cuenta son inalterables.
+- [ ] Terminar el desarrollo para la creación rápida (móvil-nombre) o/y (datos para factura), en el dialogo del proceso de realizar el `check out`, permitiendo asociar el ticket a un usuario. Cuando se busca a un usuario, si no se encuentra, debe sacar dialogo de creación rápida, donde el _firstName _& _mobile _son obligatorios, el resto _familyName_, _dni_, _address _son opcionales.
+- [ ] Permitir la creación y actualización de usuarios, incluido el rol, cumpliendo una lógica de autorizaciones. Un `admin` puede todo. Un `manager` puede modificar `manager`, `operator` y `customer`. Un `operator` no puede alterar roles pero si activación de `customer`.
+
+
 ## `story: VAT Management`
 > **Autor: Susana González Pereira**   
 > **GitHub: [SusanaGonzalezPereira](https://github.com/SusanaGonzalezPereira)**   
