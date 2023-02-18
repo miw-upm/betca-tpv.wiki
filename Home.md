@@ -13,8 +13,8 @@
 - [X] Crear las arquitecturas de los proyectos & Core.
 
 ## `story: Advertising`
-> **Autor: Xuran Liu**   
-> **GitHub: [@???](https://github.com/???)**   
+> **Autor: Jiaming SHI**   
+> **GitHub: [@Jiaming-SHI](https://github.com/1257198442)**   
 > **User on commit: `???`**
 
 Permitir mandar publicidad y ofertas a los clientes mediante email que llevan tiempo sin comprar.
