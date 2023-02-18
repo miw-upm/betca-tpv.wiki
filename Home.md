@@ -15,7 +15,7 @@
 ## `story: Advertising`
 > **Autor: Jiaming SHI**   
 > **GitHub: [@Jiaming-SHI](https://github.com/1257198442)**   
-> **User on commit: `???`**
+> **User on commit: `1257198442`**
 
 Permitir mandar publicidad y ofertas a los clientes mediante email que llevan tiempo sin comprar.
 
