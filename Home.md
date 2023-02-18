@@ -54,9 +54,9 @@ Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Per
 - [ ] Después de buscar, muestra al principio de la página, los totales.
 
 ## `story: Customer Discount`
-> **Autor: ???**   
-> **GitHub: [???](???)**   
-> **User on commit: `???`**
+> **Autor: Jon Ander Gainzarain**   
+> **GitHub: [jonander-upm](???)**   
+> **User on commit: `jonander-upm`**
 
 Gestionar el descuento de los clientes especiales, tienen descuento en todas sus compras siempre que sean superiores a una cantidad.
 ```typescript
