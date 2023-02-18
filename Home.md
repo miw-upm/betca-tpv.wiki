@@ -43,9 +43,9 @@ class Budget {reference:String; creationDate:LocalDate; shoppings:Shopping[];}
 - [ ] Se permite rellenar un carro de la compra desde un presupuesto, si el precio hubiese cambiado, se le aplica el descuento necesario. La búsqueda es de tipo __like__, si la respuestas son varios, muestra un dialogo para que se elija entre las encontrados. Tienen una caducidad de un mes.
 
 ## `story: Cashier`
-> **Autor: Adrián Callejo**   
-> **GitHub: [AdrianCV412](https://github.com/AdrianCV412)**   
-> **User on commit: `adrian`**
+> **Autor: ???**   
+> **GitHub: [???](???)**   
+> **User on commit: `???`**
 
 Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Permitir procesar los cierres de caja.
 - [ ] Si se pulsa en el menú de administración **Cash Movement**, abre un dialogo para realizar un movimiento de efectivo de caja. En el proceso de cierre de caja, existe el botón **Cash movement** que lanza el mismo dialogo. Solo se permite si la caja está abierta.
@@ -139,9 +139,9 @@ class Invoice {identity:Integer; creationDate:date; baseTax:BigDecimal; taxValue
 - [ ] En el servicio de facturas, se podrá crear una factura negativa a partir de una devolución. Se debe sincronizar con la práctica de `Ticket`.
 
 ## `story: Offers`
-> **Autor:???**   
-> **GitHub: [???](???)**   
-> **User on commit: `???`**
+> **Autor: Adrián Callejo**   
+> **GitHub: [AdrianCV412](https://github.com/AdrianCV412)**   
+> **User on commit: `adrian`**
 
 Una oferta es un conjunto de artículos donde se aplica un descuento (%) igual para todos los artículos. Se identifican por `reference`, que debe ser de tipo UUID.
 
