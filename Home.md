@@ -33,7 +33,7 @@ class Advertising{reference:String; articleBarcode:String; userMobile:String; di
 ## `story: Budgets`
 > **Autor: Taras Podolchak**   
 > **GitHub: [taras-podolchak](https://github.com/taras-podolchak)**   
-> **User on commit: `taras-podolchak`**
+> **User on commit: `Taras`**
 
 Gestionar los presupuestos. Es similar a un ticket, pero sin la gestión de pago.
 ```typescript
