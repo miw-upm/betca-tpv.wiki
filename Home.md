@@ -141,7 +141,7 @@ class Invoice {identity:Integer; creationDate:date; baseTax:BigDecimal; taxValue
 ## `story: Offers`
 > **Autor: Adrián Callejo**   
 > **GitHub: [AdrianCV412](https://github.com/AdrianCV412)**   
-> **User on commit: `adrian`**
+> **User on commit: `Adrian`**
 
 Una oferta es un conjunto de artículos donde se aplica un descuento (%) igual para todos los artículos. Se identifican por `reference`, que debe ser de tipo UUID.
 
