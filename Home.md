@@ -13,8 +13,8 @@
 - [X] Crear las arquitecturas de los proyectos & Core.
 
 ## `story: Advertising`
-> **Autor: ???**
-> **GitHub: [@Jiaming-SHI](https://github.com/1257198442)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `1257198442`**
 
 Permitir mandar publicidad y ofertas a los clientes mediante email que llevan tiempo sin comprar.
@@ -32,7 +32,7 @@ class Advertising{reference:String; articleBarcode:String; userMobile:String; di
 
 ## `story: Budgets`
 > **Autor: ???**   
-> **GitHub: [taras-podolchak](https://github.com/taras-podolchak)**   
+> **GitHub: [???](???)**   
 > **User on commit: `Taras`**
 
 Gestionar los presupuestos. Es similar a un ticket, pero sin la gestión de pago.
@@ -54,8 +54,8 @@ Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Per
 - [ ] Después de buscar, muestra al principio de la página, los totales.
 
 ## `story: Customer Discount`
-> **Autor: ???** 
-> **GitHub: [jonander-upm](???)**   
+> **Autor: ???**   
+> **GitHub:[???](???)**   
 > **User on commit: `jonander-upm`**
 
 Gestionar el descuento de los clientes especiales, tienen descuento en todas sus compras siempre que sean superiores a una cantidad.
@@ -67,7 +67,7 @@ class CustomerDiscount {user:User; note:String; registrationDate:LocalDate; disc
 
 ## `story: Customer Points`
 > **Autor: ???**
-> **GitHub: [unmandao](https://github.com/unmandao)**   
+> **GitHub: [???](???)**   
 > **User on commit: `unmandao`**
 
 Gestionar los puntos de clientes. En función de la compra del usuario (de la cantidad) se darán una serie de puntos. Se almacena la fecha de la última vez que se añadieron puntos. Si durante un año, no se realizan compras, se pierden los puntos. Cuando se leen los puntos o se modifican, es un buen momento para comprobar su validez, pero existen otras opciones. Los puntos equivalen a dinero que se puede descontar en una compra, pero no puede superar al 50% del valor de la compra y hay un mínimo de puntos para canjear.
@@ -81,7 +81,7 @@ class CustomerPoints{user:User; value:Integer; lastDate:LocalDate; }
 
 ## `story: Customer Reviews`
 > **Autor:???**
-> **GitHub: [@sosossss](https://github.com/sosossss)**   
+> **GitHub: [???](???)**   
 > **User on commit: `Wenxiang`**
 
 Gestión de votaciones con comentarios de los productos comprados, con valores 1..5, utilizando algún elemento visual, por ejemplo estrellas. Esta funcionalidad se encuentra en la página de Home, está programado en Spring.
@@ -94,7 +94,7 @@ class Review{user:User; article:Article; stars:Integer; opinion:String}
 
 ## `story: Gift Tickets`
 > **Autor:???**
-> **GitHub: [@shenHui-Cheng](https://github.com/shenHui-Cheng)**   
+> **GitHub: [???](???)**   
 > **User on commit: `shenHui-Cheng`**
 
 Es un documento que referencia a un ticket con una `reference` no predecible. Se puede añadir un mensaje personalizado. La `reference` se imprime con el código QR
@@ -120,7 +120,7 @@ Para la autenticación se realiza mediante Basic Auth, con usuario:'miw-upm' y c
 
 ## `story: Invoices`
 > **Autor: ???**
-> **GitHub: [daviwix](https://github.com/daviwix)**   
+> **GitHub: [???](???)**   
 > **User on commit: `daviwix`**
 
 Implementar la creación de facturas. Deberá tener los datos completos del usuario (DNI, nombre completo y dirección completa). Cuando se cree una factura se debe calcular **baseTax** & **tax**. Un ticket puede tener solo una factura positiva y varias negativas. Tener en cuenta que cada artículo puede tener un Tax diferente. El precio de los artículos es con Tax incluido.
@@ -140,7 +140,7 @@ class Invoice {identity:Integer; creationDate:date; baseTax:BigDecimal; taxValue
 
 ## `story: Offers`
 > **Autor: ???**
-> **GitHub: [AdrianCV412](https://github.com/AdrianCV412)**   
+> **GitHub: [???](???)**   
 > **User on commit: `Adrian`**
 
 Una oferta es un conjunto de artículos donde se aplica un descuento (%) igual para todos los artículos. Se identifican por `reference`, que debe ser de tipo UUID.
@@ -189,7 +189,7 @@ class StockAlarmLine{Article:Article; warning:number; critical:number;}
 
 ## `story: Stock Audit`
 > **Autor:???**
-> **GitHub:[@jcmquintero](https://github.com/jcmquintero)**   
+> **GitHub:[???](???)**   
 > **User on commit: `Juan Carlos`
 
 Auditar el stock existente, en un momento dado. Cuando se abre una auditoría, se crea con la lista de todos los artículos. Poco a poco, se va mirando artículo a artículo el stock existente y si coincide con el teórico. Cuando se cierra deben quedar los artículos no auditados y la lista de artículo con su cantidad, que han tenido perdidas, y con el valor monetario de la perdida total. Una vez cerrado ya no se puede alterar.
@@ -211,7 +211,7 @@ Asistencia técnica vía chat
 
 ## `story: Tickets`
 > **Autor:???**
-> **GitHub: [@dieegopa](https://github.com/dieegopa)**   
+> **GitHub: [???](???)**   
 > **User on commit: `dieegopa`**
 
 Facilitar la lectura y modificación de tickets, permitiendo sólo la reducción de la cantidad y el estado. Si se tiene que devolver dinero se llamara a: **SharedVoucherService::printVoucher** para la impresión de uno. Cuando un producto pase a estado de commited, se debe cobrar el dinero que falta.
@@ -249,7 +249,7 @@ Gestionar la cuenta de los clientes, con auto registro y recuperación de contra
 
 ## `story: VAT Management`
 > **Autor: ???**
-> **GitHub: [SusanaGonzalezPereira](https://github.com/SusanaGonzalezPereira)**   
+> **GitHub: [???](???)**   
 > **User on commit: `SusanaGonzalezPereira`**
 
 Gestionar el Tax trimestral: A partir de un trimestre introducido por el usuario, el sistema devolverá el calculo del Tax para ese trimestre asociado a cada uno de los tipos de Tax. El año se divide en cuatro trimestres. Dado un trimestre se debe calcular el baseTax y valueTax, de todos los artículos sumados, de todos los tickets creados en el trimestre de análisis, agrupados según los tres tipos de Tax:  SUPER_REDUCED("4"), REDUCED("10"), GENERAL("21").
@@ -257,7 +257,7 @@ Gestionar el Tax trimestral: A partir de un trimestre introducido por el usuario
 
 ## `story: Vouchers`
 > **Autor: ???**
-> **GitHub: [sergiogomesan8](???)**   
+> **GitHub: [???](???)**   
 > **User on commit: `sergiogomesan8`**
 
 Gestionar los vales. En la tienda no se devuelve dinero, se dan vales. Su referencia debe ser tipo UUID
