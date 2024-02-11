@@ -15,7 +15,7 @@
 ## `story: Advertising`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
-> **User on commit: `1257198442`**
+> **User on commit: `???`**
 
 Permitir mandar publicidad y ofertas a los clientes mediante email que llevan tiempo sin comprar.
 
@@ -33,7 +33,7 @@ class Advertising{reference:String; articleBarcode:String; userMobile:String; di
 ## `story: Budgets`
 > **Autor: ???**   
 > **GitHub: [???](???)**   
-> **User on commit: `Taras`**
+> **User on commit: `???`**
 
 Gestionar los presupuestos. Es similar a un ticket, pero sin la gestión de pago.
 ```typescript
@@ -56,7 +56,7 @@ Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Per
 ## `story: Customer Discount`
 > **Autor: ???**   
 > **GitHub:[???](???)**   
-> **User on commit: `jonander-upm`**
+> **User on commit: `???`**
 
 Gestionar el descuento de los clientes especiales, tienen descuento en todas sus compras siempre que sean superiores a una cantidad.
 ```typescript
@@ -68,7 +68,7 @@ class CustomerDiscount {user:User; note:String; registrationDate:LocalDate; disc
 ## `story: Customer Points`
 > **Autor: ???**
 > **GitHub: [???](???)**   
-> **User on commit: `unmandao`**
+> **User on commit: `???`**
 
 Gestionar los puntos de clientes. En función de la compra del usuario (de la cantidad) se darán una serie de puntos. Se almacena la fecha de la última vez que se añadieron puntos. Si durante un año, no se realizan compras, se pierden los puntos. Cuando se leen los puntos o se modifican, es un buen momento para comprobar su validez, pero existen otras opciones. Los puntos equivalen a dinero que se puede descontar en una compra, pero no puede superar al 50% del valor de la compra y hay un mínimo de puntos para canjear.
 ```typescript
@@ -82,7 +82,7 @@ class CustomerPoints{user:User; value:Integer; lastDate:LocalDate; }
 ## `story: Customer Reviews`
 > **Autor:???**
 > **GitHub: [???](???)**   
-> **User on commit: `Wenxiang`**
+> **User on commit: `???`**
 
 Gestión de votaciones con comentarios de los productos comprados, con valores 1..5, utilizando algún elemento visual, por ejemplo estrellas. Esta funcionalidad se encuentra en la página de Home, está programado en Spring.
 ```typescript
@@ -95,7 +95,7 @@ class Review{user:User; article:Article; stars:Integer; opinion:String}
 ## `story: Gift Tickets`
 > **Autor:???**
 > **GitHub: [???](???)**   
-> **User on commit: `shenHui-Cheng`**
+> **User on commit: `???`**
 
 Es un documento que referencia a un ticket con una `reference` no predecible. Se puede añadir un mensaje personalizado. La `reference` se imprime con el código QR
 ```typescript
@@ -121,7 +121,7 @@ Para la autenticación se realiza mediante Basic Auth, con usuario:'miw-upm' y c
 ## `story: Invoices`
 > **Autor: ???**
 > **GitHub: [???](???)**   
-> **User on commit: `daviwix`**
+> **User on commit: `???`**
 
 Implementar la creación de facturas. Deberá tener los datos completos del usuario (DNI, nombre completo y dirección completa). Cuando se cree una factura se debe calcular **baseTax** & **tax**. Un ticket puede tener solo una factura positiva y varias negativas. Tener en cuenta que cada artículo puede tener un Tax diferente. El precio de los artículos es con Tax incluido.
 Por cada articulo, se calcula: **baseTax=retailPrice/(1+Tax/100)** & **taxValue=retailPrice-baseTax**, se suma todo y en la factura se pone los totales.
@@ -141,7 +141,7 @@ class Invoice {identity:Integer; creationDate:date; baseTax:BigDecimal; taxValue
 ## `story: Offers`
 > **Autor: ???**
 > **GitHub: [???](???)**   
-> **User on commit: `Adrian`**
+> **User on commit: `???`**
 
 Una oferta es un conjunto de artículos donde se aplica un descuento (%) igual para todos los artículos. Se identifican por `reference`, que debe ser de tipo UUID.
 
@@ -176,8 +176,8 @@ Mostramos abajo un ejemplo sencillo, metiendo en el cuerpo el mensaje.
 ```
 ## `story: Stock Alarms`
 > **Autor: ???** 
-> **GitHub: [luisEnriqueLemus](https://github.com/luisEnriqueLemus)**   
-> **User on commit: `Luis Lemus`**
+> **GitHub: [???](???)**   
+> **User on commit: `???`**
 
 Establecer valores mínimos (con nivel WARNING y CRITICAL) de un conjunto de artículos. Los warning-critical específicos predominan respecto a los genéricos.
 ```typescript
@@ -190,7 +190,7 @@ class StockAlarmLine{Article:Article; warning:number; critical:number;}
 ## `story: Stock Audit`
 > **Autor:???**
 > **GitHub:[???](???)**   
-> **User on commit: `Juan Carlos`
+> **User on commit: `???`**
 
 Auditar el stock existente, en un momento dado. Cuando se abre una auditoría, se crea con la lista de todos los artículos. Poco a poco, se va mirando artículo a artículo el stock existente y si coincide con el teórico. Cuando se cierra deben quedar los artículos no auditados y la lista de artículo con su cantidad, que han tenido perdidas, y con el valor monetario de la perdida total. Una vez cerrado ya no se puede alterar.
 ```typescript
@@ -212,7 +212,7 @@ Asistencia técnica vía chat
 ## `story: Tickets`
 > **Autor:???**
 > **GitHub: [???](???)**   
-> **User on commit: `dieegopa`**
+> **User on commit: `???`**
 
 Facilitar la lectura y modificación de tickets, permitiendo sólo la reducción de la cantidad y el estado. Si se tiene que devolver dinero se llamara a: **SharedVoucherService::printVoucher** para la impresión de uno. Cuando un producto pase a estado de commited, se debe cobrar el dinero que falta.
 - [ ] En el menú de administración, al pulsar **Tickets**, cambia la vista para su gestión.
@@ -250,7 +250,7 @@ Gestionar la cuenta de los clientes, con auto registro y recuperación de contra
 ## `story: VAT Management`
 > **Autor: ???**
 > **GitHub: [???](???)**   
-> **User on commit: `SusanaGonzalezPereira`**
+> **User on commit: `???`**
 
 Gestionar el Tax trimestral: A partir de un trimestre introducido por el usuario, el sistema devolverá el calculo del Tax para ese trimestre asociado a cada uno de los tipos de Tax. El año se divide en cuatro trimestres. Dado un trimestre se debe calcular el baseTax y valueTax, de todos los artículos sumados, de todos los tickets creados en el trimestre de análisis, agrupados según los tres tipos de Tax:  SUPER_REDUCED("4"), REDUCED("10"), GENERAL("21").
 - [ ] Se solicita un trimestre de un año, y devuelve: año, trimestre, baseTax(4):?, valueTax(4):?, baseTax(10):?, valueTax(10):?, baseTax(21):?, valueTax(21):?, totalBaseTax y totalValueTax.
@@ -258,7 +258,7 @@ Gestionar el Tax trimestral: A partir de un trimestre introducido por el usuario
 ## `story: Vouchers`
 > **Autor: ???**
 > **GitHub: [???](???)**   
-> **User on commit: `sergiogomesan8`**
+> **User on commit: `???`**
 
 Gestionar los vales. En la tienda no se devuelve dinero, se dan vales. Su referencia debe ser tipo UUID
 ```typescript
