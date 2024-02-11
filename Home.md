@@ -66,18 +66,6 @@ interface Complaint{id:string; registrationDate:date; mobile: number; barcode: s
 - [ ] El cliente puede ver sus quejas, y puede actualizar la descripción. Tambien puede eliminarla si se arrepiente.
 - [ ] El empleado (MANAGER), puede establecer la respuesta y se evoluciona a cerrado. En este caso, el cliente, ya no la puede eliminar.
 
-## `story: Customer Discount`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
-
-Gestionar el descuento de los clientes especiales, tienen descuento en todas sus compras siempre que sean superiores a una cantidad.
-```typescript
-class CustomerDiscount {user:User; note:String; registrationDate:LocalDate; discount:Integer; minimmumPurchase:Integer; }
-```
-- [ ] En la pantalla del carrito de la compra, se debe poder aplicar el descuento a un cliente especial, a través de su móvil.
-- [ ] Permitir CRUD sobre los descuentos de clientes.
-
 ## `story: Credit Line`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
@@ -91,6 +79,19 @@ interface CreditSale{ticket:Ticket, payed:boolean}
 - [ ] En el menú de administración, crear una línea de crédito para un usuario.
 - [ ] En el proceso de pago de un ticket, ampliarlo para que se pueda pueda pagar con una línea de crédito. En este caso, el cash es 0, y no habrá ingresos en caja, pero se añade a la lista del cliente con el estado de no pagado.
 - [ ] En la administración, permitir que el cliente pague un conjunto de tickets pendientes. Esto solo se puede realizar con la caja abierta, y se debe alterar el estado de **cash** y **card**, dependiendo como pague, y añadiendo un mensaje al campo **note**, de la operación realizada.
+
+
+## `story: Customer Discount`
+> **Autor: ???**  
+> **GitHub:[???](???)**   
+> **User on commit: `???`**
+
+Gestionar el descuento de los clientes especiales, tienen descuento en todas sus compras siempre que sean superiores a una cantidad.
+```typescript
+class CustomerDiscount {user:User; note:String; registrationDate:LocalDate; discount:Integer; minimmumPurchase:Integer; }
+```
+- [ ] En la pantalla del carrito de la compra, se debe poder aplicar el descuento a un cliente especial, a través de su móvil.
+- [ ] Permitir CRUD sobre los descuentos de clientes.
 
 ## `story: Customer Accounts`
 > **Autor: ???**  
