@@ -323,19 +323,6 @@ Mostramos abajo un ejemplo sencillo, metiendo en el cuerpo el mensaje.
     "text": "Hello, world."
 }
 ```
-## `story: Stock Alarms`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
-
-Establecer valores mínimos (con nivel WARNING y CRITICAL) de un conjunto de artículos. Los warning-critical específicos predominan respecto a los genéricos.
-```typescript
-class StockAlarm{name:String; description:String; warning:Integer; critical:Integer; stockAlarmLines:StockAlarmLine[];}
-class StockAlarmLine{Article:Article; warning:number; critical:number;}
-```
-- [ ] Realizar el CRUD. Al trabajar con alarmas, siempre se debe mostrar el stock actual de cada artículo
-- [ ] Realizar una consulta de artículos que se encuentran en **WARNING** o **CRITICAL**
-
 ## `story: Staff`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
@@ -348,6 +335,20 @@ interface Staff{login:date; logout:date; user:User;}
 - [ ] Dado un empleado y un rango de días, listar las horas trabajadas de cada día.
 - [ ] Dado un empleado y un rango de meses, listar las horas trabajadas de cada mes.
 - [ ] Dar un informe mensual de las horas trabajadas por día entre todos los empleados, se puede elegir un mes cualquiera.
+
+
+## `story: Stock Alarms`
+> **Autor: ???**  
+> **GitHub:[???](???)**   
+> **User on commit: `???`**
+
+Establecer valores mínimos (con nivel WARNING y CRITICAL) de un conjunto de artículos. Los warning-critical específicos predominan respecto a los genéricos.
+```typescript
+class StockAlarm{name:String; description:String; warning:Integer; critical:Integer; stockAlarmLines:StockAlarmLine[];}
+class StockAlarmLine{Article:Article; warning:number; critical:number;}
+```
+- [ ] Realizar el CRUD. Al trabajar con alarmas, siempre se debe mostrar el stock actual de cada artículo
+- [ ] Realizar una consulta de artículos que se encuentran en **WARNING** o **CRITICAL**
 
 ## `story: Stock Audit`
 > **Autor: ???**  
