@@ -31,8 +31,8 @@ class Advertising{reference:String; articleBarcode:String; userMobile:String; di
 - [ ] En la página del carrito de la compra de Shop, añadir una nueva caja de texto para poder introducir el código promocional, y si se introduce, se aplica el descuento a los artículos del carrito cuando proceda.
 
 ## `story: Budgets`
-> **Autor: ???**   
-> **GitHub: [???](???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Gestionar los presupuestos. Es similar a un ticket, pero sin la gestión de pago.
@@ -43,8 +43,8 @@ class Budget {reference:String; creationDate:LocalDate; shoppings:Shopping[];}
 - [ ] Se permite rellenar un carro de la compra desde un presupuesto, si el precio hubiese cambiado, se le aplica el descuento necesario. La búsqueda es de tipo __like__, si la respuestas son varios, muestra un dialogo para que se elija entre las encontrados. Tienen una caducidad de un mes.
 
 ## `story: Cashier`
-> **Autor: ???**   
-> **GitHub: [???](???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Permitir procesar los cierres de caja.
@@ -56,7 +56,7 @@ Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Per
 
 
 ## `story: Customer Discount`
-> **Autor: ???**   
+> **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
 
@@ -68,8 +68,8 @@ class CustomerDiscount {user:User; note:String; registrationDate:LocalDate; disc
 - [ ] Permitir CRUD sobre los descuentos de clientes.
 
 ## `story: Credit Line`
-> **Autor: ???**   
-> **GitHub: [???](???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Gestionar una línea de crédito de clientes especiales.
@@ -82,8 +82,8 @@ interface CreditSale{ticket:Ticket, payed:boolean}
 - [ ] En la administración, permitir que el cliente pague un conjunto de tickets pendientes. Esto solo se puede realizar con la caja abierta, y se debe alterar el estado de **cash** y **card**, dependiendo como pague, y añadiendo un mensaje al campo **note**, de la operación realizada.
 
 ## `story: Customer Accounts`
-> **Autor: ???**   
-> **GitHub: [???](???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Gestionar la cuenta de los clientes, con auto registro y recuperación de contraseña.
@@ -92,8 +92,8 @@ Gestionar la cuenta de los clientes, con auto registro y recuperación de contra
 - [ ] En el dialogo de login, surge la posibilidad de recuperar la contraseña.
 
 ## `story: Customer Discount`
-> **Autor: ???**   
-> **GitHub: [???](???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Gestionar el descuento de los clientes especiales, tienen descuento en todas sus compras siempre que sean superiores a una cantidad.
@@ -104,8 +104,8 @@ interface CustomerDiscount {id:string; note:string; registrationDate:date; disco
 - [ ] Permitir CRUD sobre los descuentos de clientes.
 
 ## `story: Customer Points`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Gestionar los puntos de clientes. En función de la compra del usuario (de la cantidad) se darán una serie de puntos. Se almacena la fecha de la última vez que se añadieron puntos. Si durante un año, no se realizan compras, se pierden los puntos. Cuando se leen los puntos o se modifican, es un buen momento para comprobar su validez, pero eisten otras opciones. Los puntos equivalen a dinero que se puede descontar en una compra, pero no puede superar al 50% del valor de la compra y hay un mínimo de puntos para canjear.
@@ -118,8 +118,8 @@ interface CustomerPoints{value:number; lastDate:date; user:User;}
 - [ ] El usuario puede consultar los puntos dentro de su perfil.
 
 ## `story: Customer Reviews`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Gestión de votaciones con comentarios de los productos comprados, con valores 1..5, utilizando algún elemento visual, por ejemplo estrellas. Esta funcionalidad se encuentra en la página de Home.
@@ -131,8 +131,8 @@ interface Review{user:User; article:Article; stars:number; opinion: string}
 - [ ] Implementar un método que devuelve los artículos mas valorados, debe situarse en Home, y se resuelve en el menú secundario `adviser - Popular`. Esta relacionada con la historia `News`
 
 ## `story: Data Protection Act`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Ley de Protección de Datos. existen tres niveles:
@@ -151,8 +151,8 @@ interface Rgpd{type:RgpdType, agreement:byte[], user:User}
 - [ ] Te deja subir el fichero con el texto y firma, y se le asocia al cliente un nivel.
 
 ## `story: Gift Tickets`
-> **Autor:???**
-> **GitHub: [???](???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Es un documento que referencia a un ticket con una `reference` no predecible. Se puede añadir un mensaje personalizado. La `reference` se imprime con el código QR
@@ -163,8 +163,8 @@ class GiftTicket {reference:String; message:String; ticket:Ticket;}
 - [ ] Debe ser posible localizar un ticket a partir del ticket-regalo, en el CRUD tickets.
 
 ## `story: Github Issues`
-> **Autor: ???**   
-> **GitHub: [???](???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Conectar con GitHUb para la publicación de un issue por problemas con la aplicación.
@@ -177,8 +177,8 @@ Para mas información: https://docs.github.com/en/free-pro-team@latest/rest/refe
 Para la autenticación se realiza mediante Basic Auth, con usuario:'miw-upm' y clave '${GITHUB_SECRET}'. La api-key se debe solicitar al profesor y tenerla siempre oculta mediante variable de entorno. Se consigue en la ruta: `Perfil de cunta >> Settings > Developer settings > Personal access tokens` Si se utiliza en ejecución local, y no existe la variable de entorno, debe lanzar una excepción indicando el problema.
 
 ## `story: Invoices`
-> **Autor: ???**
-> **GitHub: [???](???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Implementar la creación de facturas. Deberá tener los datos completos del usuario (DNI, nombre completo y dirección completa). Cuando se cree una factura se debe calcular **baseTax** & **tax**. Un ticket puede tener solo una factura positiva y varias negativas. Tener en cuenta que cada artículo puede tener un Tax diferente. El precio de los artículos es con Tax incluido.
@@ -198,8 +198,8 @@ class Invoice {identity:Integer; creationDate:date; baseTax:BigDecimal; taxValue
 
 
 ## `story: Messengers`
-> **Autor: ???**
-> **GitHub: [???](???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Crear notas internas entre vendedores.
@@ -211,8 +211,8 @@ interface Message{fromUser:User; toUser:User; subject:string; text:string;}
 - [ ] Se puede consultar el historial de mensajes enviados o recibidos.
 
 ## `story: News`
-> **Autor: ???**
-> **GitHub: [???](???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Gestión de noticias en la pantalla principal
@@ -221,8 +221,8 @@ Gestión de noticias en la pantalla principal
 - [ ] En el menú segundario, `Top 5` aparecen los productos mas vendidos, en la última semana. Se deben mirar los tickets para calcular dicho valor
 
 ## `story: Offers`
-> **Autor: ???**
-> **GitHub: [???](???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Una oferta es un conjunto de artículos donde se aplica un descuento (%) igual para todos los artículos. Se identifican por `reference`, que debe ser de tipo UUID.
@@ -236,8 +236,8 @@ class Offer {reference:String; description:String; creationDate:LocalDate; expir
 - [ ] Se permite conocer los detalles completos a través de la URL, en entorno `dev`, http://localhost:4200/home/offers/WNX5uTC5SIeC60M6noyhWg. Esta URL debe ser pública.
 
 ## `story: Online Orders`
-> **Autor: ???**
-> **GitHub: [???](???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Gestionar la compra realizada directamente por nuestros clientes en la Web.
@@ -252,9 +252,9 @@ enum OnlineOrderState{PREPARING, SENT, DELIVERED}
 ![](https://github.com/miw-upm/betca-tpv/blob/main/docs/online-order.png)
 
 ## `story: Provider Orders`
-> **Autor: Mohammed Ben Dohhou Laouini**   
-> **GitHub: [@mbendohhoulaouini](https://github.com/mbendohhoulaouini)**   
-> **User on commit: `mbendohhoulaouini`**
+> **Autor: ???**  
+> **GitHub:[???](???)**   
+> **User on commit: `???`**
 
 Gestión de pedidos. Se organizarán por proveedor, es decir, un pedido solo puede tener productos de un proveedor. Deberá tener una lista de artículos con una cantidad pedida. Un pedido sin cerrar se podrá eliminar. Se permite modificar la cantidad pedida, antes de cerrar el pedido. Se podrá cerrar un pedido, poniendo la cantidad que realmente llego a tienda. Un vez cerrado no se puede modificar ni eliminar.
 ```typescript
@@ -269,15 +269,15 @@ interface OrderLine{articleBarcode:string, requiredAmount:number, finalAmount:nu
 ![](https://github.com/miw-upm/betca-tpv/blob/main/docs/order.png)
 
 ## `story: Refunds`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Gestión de devoluciones de pedidos on-line
 
 ## `story: Salespeople`
-> **Autor: ???**   
-> **GitHub: [@???](https://github.com/???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 
@@ -291,8 +291,8 @@ interface Salesperson{salesperson:User; ticket:Ticket}
 - [ ] Dado un mes o el mes en curso, ver las ventas de cada vendedor en el mes indicado, en orden descendiente por valor final vendido.
 
 ## `story: Slack Webhook`
-> **Autor: ???**   
-> **GitHub: [???](???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Conectar con Slack para la publicación de mensajes.
@@ -312,8 +312,8 @@ Mostramos abajo un ejemplo sencillo, metiendo en el cuerpo el mensaje.
 }
 ```
 ## `story: Stock Alarms`
-> **Autor: ???** 
-> **GitHub: [???](???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Establecer valores mínimos (con nivel WARNING y CRITICAL) de un conjunto de artículos. Los warning-critical específicos predominan respecto a los genéricos.
@@ -325,8 +325,8 @@ class StockAlarmLine{Article:Article; warning:number; critical:number;}
 - [ ] Realizar una consulta de artículos que se encuentran en **WARNING** o **CRITICAL**
 
 ## `story: Staff`
-> **Autor: ???**   
-> **GitHub: [???](???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Gestionar vendedores (operator & Manager). Gestiona la ficha de entrada y salida por día. Tiene que ser automático con el login-logout, pero se debe tener en cuenta que puede haber varios login-logout al día, pero sólo se almacena el primer login y el último logout.
@@ -338,7 +338,7 @@ interface Staff{login:date; logout:date; user:User;}
 - [ ] Dar un informe mensual de las horas trabajadas por día entre todos los empleados, se puede elegir un mes cualquiera.
 
 ## `story: Stock Audit`
-> **Autor:???**
+> **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
 
@@ -351,9 +351,9 @@ class ArticleLoss {barcode:string; amount:number;}
 - [ ] Realizar el CRUD, pero update solo antes de cerrar la auditoria.
 
 ## `story: Stock Manager`
-> **Autor: Viviana Castillo**   
-> **GitHub: [@vivicast](https://github.com/vivicast)**   
-> **User on commit: `Viviana Castillo`**
+> **Autor: ???**  
+> **GitHub:[???](???)**   
+> **User on commit: `???`**
 
 Ayudar a gestionar el stock.  Permite realizar búsquedas variadas.
 - [ ] Productos por debajo de un stock. El stock puede ser negativo, indicando que existen reservas del mismo.
@@ -362,9 +362,9 @@ Ayudar a gestionar el stock.  Permite realizar búsquedas variadas.
 - [ ] Dado un producto, te dice cuando llegará a stock 0
 
 ## `story: Tags`
-> **Autor: Jordy Arrese**   
-> **GitHub: [@jordyxt](https://github.com/jordyxt)**   
-> **User on commit: `Jordy Arrese`**
+> **Autor: ???**  
+> **GitHub:[???](???)**   
+> **User on commit: `???`**
 
 Agrupar artículos. Una etiqueta, se referencia por un nombre.
 ```typescript
@@ -377,16 +377,16 @@ interface Tag {name:string; group:string; description:string, articles:Article[]
 
 
 ## `story: Technical Support`
-> **Autor: ???**   
-> **GitHub: [???](???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Asistencia técnica vía chat
 - [ ] El cliente inicia un chat realizando una consulta técnica sobre un producto. El Empleado ve los chats abiertos y puede contestar a las consultas realizadas.
 
 ## `story: Tickets`
-> **Autor:???**
-> **GitHub: [???](???)**   
+> **Autor: ???**  
+> **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Facilitar la lectura y modificación de tickets, permitiendo sólo la reducción de la cantidad y el estado. Si se tiene que devolver dinero se llamara a: **SharedVoucherService::printVoucher** para la impresión de uno. Cuando un producto pase a estado de commited, se debe cobrar el dinero que falta.
