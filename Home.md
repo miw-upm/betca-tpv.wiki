@@ -68,9 +68,9 @@ class CustomerDiscount {user:User; note:String; registrationDate:LocalDate; disc
 - [ ] Permitir CRUD sobre los descuentos de clientes.
 
 ## `story: Credit Line`
-> **Autor: Pablo Guijarro Marco**   
-> **GitHub: [@PabloGuijarroMarco](https://github.com/PabloGuijarroMarco)**   
-> **User on commit: `PabloGuijarroMarco`**
+> **Autor: ???**   
+> **GitHub: [???](???)**   
+> **User on commit: `???`**
 
 Gestionar una línea de crédito de clientes especiales.
 ```typescript
@@ -82,9 +82,9 @@ interface CreditSale{ticket:Ticket, payed:boolean}
 - [ ] En la administración, permitir que el cliente pague un conjunto de tickets pendientes. Esto solo se puede realizar con la caja abierta, y se debe alterar el estado de **cash** y **card**, dependiendo como pague, y añadiendo un mensaje al campo **note**, de la operación realizada.
 
 ## `story: Customer Accounts`
-> **Autor: Héctor Muñoz Mérida**   
-> **GitHub: [@HectorElGrande](https://github.com/HectorElGrande)**   
-> **User on commit: `HectorElGrande`**
+> **Autor: ???**   
+> **GitHub: [???](???)**   
+> **User on commit: `???`**
 
 Gestionar la cuenta de los clientes, con auto registro y recuperación de contraseña.
 - [ ] Crear un recurso independiente "/customers", facilita toda la gestión de permisos, aunque se pueden reutilizar el resto de capa si asi se prefiere.
@@ -92,9 +92,9 @@ Gestionar la cuenta de los clientes, con auto registro y recuperación de contra
 - [ ] En el dialogo de login, surge la posibilidad de recuperar la contraseña.
 
 ## `story: Customer Discount`
-> **Autor: Belén García-Muñoz Ibáñez**   
-> **GitHub: [@bbelen6](https://github.com/bbelen6)**   
-> **User on commit: `bbelen6`**
+> **Autor: ???**   
+> **GitHub: [???](???)**   
+> **User on commit: `???`**
 
 Gestionar el descuento de los clientes especiales, tienen descuento en todas sus compras siempre que sean superiores a una cantidad.
 ```typescript
