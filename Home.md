@@ -150,35 +150,6 @@ interface Rgpd{type:RgpdType, agreement:byte[], user:User}
 - [ ] Además, te permite imprimir un texto con los datos del usuario y el texto legal.
 - [ ] Te deja subir el fichero con el texto y firma, y se le asocia al cliente un nivel.
 
-
-
-## `story: Customer Points`
-> **Autor: ???**
-> **GitHub: [???](???)**   
-> **User on commit: `???`**
-
-Gestionar los puntos de clientes. En función de la compra del usuario (de la cantidad) se darán una serie de puntos. Se almacena la fecha de la última vez que se añadieron puntos. Si durante un año, no se realizan compras, se pierden los puntos. Cuando se leen los puntos o se modifican, es un buen momento para comprobar su validez, pero existen otras opciones. Los puntos equivalen a dinero que se puede descontar en una compra, pero no puede superar al 50% del valor de la compra y hay un mínimo de puntos para canjear.
-```typescript
-class CustomerPoints{user:User; value:Integer; lastDate:LocalDate; }
-```
-- [ ] En el carrito de la compra, se permite el consumo de puntos de un usuario.
-- [ ] Cuando se realiza una compra, si el ticket tiene asociado un usuario, añadir los puntos.
-- [ ] Si un ticket está asociado a un usuario, en la impresión del ticket se le indica los puntos acumulados hasta el momento.
-- [ ] El usuario puede consultar los puntos dentro de su perfil.
-
-## `story: Customer Reviews`
-> **Autor:???**
-> **GitHub: [???](???)**   
-> **User on commit: `???`**
-
-Gestión de votaciones con comentarios de los productos comprados, con valores 1..5, utilizando algún elemento visual, por ejemplo estrellas. Esta funcionalidad se encuentra en la página de Home, está programado en Spring.
-```typescript
-class Review{user:User; article:Article; stars:Integer; opinion:String}
-```
-- [ ] El usuario puede ver sus productos comprados, y valorar cada uno de ellos con un voto (stars) (1..5) y un comentario.
-- [ ] El usuario puede cambiar sus valoraciones.
-- [ ] Implementar un método que devuelve los artículos mas valorados, debe situarse en Home, y se resuelve en el menú secundario `adviser - Popular`. Esta relacionada con la historia `News`
-
 ## `story: Gift Tickets`
 > **Autor:???**
 > **GitHub: [???](???)**   
@@ -225,6 +196,30 @@ class Invoice {identity:Integer; creationDate:date; baseTax:BigDecimal; taxValue
 - [ ] Se puede modificar una factura, pero sólo los datos del usuario.
 - [ ] En el servicio de facturas, se podrá crear una factura negativa a partir de una devolución. Se debe sincronizar con la práctica de `Ticket`.
 
+
+## `story: Messengers`
+> **Autor: ???**
+> **GitHub: [???](???)**   
+> **User on commit: `???`**
+
+Crear notas internas entre vendedores.
+```typescript
+interface Message{fromUser:User; toUser:User; subject:string; text:string;}
+```
+- [ ] Cuando se realiza el login, si existe mensaje pendiente, se muestra con un dialogo emergente.
+- [ ] En el menú de administración, Se puede crear un mensaje nuevo.
+- [ ] Se puede consultar el historial de mensajes enviados o recibidos.
+
+## `story: News`
+> **Autor: ???**
+> **GitHub: [???](???)**   
+> **User on commit: `???`**
+
+Gestión de noticias en la pantalla principal
+- [ ] En el menú segundario, `adviser` si se elige `New` aparecen los productos nuevos, se presenta en tipo carrusel. Este se ejecuta de forma automática al cargar la página. Se considera nuevo si su fecha de creación esta entre los X días anteriores.
+- [ ] En el menú segundario, `adviser` si se elige `Popular` aparecen los productos más populares, se presenta en tipo carrusel. Los más populares son aquellos con mejores votaciones, pero esto se debe calcular en la historia `Reviews`, en esta historia simplemente se realiza un método mock de devuelve una lista fija de artículos.
+- [ ] En el menú segundario, `Top 5` aparecen los productos mas vendidos, en la última semana. Se deben mirar los tickets para calcular dicho valor
+
 ## `story: Offers`
 > **Autor: ???**
 > **GitHub: [???](???)**   
@@ -239,6 +234,61 @@ class Offer {reference:String; description:String; creationDate:LocalDate; expir
 - [ ] En la pantalla del carrito de la compra, si se escribe la referencia de la oferta, revisa el carrito de la compra y se lo aplica a los artículos que la tienen.
 - [ ] Se permite imprimir con código QR de la URL, con la referencia de la oferta, descripción, fecha caducidad.
 - [ ] Se permite conocer los detalles completos a través de la URL, en entorno `dev`, http://localhost:4200/home/offers/WNX5uTC5SIeC60M6noyhWg. Esta URL debe ser pública.
+
+## `story: Online Orders`
+> **Autor: ???**
+> **GitHub: [???](???)**   
+> **User on commit: `???`**
+
+Gestionar la compra realizada directamente por nuestros clientes en la Web.
+```typescript
+interface OnlineOrder {reference:string; state:OnlineOrderState; deliveryDate:date; ticket:Ticket;}
+enum OnlineOrderState{PREPARING, SENT, DELIVERED}
+```
+- [ ] Realizar la cesta de la compra. Al final se utiliza el recurso Ticket para crear primero un ticket, con todos sus productos a no entregados, y luego se crea el pedido. El pago es contra rembolso.
+- [ ] Un cliente, si está logeado, en el perfil, puede ver sus pedidos y el estado en que se encuentran.
+- [ ] En el menú de administración, se puede hacer evolucionar un pedido online. El estado de los productos del ticket, tienen que ser coherentes con el estado del pedido.
+
+![](https://github.com/miw-upm/betca-tpv/blob/main/docs/online-order.png)
+
+## `story: Provider Orders`
+> **Autor: Mohammed Ben Dohhou Laouini**   
+> **GitHub: [@mbendohhoulaouini](https://github.com/mbendohhoulaouini)**   
+> **User on commit: `mbendohhoulaouini`**
+
+Gestión de pedidos. Se organizarán por proveedor, es decir, un pedido solo puede tener productos de un proveedor. Deberá tener una lista de artículos con una cantidad pedida. Un pedido sin cerrar se podrá eliminar. Se permite modificar la cantidad pedida, antes de cerrar el pedido. Se podrá cerrar un pedido, poniendo la cantidad que realmente llego a tienda. Un vez cerrado no se puede modificar ni eliminar.
+```typescript
+interface Order{reference:string, description:string, providerCompany:string, openingDate:date, closingDate:date, orderLines:OrdenLine[]}
+interface OrderLine{articleBarcode:string, requiredAmount:number, finalAmount:number}
+```
+- [ ] Realizar el CRUD con las limitaciones expuestas.
+- [ ] Permitir crear un pedido a partir de algún pedido anterior.
+- [ ] Cuando se crea un pedido, en el back-end, se llamara al servicio de ticket-tracking, para actualizar el estado de los artículos pendientes de entregar a REQUIRE_PROVIDER en los tickets. Sincronizarse con la práctica de Ticket-tracking.
+- [ ] Cuando se cierra un pedido, en el back-end, se llamara al servicio de ticket-tracking, para actualizar el estado de los artículos pendientes de entregar a IN_STOCK en los tickets. Sincronizarse con la práctica de Ticket-tracking.
+
+![](https://github.com/miw-upm/betca-tpv/blob/main/docs/order.png)
+
+## `story: Refunds`
+> **Autor: ???**   
+> **GitHub: [@???](https://github.com/???)**   
+> **User on commit: `???`**
+
+Gestión de devoluciones de pedidos on-line
+
+## `story: Salespeople`
+> **Autor: ???**   
+> **GitHub: [@???](https://github.com/???)**   
+> **User on commit: `???`**
+
+
+Asociar los tickets a los vendedores.
+```typescript
+interface Salesperson{salesperson:User; ticket:Ticket}
+```
+- [ ] En el proceso de creación de tickets, **check-out**, asociar al ticket el vendedor. Debe aparecer en la impresión del ticket el nombre del vendedor, dentro del campo **note** del ticket.
+- [ ] En el menú de administración, **Salespeople**, se pueden realizar buscas varias.
+- [ ] Dado un vendedor y un rango de fechas, ver sus ventas por días, especificando: tickets, artículos y valor final.
+- [ ] Dado un mes o el mes en curso, ver las ventas de cada vendedor en el mes indicado, en orden descendiente por valor final vendido.
 
 ## `story: Slack Webhook`
 > **Autor: ???**   
@@ -274,6 +324,19 @@ class StockAlarmLine{Article:Article; warning:number; critical:number;}
 - [ ] Realizar el CRUD. Al trabajar con alarmas, siempre se debe mostrar el stock actual de cada artículo
 - [ ] Realizar una consulta de artículos que se encuentran en **WARNING** o **CRITICAL**
 
+## `story: Staff`
+> **Autor: ???**   
+> **GitHub: [???](???)**   
+> **User on commit: `???`**
+
+Gestionar vendedores (operator & Manager). Gestiona la ficha de entrada y salida por día. Tiene que ser automático con el login-logout, pero se debe tener en cuenta que puede haber varios login-logout al día, pero sólo se almacena el primer login y el último logout.
+```typescript
+interface Staff{login:date; logout:date; user:User;}
+```
+- [ ] Dado un empleado y un rango de días, listar las horas trabajadas de cada día.
+- [ ] Dado un empleado y un rango de meses, listar las horas trabajadas de cada mes.
+- [ ] Dar un informe mensual de las horas trabajadas por día entre todos los empleados, se puede elegir un mes cualquiera.
+
 ## `story: Stock Audit`
 > **Autor:???**
 > **GitHub:[???](???)**   
@@ -286,6 +349,31 @@ class ArticleLoss {barcode:string; amount:number;}
 ```
 - [ ] En la administración, **Stock Audit**, realizar la gestión de la auditoría.
 - [ ] Realizar el CRUD, pero update solo antes de cerrar la auditoria.
+
+## `story: Stock Manager`
+> **Autor: Viviana Castillo**   
+> **GitHub: [@vivicast](https://github.com/vivicast)**   
+> **User on commit: `Viviana Castillo`**
+
+Ayudar a gestionar el stock.  Permite realizar búsquedas variadas.
+- [ ] Productos por debajo de un stock. El stock puede ser negativo, indicando que existen reservas del mismo.
+- [ ] Productos vendidos en un determinado rango.
+- [ ] Ayuda a predecir el stock de futuro. Dado un producto, te indica que stock va haber a lo largo del tiempo.
+- [ ] Dado un producto, te dice cuando llegará a stock 0
+
+## `story: Tags`
+> **Autor: Jordy Arrese**   
+> **GitHub: [@jordyxt](https://github.com/jordyxt)**   
+> **User on commit: `Jordy Arrese`**
+
+Agrupar artículos. Una etiqueta, se referencia por un nombre.
+```typescript
+interface Tag {name:string; group:string; description:string, articles:Article[];}
+```
+- [ ] En el menú de administración, permitir la creación, lectura, modificación y borrado de etiquetas (CRUD).
+- [ ] Dar funcionalidad al menú `Adviser` de la página `Home` listando un conjunto de artículos asociados a la etiqueta. Permitir añadir a la cesta de la compra el artículo (**ShoppingBasketService**).
+
+![](https://github.com/miw-upm/betca-tpv/blob/main/docs/tag.png)
 
 
 ## `story: Technical Support`
