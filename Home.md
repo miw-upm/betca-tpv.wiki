@@ -53,6 +53,8 @@ Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Per
 - [ ] Tiene un filtro para buscar el mes presente, un mes concreto, año presente o un año concreto.
 - [ ] Después de buscar, muestra al principio de la página, los totales.
 
+
+
 ## `story: Customer Discount`
 > **Autor: ???**   
 > **GitHub:[???](???)**   
@@ -64,6 +66,91 @@ class CustomerDiscount {user:User; note:String; registrationDate:LocalDate; disc
 ```
 - [ ] En la pantalla del carrito de la compra, se debe poder aplicar el descuento a un cliente especial, a través de su móvil.
 - [ ] Permitir CRUD sobre los descuentos de clientes.
+
+## `story: Credit Line`
+> **Autor: Pablo Guijarro Marco**   
+> **GitHub: [@PabloGuijarroMarco](https://github.com/PabloGuijarroMarco)**   
+> **User on commit: `PabloGuijarroMarco`**
+
+Gestionar una línea de crédito de clientes especiales.
+```typescript
+interface Credit{reference:string; users:User; sales:CreditSale[] }
+interface CreditSale{ticket:Ticket, payed:boolean}
+```
+- [ ] En el menú de administración, crear una línea de crédito para un usuario.
+- [ ] En el proceso de pago de un ticket, ampliarlo para que se pueda pueda pagar con una línea de crédito. En este caso, el cash es 0, y no habrá ingresos en caja, pero se añade a la lista del cliente con el estado de no pagado.
+- [ ] En la administración, permitir que el cliente pague un conjunto de tickets pendientes. Esto solo se puede realizar con la caja abierta, y se debe alterar el estado de **cash** y **card**, dependiendo como pague, y añadiendo un mensaje al campo **note**, de la operación realizada.
+
+## `story: Customer Accounts`
+> **Autor: Héctor Muñoz Mérida**   
+> **GitHub: [@HectorElGrande](https://github.com/HectorElGrande)**   
+> **User on commit: `HectorElGrande`**
+
+Gestionar la cuenta de los clientes, con auto registro y recuperación de contraseña.
+- [ ] Crear un recurso independiente "/customers", facilita toda la gestión de permisos, aunque se pueden reutilizar el resto de capa si asi se prefiere.
+- [ ] En el dialogo de login, surge la posibilidad de darse de alta como nuevo usuario, mostrando un dialogo independiente.
+- [ ] En el dialogo de login, surge la posibilidad de recuperar la contraseña.
+
+## `story: Customer Discount`
+> **Autor: Belén García-Muñoz Ibáñez**   
+> **GitHub: [@bbelen6](https://github.com/bbelen6)**   
+> **User on commit: `bbelen6`**
+
+Gestionar el descuento de los clientes especiales, tienen descuento en todas sus compras siempre que sean superiores a una cantidad.
+```typescript
+interface CustomerDiscount {id:string; note:string; registrationDate:date; discount:number; minimmumPurchase:number; user:User;}
+```
+- [ ] En la pantalla del carrito de la compra, se debe poder aplicar el descuento a un cliente especial, a través de su móvil.
+- [ ] Permitir CRUD sobre los descuentos de clientes.
+
+## `story: Customer Points`
+> **Autor: ???**   
+> **GitHub: [@???](https://github.com/???)**   
+> **User on commit: `???`**
+
+Gestionar los puntos de clientes. En función de la compra del usuario (de la cantidad) se darán una serie de puntos. Se almacena la fecha de la última vez que se añadieron puntos. Si durante un año, no se realizan compras, se pierden los puntos. Cuando se leen los puntos o se modifican, es un buen momento para comprobar su validez, pero eisten otras opciones. Los puntos equivalen a dinero que se puede descontar en una compra, pero no puede superar al 50% del valor de la compra y hay un mínimo de puntos para canjear.
+```typescript
+interface CustomerPoints{value:number; lastDate:date; user:User;}
+```
+- [ ] En el carrito de la compra, se permite el consumo de puntos de un usuario.
+- [ ] Cuando se realiza una compra, si el ticket tiene asociado un usuario, añadir los puntos.
+- [ ] Si un ticket está asociado a un usuario, en la impresión del ticket se le indica los puntos acumulados hasta el momento.
+- [ ] El usuario puede consultar los puntos dentro de su perfil.
+
+## `story: Customer Reviews`
+> **Autor: Rafael Tomé Ruiz**   
+> **GitHub: [@MRxRafi](https://github.com/MRxRafi)**   
+> **User on commit: `MRxRafi`**
+
+Gestión de votaciones con comentarios de los productos comprados, con valores 1..5, utilizando algún elemento visual, por ejemplo estrellas. Esta funcionalidad se encuentra en la página de Home.
+```typescript
+interface Review{user:User; article:Article; stars:number; opinion: string}
+```
+- [ ] El usuario puede ver sus productos comprados, y valorar cada uno de ellos con un voto (stars) (1..5) y un comentario.
+- [ ] El usuario puede cambiar sus valoraciones.
+- [ ] Implementar un método que devuelve los artículos mas valorados, debe situarse en Home, y se resuelve en el menú secundario `adviser - Popular`. Esta relacionada con la historia `News`
+
+## `story: Data Protection Act`
+> **Autor: Jaime Pérez Porras**   
+> **GitHub: [@JaimeP-MIW](https://github.com/JaimeP-MIW)**   
+> **User on commit: `JaimeP-MIW`**
+
+Ley de Protección de Datos. existen tres niveles:
+* Básico Se conceden permisos para registrar los datos única y exclusivamente para realizar correctamente la compra y envío de los productos de la tienda.
+* Medio: Además del anterior, el usuario concede permisos para que se realicen envíos informándole de ofertas u oportunidades especiales para adquirir productos en oferta.
+* Avanzado: Incluye todo lo del contrato medio, y además el usuario concede permiso para que la empresa ceda sus datos a terceros.
+  El texto a firmar podría ser:
+  [una aproximación del texto a imprimir para firmar](https://github.com/miw-upm/betca-tpv/blob/main/docs/data-protection-act.txt)
+
+```typescript
+enum RgpdType{BASIC,MEDIUM,AVANCE}
+interface Rgpd{type:RgpdType, agreement:byte[], user:User}
+```
+- [ ] En el menú de administración, en **Data Protection Act**, dado un usuario, te informa si tiene aceptado el tratamiento de datos, y te deja bajarte el texto firmado.
+- [ ] Además, te permite imprimir un texto con los datos del usuario y el texto legal.
+- [ ] Te deja subir el fichero con el texto y firma, y se le asocia al cliente un nivel.
+
+
 
 ## `story: Customer Points`
 > **Autor: ???**
