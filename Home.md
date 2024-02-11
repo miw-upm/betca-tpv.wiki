@@ -53,7 +53,18 @@ Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Per
 - [ ] Tiene un filtro para buscar el mes presente, un mes concreto, año presente o un año concreto.
 - [ ] Después de buscar, muestra al principio de la página, los totales.
 
+## `story: Complaints`
+> **Autor: ???**  
+> **GitHub:[???](???)**   
+> **User on commit: `???`**
 
+Quejas de productos comprados. Son quejas por productos que no son satisfactorios, porque no cumplen las espectativas.
+```typescript
+interface Complaint{id:string; registrationDate:date; mobile: number; barcode: string; description: string, state: OpenedClosed; reply: string;}
+```
+- [ ] El cliente, una vez logeado, puede poner una reclamación.
+- [ ] El cliente puede ver sus quejas, y puede actualizar la descripción. Tambien puede eliminarla si se arrepiente.
+- [ ] El empleado (MANAGER), puede establecer la respuesta y se evoluciona a cerrado. En este caso, el cliente, ya no la puede eliminar.
 
 ## `story: Customer Discount`
 > **Autor: ???**  
