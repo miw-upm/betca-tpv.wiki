@@ -13,7 +13,7 @@
 - [X] Crear las arquitecturas de los proyectos & Core.
 
 ## `story: Advertising`
-> **Autor: Jiaming SHI**   
+> **Autor: ???**
 > **GitHub: [@Jiaming-SHI](https://github.com/1257198442)**   
 > **User on commit: `1257198442`**
 
@@ -31,7 +31,7 @@ class Advertising{reference:String; articleBarcode:String; userMobile:String; di
 - [ ] En la página del carrito de la compra de Shop, añadir una nueva caja de texto para poder introducir el código promocional, y si se introduce, se aplica el descuento a los artículos del carrito cuando proceda.
 
 ## `story: Budgets`
-> **Autor: Taras Podolchak**   
+> **Autor: ???**   
 > **GitHub: [taras-podolchak](https://github.com/taras-podolchak)**   
 > **User on commit: `Taras`**
 
@@ -54,7 +54,7 @@ Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Per
 - [ ] Después de buscar, muestra al principio de la página, los totales.
 
 ## `story: Customer Discount`
-> **Autor: Jon Ander Gainzarain**   
+> **Autor: ???** 
 > **GitHub: [jonander-upm](???)**   
 > **User on commit: `jonander-upm`**
 
@@ -66,7 +66,7 @@ class CustomerDiscount {user:User; note:String; registrationDate:LocalDate; disc
 - [ ] Permitir CRUD sobre los descuentos de clientes.
 
 ## `story: Customer Points`
-> **Autor: David Bausela**   
+> **Autor: ???**
 > **GitHub: [unmandao](https://github.com/unmandao)**   
 > **User on commit: `unmandao`**
 
@@ -80,7 +80,7 @@ class CustomerPoints{user:User; value:Integer; lastDate:LocalDate; }
 - [ ] El usuario puede consultar los puntos dentro de su perfil.
 
 ## `story: Customer Reviews`
-> **Autor: Wenxiang Wang**   
+> **Autor:???**
 > **GitHub: [@sosossss](https://github.com/sosossss)**   
 > **User on commit: `Wenxiang`**
 
@@ -93,7 +93,7 @@ class Review{user:User; article:Article; stars:Integer; opinion:String}
 - [ ] Implementar un método que devuelve los artículos mas valorados, debe situarse en Home, y se resuelve en el menú secundario `adviser - Popular`. Esta relacionada con la historia `News`
 
 ## `story: Gift Tickets`
-> **Autor: Shenhui Cheng**   
+> **Autor:???**
 > **GitHub: [@shenHui-Cheng](https://github.com/shenHui-Cheng)**   
 > **User on commit: `shenHui-Cheng`**
 
@@ -119,7 +119,7 @@ Para mas información: https://docs.github.com/en/free-pro-team@latest/rest/refe
 Para la autenticación se realiza mediante Basic Auth, con usuario:'miw-upm' y clave '${GITHUB_SECRET}'. La api-key se debe solicitar al profesor y tenerla siempre oculta mediante variable de entorno. Se consigue en la ruta: `Perfil de cunta >> Settings > Developer settings > Personal access tokens` Si se utiliza en ejecución local, y no existe la variable de entorno, debe lanzar una excepción indicando el problema.
 
 ## `story: Invoices`
-> **Autor: David López Gracia**   
+> **Autor: ???**
 > **GitHub: [daviwix](https://github.com/daviwix)**   
 > **User on commit: `daviwix`**
 
@@ -139,7 +139,7 @@ class Invoice {identity:Integer; creationDate:date; baseTax:BigDecimal; taxValue
 - [ ] En el servicio de facturas, se podrá crear una factura negativa a partir de una devolución. Se debe sincronizar con la práctica de `Ticket`.
 
 ## `story: Offers`
-> **Autor: Adrián Callejo**   
+> **Autor: ???**
 > **GitHub: [AdrianCV412](https://github.com/AdrianCV412)**   
 > **User on commit: `Adrian`**
 
@@ -175,7 +175,7 @@ Mostramos abajo un ejemplo sencillo, metiendo en el cuerpo el mensaje.
 }
 ```
 ## `story: Stock Alarms`
-> **Autor: Luis Enrique Lemus**   
+> **Autor: ???** 
 > **GitHub: [luisEnriqueLemus](https://github.com/luisEnriqueLemus)**   
 > **User on commit: `Luis Lemus`**
 
@@ -188,7 +188,7 @@ class StockAlarmLine{Article:Article; warning:number; critical:number;}
 - [ ] Realizar una consulta de artículos que se encuentran en **WARNING** o **CRITICAL**
 
 ## `story: Stock Audit`
-> **Autor: Juan Carlos Márquez**   
+> **Autor:???**
 > **GitHub:[@jcmquintero](https://github.com/jcmquintero)**   
 > **User on commit: `Juan Carlos`
 
@@ -210,7 +210,7 @@ Asistencia técnica vía chat
 - [ ] El cliente inicia un chat realizando una consulta técnica sobre un producto. El Empleado ve los chats abiertos y puede contestar a las consultas realizadas.
 
 ## `story: Tickets`
-> **Autor: Diego Padilla**   
+> **Autor:???**
 > **GitHub: [@dieegopa](https://github.com/dieegopa)**   
 > **User on commit: `dieegopa`**
 
@@ -248,7 +248,7 @@ Gestionar la cuenta de los clientes, con auto registro y recuperación de contra
 
 
 ## `story: VAT Management`
-> **Autor: Susana González Pereira**   
+> **Autor: ???**
 > **GitHub: [SusanaGonzalezPereira](https://github.com/SusanaGonzalezPereira)**   
 > **User on commit: `SusanaGonzalezPereira`**
 
@@ -256,7 +256,7 @@ Gestionar el Tax trimestral: A partir de un trimestre introducido por el usuario
 - [ ] Se solicita un trimestre de un año, y devuelve: año, trimestre, baseTax(4):?, valueTax(4):?, baseTax(10):?, valueTax(10):?, baseTax(21):?, valueTax(21):?, totalBaseTax y totalValueTax.
 
 ## `story: Vouchers`
-> **Autor: Sergio Gómez Sánchez**   
+> **Autor: ???**
 > **GitHub: [sergiogomesan8](???)**   
 > **User on commit: `sergiogomesan8`**
 
