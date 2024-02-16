@@ -364,9 +364,9 @@ class ArticleLoss {barcode:string; amount:number;}
 - [ ] Realizar el CRUD, pero update solo antes de cerrar la auditoria.
 
 ## `story: Stock Manager`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: Manuel Calvo Martín**  
+> **GitHub:[@athenyx04](https://github.com/Athenyx04)**   
+> **User on commit: `Manuel Calvo Martín`**
 
 Ayudar a gestionar el stock.  Permite realizar búsquedas variadas.
 - [ ] Productos por debajo de un stock. El stock puede ser negativo, indicando que existen reservas del mismo.
