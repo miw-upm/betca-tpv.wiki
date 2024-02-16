@@ -67,9 +67,9 @@ interface Complaint{id:string; registrationDate:date; mobile: number; barcode: s
 - [ ] El empleado (MANAGER), puede establecer la respuesta y se evoluciona a cerrado. En este caso, el cliente, ya no la puede eliminar.
 
 ## `story: Credit Line`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: Daniel Reynés Fernández **
+> **GitHub:[@dreynes](https://github.com/dreynes)**   
+> **User on commit: `dereynes`**
 
 Gestionar una línea de crédito de clientes especiales.
 ```typescript
