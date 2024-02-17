@@ -375,7 +375,7 @@ Ayudar a gestionar el stock.  Permite realizar búsquedas variadas.
 - [ ] Dado un producto, te dice cuando llegará a stock 0
 
 ## `story: Tags`
-> **Autor: ???**  
+> **Autor: David Yareth Macaya Albericio**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
 
