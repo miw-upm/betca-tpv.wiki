@@ -104,18 +104,6 @@ Gestionar la cuenta de los clientes, con auto registro y recuperación de contra
 - [ ] En el dialogo de login, surge la posibilidad de darse de alta como nuevo usuario, mostrando un dialogo independiente.
 - [ ] En el dialogo de login, surge la posibilidad de recuperar la contraseña.
 
-## `story: Customer Discount`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
-
-Gestionar el descuento de los clientes especiales, tienen descuento en todas sus compras siempre que sean superiores a una cantidad.
-```typescript
-interface CustomerDiscount {id:string; note:string; registrationDate:date; discount:number; minimmumPurchase:number; user:User;}
-```
-- [ ] En la pantalla del carrito de la compra, se debe poder aplicar el descuento a un cliente especial, a través de su móvil.
-- [ ] Permitir CRUD sobre los descuentos de clientes.
-
 ## `story: Customer Points`
 > **Autor: Bate Ye**  
 > **GitHub:[@bate-ye-edo](https://github.com/bate-ye-edo)**   
