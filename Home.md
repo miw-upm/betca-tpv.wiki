@@ -377,7 +377,7 @@ Ayudar a gestionar el stock.  Permite realizar búsquedas variadas.
 ## `story: Tags`
 > **Autor: David Yareth Macaya Albericio**  
 > **GitHub: [@DavidYareth](https://github.com/DavidYareth)**      
-> **User on commit: `???`**
+> **User on commit: `DavidYareth`**
 
 Agrupar artículos. Una etiqueta, se referencia por un nombre.
 ```typescript
