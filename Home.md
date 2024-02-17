@@ -304,7 +304,7 @@ interface Salesperson{salesperson:User; ticket:Ticket}
 
 ## `story: Slack Webhook`
 > **Autor: Ricardo Vente**  
-> **GitHub:[rvemon](https://github.com/rvemon)**   
+> **GitHub: [@rvemon](https://github.com/rvemon)**   
 > **User on commit: `???`**
 
 Conectar con Slack para la publicación de mensajes.
