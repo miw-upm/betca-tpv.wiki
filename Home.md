@@ -303,8 +303,8 @@ interface Salesperson{salesperson:User; ticket:Ticket}
 - [ ] Dado un mes o el mes en curso, ver las ventas de cada vendedor en el mes indicado, en orden descendiente por valor final vendido.
 
 ## `story: Slack Webhook`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
+> **Autor: Ricardo Vente**  
+> **GitHub:[rvemon](https://github.com/rvemon)**   
 > **User on commit: `???`**
 
 Conectar con Slack para la publicación de mensajes.
