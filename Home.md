@@ -133,7 +133,7 @@ interface Review{user:User; article:Article; stars:number; opinion: string}
 
 ## `story: Data Protection Act`
 > **Autor: Yifan Jin**  
-> **GitHub:[jyf0209](https://github.com/jyf0209)**   
+> **GitHub:[@jyf0209](https://github.com/jyf0209)**   
 > **User on commit: `jinyifan`**
 
 Ley de Protección de Datos. existen tres niveles:
