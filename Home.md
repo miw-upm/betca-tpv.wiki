@@ -119,9 +119,9 @@ interface CustomerPoints{value:number; lastDate:date; user:User;}
 - [ ] El usuario puede consultar los puntos dentro de su perfil.
 
 ## `story: Customer Reviews`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor:  meyang**  
+> **GitHub:[@Meng80](https://github.com/Meng80)**   
+> **User on commit: `Meng80`**
 
 Gestión de votaciones con comentarios de los productos comprados, con valores 1..5, utilizando algún elemento visual, por ejemplo estrellas. Esta funcionalidad se encuentra en la página de Home.
 ```typescript
