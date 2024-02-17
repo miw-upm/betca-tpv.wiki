@@ -281,9 +281,9 @@ interface OrderLine{articleBarcode:string, requiredAmount:number, finalAmount:nu
 ![](https://github.com/miw-upm/betca-tpv/blob/main/docs/order.png)
 
 ## `story: Refunds`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: Igor Lopez**  
+> **GitHub:[@IgorLopezSalazar](https://github.com/IgorLopezSalazar)**   
+> **User on commit: `IgorLopezSalazar`**
 
 Gestión de devoluciones de pedidos on-line
 
