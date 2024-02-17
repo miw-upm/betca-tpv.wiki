@@ -70,7 +70,7 @@ interface Complaint{id:string; registrationDate:date; mobile: number; barcode: s
 ## `story: Credit Line`
 > **Autor: Daniel Reynés Fernández**   
 > **GitHub:[@dreynes](https://github.com/dreynes)**   
-> **User on commit: `dereynes`**
+> **User on commit: `dreynes`**
 
 Gestionar una línea de crédito de clientes especiales.
 ```typescript
