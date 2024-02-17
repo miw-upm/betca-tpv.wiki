@@ -436,7 +436,7 @@ Gestionar la cuenta de los clientes, con auto registro y recuperación de contra
 
 
 ## `story: VAT Management`
-> **Autor: ???**
+> **Autor: Juan Carlos Guillén Soto**
 > **GitHub: [???](???)**   
 > **User on commit: `???`**
 
