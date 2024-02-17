@@ -288,9 +288,9 @@ interface OrderLine{articleBarcode:string, requiredAmount:number, finalAmount:nu
 Gestión de devoluciones de pedidos on-line
 
 ## `story: Salespeople`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: Marta Hidalgo**  
+> **GitHub: [Martahc](https://github.com/Martahc)**   
+> **User on commit: `Martahc `**
 
 
 Asociar los tickets a los vendedores.
