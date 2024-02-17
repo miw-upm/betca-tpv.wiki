@@ -41,6 +41,7 @@ class Budget {reference:String; creationDate:LocalDate; shoppings:Shopping[];}
 ```
 - [ ] Una vez relleno un carro de la compra, si se pulsa **Budge** se genera el presupuesto con código QR de la referencia.
 - [ ] Se permite rellenar un carro de la compra desde un presupuesto, si el precio hubiese cambiado, se le aplica el descuento necesario. La búsqueda es de tipo __like__, si la respuestas son varios, muestra un dialogo para que se elija entre las encontrados. Tienen una caducidad de un mes.
+- [ ] En el menú de presupuestos, permitir la visualización de presupuestos.
 
 ## `story: Cashier`
 > **Autor: ???**  
