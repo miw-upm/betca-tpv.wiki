@@ -83,7 +83,7 @@ interface CreditSale{ticket:Ticket, payed:boolean}
 
 ## `story: Customer Discount`
 > **Autor: Le Liu**  
-> **GitHub:[99nnss](https://github.com/99nnss)**   
+> **GitHub:[@99nnss](https://github.com/99nnss)**   
 > **User on commit: `LeLiu`**
 
 Gestionar el descuento de los clientes especiales, tienen descuento en todas sus compras siempre que sean superiores a una cantidad.
