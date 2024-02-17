@@ -119,7 +119,7 @@ interface CustomerPoints{value:number; lastDate:date; user:User;}
 - [ ] El usuario puede consultar los puntos dentro de su perfil.
 
 ## `story: Customer Reviews`
-> **Autor:  meyang**  
+> **Autor:  Mengling Yang**  
 > **GitHub:[@Meng80](https://github.com/Meng80)**   
 > **User on commit: `Meng80`**
 
