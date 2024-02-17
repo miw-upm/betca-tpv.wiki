@@ -45,7 +45,7 @@ class Budget {reference:String; creationDate:LocalDate; shoppings:Shopping[];}
 
 ## `story: Cashier`
 > **Autor: Álvaro Rodríguez Gómez**  
-> **GitHub:[AlvaroRGZ](https://github.com/AlvaroRGZ)**   
+> **GitHub:[@AlvaroRGZ](https://github.com/AlvaroRGZ)**   
 > **User on commit: `AlvaroRGZ`**
 
 Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Permitir procesar los cierres de caja.
