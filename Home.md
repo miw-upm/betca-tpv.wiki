@@ -436,8 +436,8 @@ Gestionar la cuenta de los clientes, con auto registro y recuperación de contra
 
 
 ## `story: VAT Management`
-> **Autor: Juan Carlos Guillén Soto**
-> **GitHub: [@juancaguillens01](https://github.com/juancaguillens01)**
+> **Autor: Juan Carlos Guillén Soto**  
+> **GitHub: [@juancaguillens01](https://github.com/juancaguillens01)**      
 > **User on commit: `juancaguillens01`**
 
 Gestionar el Tax trimestral: A partir de un trimestre introducido por el usuario, el sistema devolverá el calculo del Tax para ese trimestre asociado a cada uno de los tipos de Tax. El año se divide en cuatro trimestres. Dado un trimestre se debe calcular el baseTax y valueTax, de todos los artículos sumados, de todos los tickets creados en el trimestre de análisis, agrupados según los tres tipos de Tax:  SUPER_REDUCED("4"), REDUCED("10"), GENERAL("21").
