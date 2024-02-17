@@ -248,9 +248,9 @@ class Offer {reference:String; description:String; creationDate:LocalDate; expir
 - [ ] Se permite conocer los detalles completos a través de la URL, en entorno `dev`, http://localhost:4200/home/offers/WNX5uTC5SIeC60M6noyhWg. Esta URL debe ser pública.
 
 ## `story: Online Orders`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: Jorge Da Silva Del Palacio**  
+> **GitHub:[@JorgeDSDP](https://github.com/JorgeDSDP)**   
+> **User on commit: `JorgeDSDP`**
 
 Gestionar la compra realizada directamente por nuestros clientes en la Web.
 ```typescript
