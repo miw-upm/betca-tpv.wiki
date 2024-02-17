@@ -212,9 +212,9 @@ interface Message{fromUser:User; toUser:User; subject:string; text:string;}
 - [ ] Se puede consultar el historial de mensajes enviados o recibidos.
 
 ## `story: News`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: Rodrigo de la Calle Alonso**  
+> **GitHub:[@rodriCalleA](https://github.com/rodriCalleA)**   
+> **User on commit: `Rodrigo de la Calle`**
 
 Gestión de noticias en la pantalla principal
 - [ ] En el menú segundario, `adviser` si se elige `New` aparecen los productos nuevos, se presenta en tipo carrusel. Este se ejecuta de forma automática al cargar la página. Se considera nuevo si su fecha de creación esta entre los X días anteriores.
