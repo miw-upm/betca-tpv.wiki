@@ -288,8 +288,8 @@ interface OrderLine{articleBarcode:string, requiredAmount:number, finalAmount:nu
 Gestión de devoluciones de pedidos on-line
 
 ## `story: Salespeople`
-> **Autor: Marta Hidalgo**  
-> **GitHub: [Martahc](https://github.com/Martahc)**   
+> **Autor: Marta Hidalgo Cardeñoso**  
+> **GitHub: [@Martahc](https://github.com/Martahc)**   
 > **User on commit: `Martahc `**
 
 
