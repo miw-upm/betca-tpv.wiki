@@ -420,9 +420,9 @@ Facilitar el seguimiento de artículos por falta de stock de los clientes. Cuand
 - [ ] Incluir un servicio en el back-end, por el cual, a partir de una lista de `barcode - amount`, modifica el estado de los artículos del ticket a **IN_STOCK**,  por orden de antigüedad del ticket. En este caso, enviar un email al cliente. Para los test se debe emplear un **mock**. Cuidado de no exponer la cuenta y clave personal de Gmail!
 
 ## `story: Users`
-> **Autor: Jorge Muñoz Pavón   
-> **GitHub: @jorgempavon 
-> **User on commit: jorgempavon
+> **Autor: Jorge Muñoz Pavón**  
+> **GitHub: @jorgempavon**
+> **User on commit: jorgempavon**
 
 
 - [ ] Permitir que los usuarios cambien sus datos personales a través de su perfil`, tanto en **home** como en **shop**, pero el rol, la fecha de creación y la desactivación de la cuenta son inalterables.
