@@ -234,9 +234,9 @@ Gestión de noticias en la pantalla principal
 - [ ] En el menú segundario, `Top 5` aparecen los productos mas vendidos, en la última semana. Se deben mirar los tickets para calcular dicho valor
 
 ## `story: Offers`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: Daniel Hernández Fajardo**  
+> **GitHub:[alu0101320489](https://github.com/alu0101320489)**   
+> **User on commit: `alu0101320489`**
 
 Una oferta es un conjunto de artículos donde se aplica un descuento (%) igual para todos los artículos. Se identifican por `reference`, que debe ser de tipo UUID.
 
