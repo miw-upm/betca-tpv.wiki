@@ -94,9 +94,9 @@ class CustomerDiscount {user:User; note:String; registrationDate:LocalDate; disc
 - [ ] Permitir CRUD sobre los descuentos de clientes.
 
 ## `story: Customer Accounts`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: Leonardo Alfonso Cruz Rodríguez**  
+> **GitHub:[@alu0101233093](https://github.com/alu0101233093)**   
+> **User on commit: `alu0101233093`**
 
 Gestionar la cuenta de los clientes, con auto registro y recuperación de contraseña.
 - [ ] Crear un recurso independiente "/customers", facilita toda la gestión de permisos, aunque se pueden reutilizar el resto de capa si asi se prefiere.
