@@ -210,9 +210,9 @@ class Invoice {identity:Integer; creationDate:date; baseTax:BigDecimal; taxValue
 
 
 ## `story: Messengers`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: Iván Pulido**  
+> **GitHub: [@bm0631](https://github.com/bm0631)**   
+> **User on commit: `Ivan Pulido`**
 
 Crear notas internas entre vendedores.
 ```typescript
