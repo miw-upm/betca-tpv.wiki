@@ -409,7 +409,7 @@ Facilitar el seguimiento de artículos por falta de stock de los clientes. Cuand
 
 ## `story: Users`
 > **Autor: Jorge Muñoz Pavón**  
-> **GitHub: @jorgempavon**
+> **GitHub: https://github.com/jorgempavon**
 > **User on commit: jorgempavon**
 
 
