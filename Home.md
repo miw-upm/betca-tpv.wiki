@@ -321,9 +321,9 @@ Mostramos abajo un ejemplo sencillo, metiendo en el cuerpo el mensaje.
 }
 ```
 ## `story: Staff`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: Raúl Fernández**  
+> **GitHub:[@ruliworst](https://github.com/ruliworst)**   
+> **User on commit: `ruliworst`**
 
 Gestionar vendedores (operator & Manager). Gestiona la ficha de entrada y salida por día. Tiene que ser automático con el login-logout, pero se debe tener en cuenta que puede haber varios login-logout al día, pero sólo se almacena el primer login y el último logout.
 ```typescript
