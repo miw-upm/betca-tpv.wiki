@@ -32,7 +32,9 @@ class Advertising{reference:String; articleBarcode:String; userMobile:String; di
 
 ## Articles Family Creator
 > **Autor: ???**  
-> **GitHub: ???**
+> **GitHub:???**   
+> **User on commit: ???**
+
 >* Permitir realizar una creación rápida de familias de artículos de un solo proveedor, incluyendo la creación de artículos con asignación automática de código. 
 >* Las tallas podrían ser 0..60, se podrá configurar la distancia entre tallas, o "XXS", "XS", "S", "M", "L", "XL", "XXL", "XXXL", "Especial".
 
