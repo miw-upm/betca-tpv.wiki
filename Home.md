@@ -32,7 +32,7 @@ class Advertising{reference:String; articleBarcode:String; userMobile:String; di
 
 ## Articles Family Creator
 > **Autor: Wael Louati**  
-> **GitHub:[???](https://github.com/wzzzzwwzw)**   
+> **GitHub:[@wzzzzwwzw](https://github.com/wzzzzwwzw)**   
 > **User on commit: Wael Louati**
 
 >* Permitir realizar una creación rápida de familias de artículos de un solo proveedor, incluyendo la creación de artículos con asignación automática de código. 
