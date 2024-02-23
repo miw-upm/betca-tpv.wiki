@@ -30,6 +30,12 @@ class Advertising{reference:String; articleBarcode:String; userMobile:String; di
 - [ ] En el menu de administración de **Shop**, en el menú **Products**, crear un submenú llamado **Advertising**,  te muestra una lista de las publicidades mandadas, se puede eliminar cualquiera de ellas, es decir, de las funciones CRUD, solo se implementa Read & Delete.
 - [ ] En la página del carrito de la compra de Shop, añadir una nueva caja de texto para poder introducir el código promocional, y si se introduce, se aplica el descuento a los artículos del carrito cuando proceda.
 
+## Articles Family Creator
+> **Autor: ???**  
+> **GitHub: ???**
+>* Permitir realizar una creación rápida de familias de artículos de un solo proveedor, incluyendo la creación de artículos con asignación automática de código. 
+>* Las tallas podrían ser 0..60, se podrá configurar la distancia entre tallas, o "XXS", "XS", "S", "M", "L", "XL", "XXL", "XXXL", "Especial".
+
 ## `story: Budgets`
 > **Autor: Feiyu**  
 > **GitHub:[@feiyu28](https://github.com/feiyu28)**   
