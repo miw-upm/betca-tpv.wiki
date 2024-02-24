@@ -387,9 +387,9 @@ interface Tag {name:string; group:string; description:string, articles:Article[]
 
 
 ## `story: Technical Support`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: HUGO VÁZQUEZ DOCAMPO**  
+> **GitHub:[hugovdocampo](https://github.com/hugovdocampo)**   
+> **User on commit: `hugovdocampo`**
 
 Asistencia técnica vía chat
 - [ ] El cliente inicia un chat realizando una consulta técnica sobre un producto. El Empleado ve los chats abiertos y puede contestar a las consultas realizadas.
