@@ -188,7 +188,7 @@ Para la autenticación se realiza mediante Basic Auth, con usuario:'miw-upm' y c
 ## `story: Invoices`
 > **Autor: Jiaan**  
 > **GitHub:[@abvsba](https://github.com/abvsba)**   
-> **User on commit: `jiaan`**
+> **User on commit: `feiwu14`**
 
 Implementar la creación de facturas. Deberá tener los datos completos del usuario (DNI, nombre completo y dirección completa). Cuando se cree una factura se debe calcular **baseTax** & **tax**. Un ticket puede tener solo una factura positiva y varias negativas. Tener en cuenta que cada artículo puede tener un Tax diferente. El precio de los artículos es con Tax incluido.
 Por cada articulo, se calcula: **baseTax=retailPrice/(1+Tax/100)** & **taxValue=retailPrice-baseTax**, se suma todo y en la factura se pone los totales.
@@ -202,7 +202,7 @@ class Invoice {identity:Integer; creationDate:date; baseTax:BigDecimal; taxValue
 - [ ] Permitir la búsqueda de facturas por móvil o por ticket.
 - [ ] Permitir la creación de facturas a partir de un ticket, se debe asegurar que no tiene factura previa creada.
 - [ ] Permitir la reimpresión de facturas existentes.
-- [ ] Se puede modificar una factura, pero sólo los datos del usuario.
+- [ ] Se puede modificar una factura, pero sólo los datos del usuario y tiene que ser a un usuario existente.
 - [ ] En el servicio de facturas, se podrá crear una factura negativa a partir de una devolución. Se debe sincronizar con la práctica de `Ticket`.
 
 
