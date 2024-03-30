@@ -100,7 +100,7 @@ Gestionar el descuento de los clientes especiales, tienen descuento en todas sus
 class CustomerDiscount {user:User; note:String; registrationDate:LocalDate; discount:Integer; minimmumPurchase:Integer; }
 ```
 - [ ] En la pantalla del carrito de la compra, se debe poder aplicar el descuento a un cliente especial, a través de su móvil.
-- [ ] A la hora de aplicar el descuento en el carrito de compra, si el descuento ya existente es superior o igual al descuento especial del cliente, se mantiene el descuento del carrito, en caso contrario, se actualiza el descuento del carrito según el descuento especial del cliente.
+- [ ] Nota: A la hora de aplicar el descuento en el carrito de compra, si el descuento ya existente es superior o igual al descuento especial del cliente, se mantiene el descuento del carrito, en caso contrario, se actualiza el descuento del carrito según el descuento especial del cliente.
 - [ ] Permitir CRUD sobre los descuentos de clientes.
 
 ## `story: Customer Accounts`
