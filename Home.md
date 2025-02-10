@@ -51,7 +51,7 @@ class Budget {reference*:String; creationDate:LocalDate; shoppings:Shopping[]}
 - [ ] Se permite rellenar un carro de la compra desde un presupuesto, si el precio hubiese cambiado, se le aplica el descuento necesario. La búsqueda es de tipo __like__, si la respuestas son varios, muestra un dialogo para que se elija entre las encontrados. Tienen una caducidad de un mes.
 - [ ] En el menú de presupuestos, permitir la visualización de presupuestos.
 
-## `story: Cashier`
+## `(2) story: Cashier`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -62,7 +62,7 @@ Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Per
 - [ ] Tiene un filtro para buscar el mes presente, un mes concreto, año presente o un año concreto.
 - [ ] Después de buscar, muestra al principio de la página, los totales.
 
-## `story: Complaints`
+## `(2) (**) story: Complaints`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -90,20 +90,20 @@ interface CreditSale{ticket:Ticket, payed:boolean}
 - [ ] En la administración, permitir que el cliente pague el total de los tickets pendientes. Esto solo se puede realizar con la caja abierta, y se debe alterar el estado de **cash** y **card**, dependiendo como pague, y añadiendo un mensaje al campo **note**, de la operación realizada.
 
 
-## `story: Customer Discount`
+## `(2) story: Customer Discount`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Gestionar el descuento de los clientes especiales, tienen descuento en todas sus compras siempre que sean superiores a una cantidad.
 ```typescript
-class CustomerDiscount {user:User; note:String; registrationDate:LocalDate; discount:Integer; minimmumPurchase:Integer; }
+interface CustomerDiscount {user:User; note:String; registrationDate:LocalDate; discount:Integer; minimmumPurchase:Integer; }
 ```
 - [ ] En la pantalla del carrito de la compra de **Shop en caja abierta**, se debe poder aplicar el descuento a un cliente especial, a través de su móvil.
 - [ ] Nota: A la hora de aplicar el descuento en el carrito de compra, si el descuento ya existente es superior o igual al descuento especial del cliente, se mantiene el descuento del carrito, en caso contrario, se actualiza el descuento del carrito según el descuento especial del cliente.
 - [ ] Permitir CRUD sobre los descuentos de clientes.
 
-## `story: Customer Accounts`
+## `(2) (**) story: Customer Accounts`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -127,7 +127,7 @@ interface CustomerPoints{value:number; lastDate:date; user:User;}
 - [ ] Si un ticket está asociado a un usuario, en la impresión del ticket se le indica los puntos acumulados hasta el momento.
 - [ ] El usuario puede consultar los puntos dentro de su perfil.
 
-## `story: Customer Reviews`
+## `(2) (**) story: Customer Reviews`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -140,7 +140,7 @@ interface Review{user:User; article:Article; stars:number; opinion: string}
 - [ ] El usuario puede cambiar sus valoraciones.
 - [ ] Implementar un método que devuelve los artículos mas valorados, debe situarse en Home, y se resuelve en el menú secundario `adviser - Popular`. Esta relacionada con la historia `News`
 
-## `story: Data Protection Act`
+## `(2) story: Data Protection Act`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -172,7 +172,7 @@ class GiftTicket {reference*:String; message:String; ticket:Ticket;}
 - [ ] En el proceso de Check-out se puede activar y se imprime aparte, debe aparecer los datos básicos de la empresa y la fecha de caducidad.
 - [ ] Debe ser posible localizar un ticket a partir del ticket-regalo, en el CRUD tickets.
 
-## `story: Github Issues`
+## `(2) story: Github Issues`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -300,7 +300,7 @@ interface Salesperson{salesperson:User; ticket:Ticket}
 - [ ] Dado un vendedor y un rango de fechas, ver sus ventas por días, especificando: tickets, artículos y valor final.
 - [ ] Dado un mes o el mes en curso, ver las ventas de cada vendedor en el mes indicado, en orden descendiente por valor final vendido.
 
-## `story: Slack Webhook`
+## `(2) story: Slack Webhook`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -387,7 +387,7 @@ interface Tag {name*:string; group:string; description:string, articles:Article[
 ![](https://github.com/miw-upm/betca-tpv/blob/main/docs/tag.png)
 
 
-## `story: Technical Support`
+## `(2) story: Technical Support`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
