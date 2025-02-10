@@ -45,7 +45,7 @@ class Advertising{reference:String; articleBarcode:String; userMobile:String; di
 
 Gestionar los presupuestos. Es similar a un ticket, pero sin la gestión de pago.
 ```typescript
-class Budget {reference:String; creationDate:LocalDate; shoppings:Shopping[];}
+class Budget {reference*:String; creationDate:LocalDate; shoppings:Shopping[]}
 ```
 - [ ] Una vez relleno un carro de la compra, si se pulsa **Budge** se genera el presupuesto con código QR de la referencia.
 - [ ] Se permite rellenar un carro de la compra desde un presupuesto, si el precio hubiese cambiado, se le aplica el descuento necesario. La búsqueda es de tipo __like__, si la respuestas son varios, muestra un dialogo para que se elija entre las encontrados. Tienen una caducidad de un mes.
@@ -118,7 +118,7 @@ Gestionar la cuenta de los clientes, con auto registro y recuperación de contra
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
 
-Gestionar los puntos de clientes. En función de la compra del usuario (de la cantidad) se darán una serie de puntos. Se almacena la fecha de la última vez que se añadieron puntos. Si durante un año, no se realizan compras, se pierden los puntos. Cuando se leen los puntos o se modifican, es un buen momento para comprobar su validez, pero eisten otras opciones. Los puntos equivalen a dinero que se puede descontar en una compra, pero no puede superar al 50% del valor de la compra y hay un mínimo de puntos para canjear.
+Gestionar los puntos de clientes. En función de la compra del usuario (de la cantidad) se darán una serie de puntos. Se almacena la fecha de la última vez que se añadieron puntos. Si durante un año, no se realizan compras, se pierden los puntos. Cuando se leen los puntos o se modifican, es un buen momento para comprobar su validez, pero existen otras opciones. Los puntos equivalen a dinero que se puede descontar en una compra, pero no puede superar al 50% del valor de la compra y hay un mínimo de puntos para canjear.
 ```typescript
 interface CustomerPoints{value:number; lastDate:date; user:User;}
 ```
@@ -167,7 +167,7 @@ interface Rgpd{type:RgpdType, agreement:byte[], user:User}
 
 Es un documento que referencia a un ticket con una `reference` no predecible. Se puede añadir un mensaje personalizado. La `reference` se imprime con el código QR
 ```typescript
-class GiftTicket {reference:String; message:String; ticket:Ticket;}
+class GiftTicket {reference*:String; message:String; ticket:Ticket;}
 ```
 - [ ] En el proceso de Check-out se puede activar y se imprime aparte, debe aparecer los datos básicos de la empresa y la fecha de caducidad.
 - [ ] Debe ser posible localizar un ticket a partir del ticket-regalo, en el CRUD tickets.
@@ -195,7 +195,7 @@ Implementar la creación de facturas. Deberá tener los datos completos del usua
 Por cada articulo, se calcula: **baseTax=retailPrice/(1+Tax/100)** & **taxValue=retailPrice-baseTax**, se suma todo y en la factura se pone los totales.
 
 ```typescript
-class Invoice {identity:Integer; creationDate:date; baseTax:BigDecimal; taxValue:BigDecimal; user: User; ticket: Ticket;}
+class Invoice {identity*:Integer; creationDate:date; baseTax:BigDecimal; taxValue:BigDecimal; user: User; ticket: Ticket;}
 ```
 - [ ] Identity tiene que ser secuencial por años
 - [ ] Implementar la creación de facturas a partir de un ticket, en el proceso de creación del ticket.
@@ -238,7 +238,7 @@ Gestión de noticias en la pantalla principal
 Una oferta es un conjunto de artículos donde se aplica un descuento (%) igual para todos los artículos. Se identifican por `reference`, que debe ser de tipo UUID.
 
 ```typescript
-class Offer {reference:String; description:String; creationDate:LocalDate; expiryDate:LocalDate; discount:Integer; articles: Article;}
+class Offer {reference*:String; description:String; creationDate:LocalDate; expiryDate:LocalDate; discount:Integer; articles: Article;}
 ```
 - [ ] En el menu de administración, **offers**, enlazar con el CRUD ofertas.
 - [ ] En la pantalla del carrito de la compra, si se escribe la referencia de la oferta, revisa el carrito de la compra y se lo aplica a los artículos que la tienen.
@@ -268,7 +268,7 @@ enum OnlineOrderState{PREPARING, SENT, DELIVERED}
 
 Gestión de pedidos. Se organizarán por proveedor, es decir, un pedido solo puede tener productos de un proveedor. Deberá tener una lista de artículos con una cantidad pedida. Un pedido sin cerrar se podrá eliminar. Se permite modificar la cantidad pedida, antes de cerrar el pedido. Se podrá cerrar un pedido, poniendo la cantidad que realmente llego a tienda. Un vez cerrado no se puede modificar ni eliminar.
 ```typescript
-interface Order{reference:string, description:string, providerCompany:string, openingDate:date, closingDate:date, orderLines:OrdenLine[]}
+interface Order{reference*:string, description:string, providerCompany:string, openingDate:date, closingDate:date, orderLines:OrdenLine[]}
 interface OrderLine{articleBarcode:string, requiredAmount:number, finalAmount:number}
 ```
 - [ ] Realizar el CRUD con las limitaciones expuestas.
@@ -342,7 +342,7 @@ interface Staff{login:date; logout:date; user:User;}
 
 Establecer valores mínimos (con nivel WARNING y CRITICAL) de un conjunto de artículos. Los warning-critical específicos predominan respecto a los genéricos.
 ```typescript
-class StockAlarm{name:String; description:String; warning:Integer; critical:Integer; stockAlarmLines:StockAlarmLine[];}
+class StockAlarm{name*:String; description:String; warning:Integer; critical:Integer; stockAlarmLines:StockAlarmLine[];}
 class StockAlarmLine{Article:Article; warning:number; critical:number;}
 ```
 - [ ] Realizar el CRUD. Al trabajar con alarmas, siempre se debe mostrar el stock actual de cada artículo
@@ -355,7 +355,7 @@ class StockAlarmLine{Article:Article; warning:number; critical:number;}
 
 Auditar el stock existente, en un momento dado. Cuando se abre una auditoría, se crea con la lista de todos los artículos. Poco a poco, se va mirando artículo a artículo el stock existente y si coincide con el teórico. Cuando se cierra deben quedar los artículos no auditados y la lista de artículo con su cantidad, que han tenido perdidas, y con el valor monetario de la perdida total. Una vez cerrado ya no se puede alterar.
 ```typescript
-class StockAudit {creationDate:LocalDate; closeDate:LocalDate; articlesWithouAudit:Article[]; lossValue:number; losses:ArticleLoss[];}
+class StockAudit {identity*:string, creationDate:LocalDate; closeDate:LocalDate; articlesWithouAudit:Article[]; lossValue:number; losses:ArticleLoss[];}
 class ArticleLoss {barcode:string; amount:number;}
 ```
 - [ ] En la administración, **Stock Audit**, realizar la gestión de la auditoría.
