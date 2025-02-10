@@ -379,7 +379,7 @@ Ayudar a gestionar el stock.  Permite realizar búsquedas variadas.
 
 Agrupar artículos. Una etiqueta, se referencia por un nombre.
 ```typescript
-interface Tag {name:string; group:string; description:string, articles:Article[];}
+interface Tag {name*:string; group:string; description:string, articles:Article[];}
 ```
 - [ ] En el menú de administración, permitir la creación, lectura, modificación y borrado de etiquetas (CRUD).
 - [ ] Dar funcionalidad al menú `Adviser` de la página `Home` listando un conjunto de artículos asociados a la etiqueta. Permitir añadir a la cesta de la compra el artículo (**ShoppingBasketService**).
@@ -400,7 +400,7 @@ Asistencia técnica vía chat
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
 
-Facilitar la lectura y modificación de tickets, permitiendo sólo la reducción de la cantidad y el estado. Si se tiene que devolver dinero se llamara a: **SharedVoucherService::printVoucher** para la impresión de uno. Cuando un producto pase a estado de commited, se debe cobrar el dinero que falta.
+Facilitar la lectura y modificación de tickets, permitiendo sólo la reducción de la cantidad y el estado. Si se tiene que devolver dinero se llamara a: **Shared/VoucherService::printVoucher** para la creación e impresión de uno. Cuando un producto pase a estado de commited, se debe cobrar el dinero que falta.
 - [ ] En el menú de administración, al pulsar **Tickets**, cambia la vista para su gestión.
 - [ ] Se realizará una búsqueda por `id` de ticket o `reference` o `mobile`, pero utilizando la función like y un sola caja de entrada.
 - [ ] Se puede realizar modificaciones de ticket solo con la caja abierta.
@@ -432,8 +432,8 @@ Facilitar el seguimiento de artículos por falta de stock de los clientes. Cuand
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
 
-Gestionar el Tax trimestral: A partir de un trimestre introducido por el usuario, el sistema devolverá el calculo del Tax para ese trimestre asociado a cada uno de los tipos de Tax. El año se divide en cuatro trimestres. Dado un trimestre se debe calcular el baseTax y valueTax, de todos los artículos sumados, de todos los tickets creados en el trimestre de análisis, agrupados según los tres tipos de Tax:  SUPER_REDUCED("4"), REDUCED("10"), GENERAL("21").
-- [ ] Se solicita un trimestre de un año, y devuelve: año, trimestre, baseTax(4):?, valueTax(4):?, baseTax(10):?, valueTax(10):?, baseTax(21):?, valueTax(21):?, totalBaseTax y totalValueTax.
+Gestionar el Tax trimestral: A partir de un año y un trimestre introducido por el usuario, el sistema devolverá el calculo del Tax para ese trimestre asociado a cada uno de los tipos de Tax. El año se divide en cuatro trimestres. Dado un trimestre se debe calcular el baseTax y valueTax, de todos los artículos sumados, de todos los tickets creados en el trimestre de análisis, agrupados según los tres tipos de Tax:  SUPER_REDUCED("4"), REDUCED("10"), GENERAL("21").
+- [ ] Se solicita un trimestre de un año, y devuelve: año, trimestre, baseTax(0):?, baseTax(4):?, valueTax(4):?, baseTax(10):?, valueTax(10):?, baseTax(21):?, valueTax(21):?, totalBaseTax y totalValueTax.
 
 ## `story: Vouchers`
 > **Autor: ???**  
@@ -442,11 +442,11 @@ Gestionar el Tax trimestral: A partir de un trimestre introducido por el usuario
 
 Gestionar los vales. En la tienda no se devuelve dinero, se dan vales. Su referencia debe ser tipo UUID
 ```typescript
-class Voucher{reference:String; value:BigDecimal; creationDate:LocalDate; dateOfUse:LocalDate; user:User}
+class Voucher{reference*:String; value:BigDecimal; creationDate:LocalDate; dateOfUse:LocalDate; user:User}
 ```
 - [ ] Realizar la creación y lectura. No se debe permitir el borrado ni cambiar su contenido.
 - [ ] Permitir la impresión de vales.
 - [ ] Permitir el consumo de un vale. Se debe asegurar previamente que el vale no ha sido ya consumido.
-- [ ] Implementar **SharedVoucherService::printVoucher** en Angular. A partir de una cantidad, crea e imprime un vale.
+- [ ] Implementar **Shared/VoucherService::printVoucher** en Angular. A partir de una cantidad, crea e imprime un vale.
 - [ ] Realizar una consulta de vales generados entre dos fechas, pendientes de ser consumidos.
 
