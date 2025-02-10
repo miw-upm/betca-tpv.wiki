@@ -75,7 +75,7 @@ interface Complaint{id:string; registrationDate:date; mobile: number; barcode: s
 - [ ] El cliente puede ver sus quejas, y puede actualizar la descripción. Tambien puede eliminarla si se arrepiente.
 - [ ] El empleado (MANAGER), puede establecer la respuesta y se evoluciona a cerrado. En este caso, el cliente, ya no la puede eliminar.
 
-## `story: Credit Line`
+## `(3) story: Credit Line`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -207,7 +207,7 @@ interface Invoice {identity*:Integer; creationDate:date; baseTax:BigDecimal; tax
 - [ ] En el servicio de facturas, se podrá crear una factura negativa a partir de una devolución. Se debe sincronizar con la práctica de `Ticket`.
 
 
-## `story: Messengers`
+## `(3) story: Messengers`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -245,7 +245,7 @@ class Offer {reference*:String; description:String; creationDate:LocalDate; expi
 - [ ] Se permite imprimir con código QR de la URL, con la referencia de la oferta, descripción, fecha caducidad.
 - [ ] Se permite conocer los detalles completos a través de la URL, en entorno `dev`, http://localhost:4200/home/offers/WNX5uTC5SIeC60M6noyhWg. Esta URL debe ser pública.
 
-## `story: Online Orders`
+## `(3) (**) story: Online Orders`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -285,7 +285,7 @@ interface OrderLine{articleBarcode:string, requiredAmount:number, finalAmount:nu
 
 Gestión de devoluciones de pedidos on-line
 
-## `story: Salespeople`
+## `(3) story: Salespeople`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -321,7 +321,7 @@ Mostramos abajo un ejemplo sencillo, metiendo en el cuerpo el mensaje.
     "text": "Hello, world."
 }
 ```
-## `story: Staff`
+## `(3) story: Staff`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -405,7 +405,7 @@ Facilitar la lectura y modificación de tickets, permitiendo sólo la reducción
 - [ ] Se realizará una búsqueda por `id` de ticket o `reference` o `mobile`, pero utilizando la función like y un sola caja de entrada.
 - [ ] Se puede realizar modificaciones de ticket solo con la caja abierta.
 
-## `story: Ticket Tracking`
+## `(3) story: Ticket Tracking`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
