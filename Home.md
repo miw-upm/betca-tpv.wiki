@@ -13,9 +13,9 @@
 - [X] Crear las arquitecturas de los proyectos & Core.
 
 ## `story: Advertising`
-> **Autor: Qiuwei Ma**  
-> **GitHub:[qiuweima](https://github.com/qiuweima)**   
-> **User on commit: `qiuweima`**
+> **Autor: ??? **  
+> **GitHub:[???](???)**   
+> **User on commit: `???`**
 
 Permitir mandar publicidad y ofertas a los clientes mediante email que llevan tiempo sin comprar.
 
