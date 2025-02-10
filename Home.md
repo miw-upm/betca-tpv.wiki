@@ -38,7 +38,7 @@ class Advertising{reference:String; articleBarcode:String; userMobile:String; di
 >* Permitir realizar una creación rápida de familias de artículos de un solo proveedor, incluyendo la creación de artículos con asignación automática de código. 
 >* Las tallas podrían ser 0..60, se podrá configurar la distancia entre tallas, o "XXS", "XS", "S", "M", "L", "XL", "XXL", "XXXL", "Especial".
 
-## `story: Budgets`
+## `(1) story: Budgets`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -113,7 +113,7 @@ Gestionar la cuenta de los clientes, con auto registro y recuperación de contra
 - [ ] En el dialogo de login, surge la posibilidad de darse de alta como nuevo usuario, mostrando un dialogo independiente.
 - [ ] En el dialogo de login, surge la posibilidad de recuperar la contraseña.
 
-## `story: Customer Points`
+## `(1) story: Customer Points`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -160,7 +160,7 @@ interface Rgpd{type:RgpdType, agreement:byte[], user:User}
 - [ ] Además, te permite imprimir un texto con los datos del usuario y el texto legal.
 - [ ] Te deja subir el fichero con el texto y firma, y se le asocia al cliente un nivel.
 
-## `story: Gift Tickets`
+## `(1) story: Gift Tickets`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -186,7 +186,7 @@ Para mas información: https://docs.github.com/en/free-pro-team@latest/rest/refe
 
 Para la autenticación se realiza mediante Basic Auth, con usuario:'miw-upm' y clave '${GITHUB_SECRET}'. La api-key se debe solicitar al profesor y tenerla siempre oculta mediante variable de entorno. Se consigue en la ruta: `Perfil de cunta >> Settings > Developer settings > Personal access tokens` Si se utiliza en ejecución local, y no existe la variable de entorno, debe lanzar una excepción indicando el problema.
 
-## `story: Invoices`
+## `(1) story: Invoices`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -195,7 +195,7 @@ Implementar la creación de facturas. Deberá tener los datos completos del usua
 Por cada articulo, se calcula: **baseTax=retailPrice/(1+Tax/100)** & **taxValue=retailPrice-baseTax**, se suma todo y en la factura se pone los totales.
 
 ```typescript
-class Invoice {identity*:Integer; creationDate:date; baseTax:BigDecimal; taxValue:BigDecimal; user: User; ticket: Ticket;}
+interface Invoice {identity*:Integer; creationDate:date; baseTax:BigDecimal; taxValue:BigDecimal; user: User; ticket: Ticket;}
 ```
 - [ ] Identity tiene que ser secuencial por años
 - [ ] Implementar la creación de facturas a partir de un ticket, en el proceso de creación del ticket.
@@ -230,7 +230,7 @@ Gestión de noticias en la pantalla principal
 - [ ] En el menú segundario, `adviser` si se elige `Popular` aparecen los productos más populares, se presenta en tipo carrusel. Los más populares son aquellos con mejores votaciones, pero esto se debe calcular en la historia `Reviews`, en esta historia simplemente se realiza un método mock de devuelve una lista fija de artículos.
 - [ ] En el menú segundario, `Top 5` aparecen los productos mas vendidos, en la última semana. Se deben mirar los tickets para calcular dicho valor
 
-## `story: Offers`
+## `(1) story: Offers`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -261,7 +261,7 @@ enum OnlineOrderState{PREPARING, SENT, DELIVERED}
 
 ![](https://github.com/miw-upm/betca-tpv/blob/main/docs/online-order.png)
 
-## `story: Provider Orders`
+## `(1) story: Provider Orders`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -335,7 +335,7 @@ interface Staff{login:date; logout:date; user:User;}
 - [ ] Dar un informe mensual de las horas trabajadas por día entre todos los empleados, se puede elegir un mes cualquiera.
 
 
-## `story: Stock Alarms`
+## `(1) story: Stock Alarms`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -348,15 +348,15 @@ class StockAlarmLine{Article:Article; warning:number; critical:number;}
 - [ ] Realizar el CRUD. Al trabajar con alarmas, siempre se debe mostrar el stock actual de cada artículo
 - [ ] Realizar una consulta de artículos que se encuentran en **WARNING** o **CRITICAL**
 
-## `story: Stock Audit`
+## `(1) story: Stock Audit`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
 
 Auditar el stock existente, en un momento dado. Cuando se abre una auditoría, se crea con la lista de todos los artículos. Poco a poco, se va mirando artículo a artículo el stock existente y si coincide con el teórico. Cuando se cierra deben quedar los artículos no auditados y la lista de artículo con su cantidad, que han tenido perdidas, y con el valor monetario de la perdida total. Una vez cerrado ya no se puede alterar.
 ```typescript
-class StockAudit {identity*:string, creationDate:LocalDate; closeDate:LocalDate; articlesWithouAudit:Article[]; lossValue:number; losses:ArticleLoss[];}
-class ArticleLoss {barcode:string; amount:number;}
+interface StockAudit {identity*:string, creationDate:LocalDate; closeDate:LocalDate; articlesWithouAudit:Article[]; lossValue:number; losses:ArticleLoss[];}
+interface ArticleLoss {barcode:string; amount:number;}
 ```
 - [ ] En la administración, **Stock Audit**, realizar la gestión de la auditoría.
 - [ ] Realizar el CRUD, pero update solo antes de cerrar la auditoria.
@@ -372,7 +372,7 @@ Ayudar a gestionar el stock.  Permite realizar búsquedas variadas.
 - [ ] Ayuda a predecir el stock de futuro. Dado un producto, te indica que stock va haber a lo largo del tiempo.
 - [ ] Dado un producto, te dice cuando llegará a stock 0
 
-## `story: Tags`
+## `(1) story: Tags`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -395,7 +395,7 @@ interface Tag {name*:string; group:string; description:string, articles:Article[
 Asistencia técnica vía chat
 - [ ] El cliente inicia un chat realizando una consulta técnica sobre un producto. El Empleado ve los chats abiertos y puede contestar a las consultas realizadas.
 
-## `story: Tickets`
+## `(1) story: Tickets`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -427,7 +427,7 @@ Facilitar el seguimiento de artículos por falta de stock de los clientes. Cuand
 - [ ] Permitir la creación y actualización de usuarios, incluido el rol, cumpliendo una lógica de autorizaciones. Un `admin` puede todo. Un `manager` puede modificar `manager`, `operator` y `customer`. Un `operator` no puede alterar roles pero si activación de `customer`.
 
 
-## `story: VAT Management`
+## `(1) story: VAT Management`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
