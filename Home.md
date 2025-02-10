@@ -361,7 +361,7 @@ interface ArticleLoss {barcode:string; amount:number;}
 - [ ] En la administración, **Stock Audit**, realizar la gestión de la auditoría.
 - [ ] Realizar el CRUD, pero update solo antes de cerrar la auditoria.
 
-## `story: Stock Manager`
+## `(3) story: Stock Manager`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
