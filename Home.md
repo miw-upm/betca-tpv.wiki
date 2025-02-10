@@ -21,10 +21,10 @@
 
 ## `story: TFM3`
 > **Titulo aproximado: ???**  
-> **Autor: ???**
-> **Autor: ???**  
+> **Autor: ???**    
+> **Autor: ???**    
 > **Objetivo genérico:???**   
-> **Tecnologías: `Back-end: Spring` `Front-end: ???` `DataBase: ???` `Hosting: ???` ... **
+> **Tecnologías: `Back-end: Spring` `Front-end: ???` `DataBase: ???` `Hosting: ???` ...**
 
 ## `story: TPV`
 > **Autor: Jesús Bernal**  
