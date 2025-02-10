@@ -3,7 +3,28 @@
 ### [Máster en Ingeniería Web por la U.P.M.](http://miw.etsisi.upm.es)
 ---
 
-# Curso 2023-24. Enunciado de prácticas
+# Curso 2024-25. Enunciado de prácticas
+
+## `story: TFM1`
+> **Titulo aproximado: ???**  
+> **Autor: ???**
+> **Autor: ???**  
+> **Objetivo genérico:???**   
+> **Tecnologías: `Back-end: Spring` `Front-end: ???` `DataBase: ???` `Hosting: ???` ... **
+
+## `story: TFM2`
+> **Titulo aproximado: ???**  
+> **Autor: ???**
+> **Autor: ???**  
+> **Objetivo genérico:???**   
+> **Tecnologías: `Back-end: Spring` `Front-end: ???` `DataBase: ???` `Hosting: ???` ... **
+
+## `story: TFM3`
+> **Titulo aproximado: ???**  
+> **Autor: ???**
+> **Autor: ???**  
+> **Objetivo genérico:???**   
+> **Tecnologías: `Back-end: Spring` `Front-end: ???` `DataBase: ???` `Hosting: ???` ... **
 
 ## `story: TPV`
 > **Autor: Jesús Bernal**  
