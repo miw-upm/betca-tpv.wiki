@@ -7,17 +7,17 @@
 
 ## `story: TFM1`
 > **Titulo aproximado: ???**  
-> **Autor: ???**
-> **Autor: ???**  
+> **Autor: ???**   
+> **Autor: ???**    
 > **Objetivo genérico:???**   
-> **Tecnologías: `Back-end: Spring` `Front-end: ???` `DataBase: ???` `Hosting: ???` ... **
+> **Tecnologías: `Back-end: Spring` `Front-end: ???` `DataBase: ???` `Hosting: ???` ...**
 
 ## `story: TFM2`
 > **Titulo aproximado: ???**  
-> **Autor: ???**
-> **Autor: ???**  
-> **Objetivo genérico:???**   
-> **Tecnologías: `Back-end: Spring` `Front-end: ???` `DataBase: ???` `Hosting: ???` ... **
+> **Autor: ???**   
+> **Autor: ???**    
+> **Objetivo genérico:???**    
+> **Tecnologías: `Back-end: Spring` `Front-end: ???` `DataBase: ???` `Hosting: ???` ...**
 
 ## `story: TFM3`
 > **Titulo aproximado: ???**  
@@ -34,9 +34,9 @@
 - [X] Crear las arquitecturas de los proyectos & Core.
 
 ## `story: Advertising`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: ???**    
+> **GitHub:[???](???)**    
+> **User on commit: `???`**  
 
 Permitir mandar publicidad y ofertas a los clientes mediante email que llevan tiempo sin comprar.
 
