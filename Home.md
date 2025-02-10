@@ -13,7 +13,7 @@
 - [X] Crear las arquitecturas de los proyectos & Core.
 
 ## `story: Advertising`
-> **Autor: ??? **  
+> **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
 
