@@ -21,7 +21,7 @@ Permitir mandar publicidad y ofertas a los clientes mediante email que llevan ti
 
 Modelo recomendado:
 ```typescript
-class Advertising{reference:String; articleBarcode:String; userMobile:String; discount:Double; expiryDate:LocalDate }
+interface Advertising{reference:String; articleBarcode:String; userMobile:String; discount:Double; expiryDate:LocalDate }
 ```
 - [ ] En el menu de administración de **Shop**, en el menú **Products**, crear un submenú llamado **Run Advertising**,  cuando se pulsa, se lanza la publicidad con la oferta cuando se cumple una de estas dos condiciones:
    - [ ] Si un cliente ha comprado un artículo mas de dos veces y lleva mas de 3 meses y menos de un año sin comprar, se le manda un email con un código de descuento (este código es el atributo _Reference_ del modelo y es de tipo hash), para que se le pueda aplicar el 15% a ese artículo.
@@ -45,7 +45,7 @@ class Advertising{reference:String; articleBarcode:String; userMobile:String; di
 
 Gestionar los presupuestos. Es similar a un ticket, pero sin la gestión de pago.
 ```typescript
-class Budget {reference*:String; creationDate:LocalDate; shoppings:Shopping[]}
+interface Budget {reference*:String; creationDate:LocalDate; shoppings:Shopping[]}
 ```
 - [ ] Una vez relleno un carro de la compra, si se pulsa **Budge** se genera el presupuesto con código QR de la referencia.
 - [ ] Se permite rellenar un carro de la compra desde un presupuesto, si el precio hubiese cambiado, se le aplica el descuento necesario. La búsqueda es de tipo __like__, si la respuestas son varios, muestra un dialogo para que se elija entre las encontrados. Tienen una caducidad de un mes.
