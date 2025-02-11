@@ -188,7 +188,7 @@ interface Rgpd{type:RgpdType, agreement:byte[], user:User}
 
 Es un documento que referencia a un ticket con una `reference` no predecible. Se puede añadir un mensaje personalizado. La `reference` se imprime con el código QR
 ```typescript
-class GiftTicket {reference*:String; message:String; ticket:Ticket;}
+interface GiftTicket {reference*:String; message:String; ticket:Ticket;}
 ```
 - [ ] En el proceso de Check-out se puede activar y se imprime aparte, debe aparecer los datos básicos de la empresa y la fecha de caducidad.
 - [ ] Debe ser posible localizar un ticket a partir del ticket-regalo, en el CRUD tickets.
@@ -259,7 +259,7 @@ Gestión de noticias en la pantalla principal
 Una oferta es un conjunto de artículos donde se aplica un descuento (%) igual para todos los artículos. Se identifican por `reference`, que debe ser de tipo UUID.
 
 ```typescript
-class Offer {reference*:String; description:String; creationDate:LocalDate; expiryDate:LocalDate; discount:Integer; articles: Article;}
+interface Offer {reference*:String; description:String; creationDate:LocalDate; expiryDate:LocalDate; discount:Integer; articles: Article;}
 ```
 - [ ] En el menu de administración, **offers**, enlazar con el CRUD ofertas.
 - [ ] En la pantalla del carrito de la compra, si se escribe la referencia de la oferta, revisa el carrito de la compra y se lo aplica a los artículos que la tienen.
@@ -363,8 +363,8 @@ interface Staff{login:date; logout:date; user:User;}
 
 Establecer valores mínimos (con nivel WARNING y CRITICAL) de un conjunto de artículos. Los warning-critical específicos predominan respecto a los genéricos.
 ```typescript
-class StockAlarm{name*:String; description:String; warning:Integer; critical:Integer; stockAlarmLines:StockAlarmLine[];}
-class StockAlarmLine{Article:Article; warning:number; critical:number;}
+interface StockAlarm{name*:String; description:String; warning:Integer; critical:Integer; stockAlarmLines:StockAlarmLine[];}
+interface StockAlarmLine{Article:Article; warning:number; critical:number;}
 ```
 - [ ] Realizar el CRUD. Al trabajar con alarmas, siempre se debe mostrar el stock actual de cada artículo
 - [ ] Realizar una consulta de artículos que se encuentran en **WARNING** o **CRITICAL**
@@ -437,7 +437,7 @@ Facilitar el seguimiento de artículos por falta de stock de los clientes. Cuand
 - [ ] Incluir un servicio en el back-end, por el cual, a partir de una lista de `barcode - amount`, modifica el estado de los artículos del ticket a **REQUIRE_PROVIDER**,  por orden de antigüedad del ticket.
 - [ ] Incluir un servicio en el back-end, por el cual, a partir de una lista de `barcode - amount`, modifica el estado de los artículos del ticket a **IN_STOCK**,  por orden de antigüedad del ticket. En este caso, enviar un email al cliente. Para los test se debe emplear un **mock**. Cuidado de no exponer la cuenta y clave personal de Gmail!
 
-## `story: Users`
+## `(3) story: Users`
 > **Autor: ???**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
@@ -463,7 +463,7 @@ Gestionar el Tax trimestral: A partir de un año y un trimestre introducido por 
 
 Gestionar los vales. En la tienda no se devuelve dinero, se dan vales. Su referencia debe ser tipo UUID
 ```typescript
-class Voucher{reference*:String; value:BigDecimal; creationDate:LocalDate; dateOfUse:LocalDate; user:User}
+interface Voucher{reference*:String; value:BigDecimal; creationDate:LocalDate; dateOfUse:LocalDate; user:User}
 ```
 - [ ] Realizar la creación y lectura. No se debe permitir el borrado ni cambiar su contenido.
 - [ ] Permitir la impresión de vales.
