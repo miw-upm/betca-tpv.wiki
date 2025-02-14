@@ -432,7 +432,7 @@ Asistencia técnica vía chat
 
 ## `(1) story: Tickets`
 > **Autor: Luis Castillo Elera**  
-> **GitHub: https://github.com/[devcastlecix](https://github.com/devcastlecix)**   
+> **GitHub: [devcastlecix](https://github.com/devcastlecix)**   
 > **User on commit: `devcastlecix`**
 
 Facilitar la lectura y modificación de tickets, permitiendo sólo la reducción de la cantidad y el estado. Si se tiene que devolver dinero se llamara a: **Shared/VoucherService::printVoucher** para la creación e impresión de uno. Cuando un producto pase a estado de commited, se debe cobrar el dinero que falta.
