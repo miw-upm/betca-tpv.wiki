@@ -136,7 +136,7 @@ Gestionar la cuenta de los clientes, con auto registro y recuperación de contra
 
 ## `(1) story: Customer Points`
 > **Autor: Jorge Andrés Álvarez Melchor**  
-> **GitHub:[https://github.com/joralvmel](joralvmel)**   
+> **GitHub:[joralvmel](https://github.com/joralvmel)**   
 > **User on commit: `joralvmel`**
 
 Gestionar los puntos de clientes. En función de la compra del usuario (de la cantidad) se darán una serie de puntos. Se almacena la fecha de la última vez que se añadieron puntos. Si durante un año, no se realizan compras, se pierden los puntos. Cuando se leen los puntos o se modifican, es un buen momento para comprobar su validez, pero existen otras opciones. Los puntos equivalen a dinero que se puede descontar en una compra, pero no puede superar al 50% del valor de la compra y hay un mínimo de puntos para canjear.
