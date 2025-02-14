@@ -283,9 +283,9 @@ enum OnlineOrderState{PREPARING, SENT, DELIVERED}
 ![](https://github.com/miw-upm/betca-tpv/blob/main/docs/online-order.png)
 
 ## `(1) story: Provider Orders`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: Oliver Rosario de Guzman**  
+> **GitHub:[Oliupm](https://github.com/Oliupm)**   
+> **User on commit: `Oliver R`**
 
 Gestión de pedidos. Se organizarán por proveedor, es decir, un pedido solo puede tener productos de un proveedor. Deberá tener una lista de artículos con una cantidad pedida. Un pedido sin cerrar se podrá eliminar. Se permite modificar la cantidad pedida, antes de cerrar el pedido. Se podrá cerrar un pedido, poniendo la cantidad que realmente llego a tienda. Un vez cerrado no se puede modificar ni eliminar.
 ```typescript
