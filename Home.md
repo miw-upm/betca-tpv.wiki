@@ -73,9 +73,9 @@ interface Budget {reference*:String; creationDate:LocalDate; shoppings:Shopping[
 - [ ] En el menú de presupuestos, permitir la visualización de presupuestos.
 
 ## `(2) story: Cashier`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: Julián Sánchez Fernández**  
+> **GitHub:[jdjuli](jdjuli)**   
+> **User on commit: `Julián Sánchez`**
 
 Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Permitir procesar los cierres de caja.
 - [ ] Si se pulsa en el menú de administración **Cash Movement**, abre un dialogo para realizar un movimiento de efectivo de caja. En el proceso de cierre de caja, existe el botón **Cash movement** que lanza el mismo dialogo. Solo se permite si la caja está abierta.
