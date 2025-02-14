@@ -60,8 +60,8 @@ interface Advertising{reference:String; articleBarcode:String; userMobile:String
 >* Las tallas podrían ser 0..60, se podrá configurar la distancia entre tallas, o "XXS", "XS", "S", "M", "L", "XL", "XXL", "XXXL", "Especial".
 
 ## `(1) story: Budgets`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
+> **Autor: Miguel Ángel Del Fresno Rodríguez**  
+> **GitHub:[madelfresno](madelfresno)**   
 > **User on commit: `???`**
 
 Gestionar los presupuestos. Es similar a un ticket, pero sin la gestión de pago.
