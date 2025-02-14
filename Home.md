@@ -84,9 +84,9 @@ Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Per
 - [ ] Después de buscar, muestra al principio de la página, los totales.
 
 ## `(2) (**) story: Complaints`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: Jorge Muñoz Pavón**  
+> **GitHub:[jorge.mpavon]**   
+> **User on commit: `jorgempavon`**
 
 Quejas de productos comprados. Son quejas por productos que no son satisfactorios, porque no cumplen las espectativas.
 ```typescript
