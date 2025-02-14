@@ -357,9 +357,9 @@ interface Staff{login:date; logout:date; user:User;}
 
 
 ## `(1) story: Stock Alarms`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: Alex Calvo Vergara**  
+> **GitHub:[TrueAlexCv](https://github.com/TrueAlexCv)**   
+> **User on commit: `TrueAlexCv`**
 
 Establecer valores mínimos (con nivel WARNING y CRITICAL) de un conjunto de artículos. Los warning-critical específicos predominan respecto a los genéricos.
 ```typescript
