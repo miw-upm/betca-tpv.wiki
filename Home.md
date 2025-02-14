@@ -450,7 +450,7 @@ Facilitar el seguimiento de artículos por falta de stock de los clientes. Cuand
 
 ## `(1) story: VAT Management`
 > **Autor: Denilsson Montoya  
-> **GitHub:[???](???)**   
+> **GitHub:[DenilssonMontoya](https://github.com/DenilssonMontoya)   
 > **User on commit: DenilssonMontoya
 
 Gestionar el Tax trimestral: A partir de un año y un trimestre introducido por el usuario, el sistema devolverá el calculo del Tax para ese trimestre asociado a cada uno de los tipos de Tax. El año se divide en cuatro trimestres. Dado un trimestre se debe calcular el baseTax y valueTax, de todos los artículos sumados, de todos los tickets creados en el trimestre de análisis, agrupados según los tres tipos de Tax:  SUPER_REDUCED("4"), REDUCED("10"), GENERAL("21").
