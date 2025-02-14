@@ -417,7 +417,7 @@ Asistencia técnica vía chat
 - [ ] El cliente inicia un chat realizando una consulta técnica sobre un producto. El Empleado ve los chats abiertos y puede contestar a las consultas realizadas.
 
 ## `(1) story: Tickets`
-> **Autor: ???**  
+> **Autor: Luis Castillo Elera**  
 > **GitHub:[???](???)**   
 > **User on commit: `???`**
 
