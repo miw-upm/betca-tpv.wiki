@@ -62,7 +62,7 @@ interface Advertising{reference:String; articleBarcode:String; userMobile:String
 ## `(1) story: Budgets`
 > **Autor: Miguel Ángel Del Fresno Rodríguez**  
 > **GitHub:[madelfresno](madelfresno)**   
-> **User on commit: `???`**
+> **User on commit: `madelfresno`**
 
 Gestionar los presupuestos. Es similar a un ticket, pero sin la gestión de pago.
 ```typescript
