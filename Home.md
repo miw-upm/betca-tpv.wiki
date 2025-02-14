@@ -6,7 +6,7 @@
 # Curso 2024-25. Enunciado de prácticas
 
 ## `story: TFM1`
-> **Titulo aproximado: Nightlife Trends 
+> **Titulo aproximado: Nightlife Trends
 > **Autor: Javier Aranda López   
 > **Autor: Sebastián Conde Blanco    
 > **Objetivo genérico:???**   
