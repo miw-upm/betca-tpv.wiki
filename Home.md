@@ -196,9 +196,9 @@ interface Rgpd{type:RgpdType, agreement:byte[], user:User}
 - [ ] Te deja subir el fichero con el texto y firma, y se le asocia al cliente un nivel.
 
 ## `(1) story: Gift Tickets`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: Natalia La Rosa Montero**  
+> **GitHub:[NataliaLM](NataliaLM)**   
+> **User on commit: `NataliaLM`**
 
 Es un documento que referencia a un ticket con una `reference` no predecible. Se puede añadir un mensaje personalizado. La `reference` se imprime con el código QR
 ```typescript
