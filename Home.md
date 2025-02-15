@@ -396,7 +396,7 @@ interface ArticleLoss {barcode:string; amount:number;}
 
 ## `(3) story: Stock Manager`
 > **Autor: ???**  
-> **GitHub:[???](???)**   
+> **GitHub:[](???)**   
 > **User on commit: `???`**
 
 Ayudar a gestionar el stock.  Permite realizar búsquedas variadas.
@@ -406,9 +406,9 @@ Ayudar a gestionar el stock.  Permite realizar búsquedas variadas.
 - [ ] Dado un producto, te dice cuando llegará a stock 0
 
 ## `(1) story: Tags`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: Ivan Esteban Vargas Martinez 
+> **GitHub:[IvanEsteban94](https://github.com/IvanEsteban94)**   
+> **User on commit: `IvanEsteban94`**
 
 Agrupar artículos. Una etiqueta, se referencia por un nombre.
 ```typescript
