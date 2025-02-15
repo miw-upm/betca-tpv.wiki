@@ -28,14 +28,14 @@
 
 ## `story: TFM4`
 > **Titulo aproximado: ???**  
-> **Autor: ???**    
+> **Autor: Brayan P. Vera Montoya**    
 > **Autor: ???**    
 > **Objetivo genérico:???**   
 > **Tecnologías: `Back-end: Spring` `Front-end: ???` `DataBase: ???` `Hosting: ???` ...**
 
 ## `story: TFM5`
 > **Titulo aproximado: ???**  
-> **Autor: ???**    
+> **Autor: Fernando Chavez**    
 > **Autor: ???**    
 > **Objetivo genérico:???**   
 > **Tecnologías: `Back-end: Spring` `Front-end: ???` `DataBase: ???` `Hosting: ???` ...**
