@@ -14,10 +14,10 @@
 
 ## `story: TFM2`
 > **Titulo aproximado: ???**  
-> **Autor: ???**   
-> **Autor: ???**    
+> **Autor: Victor Martín Díaz**   
+> **Autor: Saúl Eduardo Osorio Hernández**    
 > **Objetivo genérico:???**    
-> **Tecnologías: `Back-end: Spring` `Front-end: ???` `DataBase: ???` `Hosting: ???` ...**
+> **Tecnologías: `Back-end: Spring` `Front-end: Angular` `DataBase: ???` `Hosting: Render` ...**
 
 ## `story: TFM3`
 > **Titulo aproximado: ???**  
