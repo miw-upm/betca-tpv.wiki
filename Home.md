@@ -8,7 +8,7 @@
 ## `story: TFM1`
 > **Titulo aproximado: Nightlife Trends**  
 > **Autor: Javier Aranda López**   
-> **Autor: Sebastián Conde Blanco***   
+> **Autor: Sebastián Conde Blanco**   
 > **Objetivo genérico:???**   
 > **Tecnologías: `Back-end: Spring` `Front-end: Angular` `DataBase: PostgreSQL` `Hosting: Render` ...**
 
