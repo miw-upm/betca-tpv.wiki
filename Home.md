@@ -35,7 +35,7 @@
 
 ## `story: TFM5`
 > **Titulo aproximado: ???**  
-> **Autor: Fernando Chavez**    
+> **Autor: Alvaro Fernando Chavez Chavez**    
 > **Autor: ???**    
 > **Objetivo genérico:???**   
 > **Tecnologías: `Back-end: Spring` `Front-end: ???` `DataBase: ???` `Hosting: ???` ...**
