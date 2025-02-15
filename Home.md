@@ -20,11 +20,11 @@
 > **Tecnologías: `Back-end: Spring` `Front-end: Angular` `DataBase: ???` `Hosting: Render` ...**
 
 ## `story: TFM3`
-> **Titulo aproximado: ???**  
-> **Autor: ???**    
-> **Autor: ???**    
-> **Objetivo genérico:???**   
-> **Tecnologías: `Back-end: Spring` `Front-end: ???` `DataBase: ???` `Hosting: ???` ...**
+> **Titulo aproximado: Aplicaión Web de Un Foro Académico Para La Comunidad de Investigación**  
+> **Autor: Rafaela Borba Falcao Cirino**    
+> **Autor: Yanran Ye**    
+> **Objetivo genérico: Desarrollar uuna aplicación web de foro académico para la comunidad de investigación, permitiendo a los investigadores colaborar, compartir conocimientos y la resolución de duas.**   
+> **Tecnologías: `Back-end: Spring` `Front-end: Angular` `DataBase: PostgreSQL` `Hosting: Render` ...**
 
 ## `story: TFM4`
 > **Titulo aproximado: ???**  
