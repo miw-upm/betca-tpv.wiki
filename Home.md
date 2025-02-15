@@ -38,6 +38,13 @@
 > **Objetivo genérico:???**   
 > **Tecnologías: `Back-end: Spring` `Front-end: Angular` `DataBase: MongoDB` `Hosting: AWS` ...**
 
+## `story: TFM6`
+> **Titulo aproximado: ???**  
+> **Autor: Luis Castillo**    
+> **Autor: Denilsson Montoya**    
+> **Objetivo genérico:???**   
+> **Tecnologías:  ...**
+
 ## `story: TPV`
 > **Autor: Jesús Bernal**  
 > **GitHub: [@miw-upm](https://github.com/miw-upm)**   
@@ -431,9 +438,9 @@ Asistencia técnica vía chat
 - [ ] El cliente inicia un chat realizando una consulta técnica sobre un producto. El Empleado ve los chats abiertos y puede contestar a las consultas realizadas.
 
 ## `(1) story: Tickets`
-> **Autor: Luis Castillo Elera**  
-> **GitHub: [devcastlecix](https://github.com/devcastlecix)**   
-> **User on commit: `devcastlecix`**
+> **Autor: **  
+> **GitHub: **   
+> **User on commit: ``**
 
 Facilitar la lectura y modificación de tickets, permitiendo sólo la reducción de la cantidad y el estado. Si se tiene que devolver dinero se llamara a: **Shared/VoucherService::printVoucher** para la creación e impresión de uno. Cuando un producto pase a estado de commited, se debe cobrar el dinero que falta.
 - [ ] En el menú de administración, al pulsar **Tickets**, cambia la vista para su gestión.
@@ -463,9 +470,9 @@ Facilitar el seguimiento de artículos por falta de stock de los clientes. Cuand
 
 
 ## `(1) story: VAT Management`
-> **Autor: Denilsson Montoya  
-> **GitHub:[DenilssonMontoya](https://github.com/DenilssonMontoya)   
-> **User on commit: DenilssonMontoya
+> **Autor:  
+> **GitHub:
+> **User on commit: 
 
 Gestionar el Tax trimestral: A partir de un año y un trimestre introducido por el usuario, el sistema devolverá el calculo del Tax para ese trimestre asociado a cada uno de los tipos de Tax. El año se divide en cuatro trimestres. Dado un trimestre se debe calcular el baseTax y valueTax, de todos los artículos sumados, de todos los tickets creados en el trimestre de análisis, agrupados según los tres tipos de Tax:  SUPER_REDUCED("4"), REDUCED("10"), GENERAL("21").
 - [ ] Se solicita un trimestre de un año, y devuelve: año, trimestre, baseTax(0):?, baseTax(4):?, valueTax(4):?, baseTax(10):?, valueTax(10):?, baseTax(21):?, valueTax(21):?, totalBaseTax y totalValueTax.
