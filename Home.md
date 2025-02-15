@@ -406,8 +406,10 @@ Ayudar a gestionar el stock.  Permite realizar búsquedas variadas.
 - [ ] Dado un producto, te dice cuando llegará a stock 0
 
 ## `(1) story: Tags`
-> **Autor: Ivan Esteban Vargas Martinez 
+> **Autor: Ivan Esteban Vargas Martinez**
+
 > **GitHub:[IvanEsteban94](https://github.com/IvanEsteban94)**   
+
 > **User on commit: `IvanEsteban94`**
 
 Agrupar artículos. Una etiqueta, se referencia por un nombre.
