@@ -181,9 +181,9 @@ interface Review{user:User; article:Article; stars:number; opinion: string}
 - [ ] Implementar un método que devuelve los artículos mas valorados, debe situarse en Home, y se resuelve en el menú secundario `adviser - Popular`. Esta relacionada con la historia `News`
 
 ## `(2) story: Data Protection Act`
-> **Autor: ???**  
-> **GitHub:[???](???)**   
-> **User on commit: `???`**
+> **Autor: Sergio Sánchez**  
+> **GitHub: https://github.com/sergiobq0123**   
+> **User on commit: `sergiobq0123`**
 
 Ley de Protección de Datos. existen tres niveles:
 * Básico Se conceden permisos para registrar los datos única y exclusivamente para realizar correctamente la compra y envío de los productos de la tienda.
