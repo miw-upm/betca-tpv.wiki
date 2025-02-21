@@ -49,7 +49,7 @@
 > **Titulo aproximado: Company design system**  
 > **Autor: Adrián Alonso Ledesma**       
 > **Objetivo genérico:???**   
-> **Tecnologías:  `Back-end: Spring` `Front-end: Angular` `DataBase: ???` `Hosting: ???` ...**
+> **Tecnologías:  `Back-end: Spring` `Front-end: Angular y Lit` `DataBase: ???` `Hosting: ???` ...**
 
 ## `story: TPV`
 > **Autor: Jesús Bernal**  
