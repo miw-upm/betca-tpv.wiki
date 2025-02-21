@@ -46,11 +46,10 @@
 > **Tecnologías:  ...**
 
 ## `story: TFM7`
-> **Titulo aproximado: ???**  
-> **Autor: ???**    
-> **Autor: ???**    
+> **Titulo aproximado: Company design system**  
+> **Autor: Adrián Alonso Ledesma**       
 > **Objetivo genérico:???**   
-> **Tecnologías:  `Back-end: Spring` `Front-end: ???` `DataBase: ???` `Hosting: ???` ...**
+> **Tecnologías:  `Back-end: Spring` `Front-end: Angular` `DataBase: ???` `Hosting: ???` ...**
 
 ## `story: TPV`
 > **Autor: Jesús Bernal**  
