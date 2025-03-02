@@ -173,7 +173,10 @@ interface CustomerPoints{value:number; lastDate:date; user:User;}
 - [ ] Si un ticket está asociado a un usuario, en la impresión del ticket se le indica los puntos acumulados hasta el momento.
 - [ ] El usuario puede consultar los puntos dentro de su perfil.
 
-![image](https://github.com/user-attachments/assets/9fa61452-0271-48ef-b24b-074f43e91c82)
+![image](https://github.com/user-attachments/assets/32be03b6-3a62-4bbf-8f17-0b0874378734)
+![image](https://github.com/user-attachments/assets/8f43a415-c39d-449d-984d-c8362c6895f0)
+![image](https://github.com/user-attachments/assets/ecd5e1c3-581c-48ac-a600-8754d585ccd2)
+
 
 ## `(2) (**) story: Customer Reviews`
 > **Autor: YinanShangguan**  
