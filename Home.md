@@ -498,7 +498,7 @@ Gestionar los vales. En la tienda no se devuelve dinero, se dan vales. Su refere
 interface Voucher{reference*:String; value:BigDecimal; creationDate:LocalDate; dateOfUse:LocalDate; user:User}
 ```
 - [X] Realizar la creación y lectura. No se debe permitir el borrado ni cambiar su contenido.
-- [ ] Permitir la impresión de vales.
+- [X] Permitir la impresión de vales.
 - [ ] Permitir el consumo de un vale. Se debe asegurar previamente que el vale no ha sido ya consumido.
 - [ ] Implementar **Shared/VoucherService::printVoucher** en Angular. A partir de una cantidad, crea e imprime un vale.
 - [ ] Realizar una consulta de vales generados entre dos fechas, pendientes de ser consumidos.
