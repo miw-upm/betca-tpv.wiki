@@ -501,5 +501,5 @@ interface Voucher{reference*:String; value:BigDecimal; creationDate:LocalDate; d
 - [X] Permitir la impresión de vales.
 - [X] Permitir el consumo de un vale. Se debe asegurar previamente que el vale no ha sido ya consumido.
 - [X] Implementar **Shared/VoucherService::printVoucher** en Angular. A partir de una cantidad, crea e imprime un vale.
-- [ ] Realizar una consulta de vales generados entre dos fechas, pendientes de ser consumidos.
+- [X] Realizar una consulta de vales generados entre dos fechas, pendientes de ser consumidos.
 
