@@ -49,7 +49,7 @@
 > **Titulo aproximado: Company design system**  
 > **Autor: Adrián Alonso Ledesma**       
 > **Objetivo genérico: Desarrollar una librería de componentes accesibles, cumpliendo con el estándar WCAG 2.2 AA, documentada con Storybook e implementada como muestra en una aplicación de compras.**   
-> **Tecnologías:  `Back-end: Spring` `Front-end: Angular y Lit` `DataBase: MySQL` `Hosting: Render` ...**
+> **Tecnologías:  `Back-end: Spring` `Front-end: Angular y Lit` `DataBase: PostgreSQL` `Hosting: Render` ...**
 
 ## `story: TPV`
 > **Autor: Jesús Bernal**  
