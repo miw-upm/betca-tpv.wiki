@@ -16,7 +16,7 @@
 > **Titulo aproximado: sauvi**  
 > **Autor: Victor Martín Díaz**   
 > **Autor: Saúl Eduardo Osorio Hernández**    
-> **Objetivo genérico:???**    
+> **Objetivo genérico:Aplicación para la administración de activos e inversiones personales**    
 > **Tecnologías: `Back-end: Spring` `Front-end: Angular` `DataBase: MongoDB` `Hosting: AWS` ...**
 
 ## `story: TFM3`
