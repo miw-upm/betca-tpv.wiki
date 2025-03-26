@@ -13,11 +13,11 @@
 > **Tecnologías: `Back-end: Spring` `Front-end: Angular` `DataBase: PostgreSQL` `Hosting: Render` ...**
 
 ## `story: TFM2`
-> **Titulo aproximado: ???**  
+> **Titulo aproximado: sauvi**  
 > **Autor: Victor Martín Díaz**   
 > **Autor: Saúl Eduardo Osorio Hernández**    
 > **Objetivo genérico:???**    
-> **Tecnologías: `Back-end: Spring` `Front-end: Angular` `DataBase: ???` `Hosting: AWS` ...**
+> **Tecnologías: `Back-end: Spring` `Front-end: Angular` `DataBase: MongoDB` `Hosting: AWS` ...**
 
 ## `story: TFM3`
 > **Titulo aproximado: Aplicaión Web de Un Foro Académico Para La Comunidad de Investigación**  
