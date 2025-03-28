@@ -108,7 +108,7 @@ Registrar movimientos de caja: ingresos o extracciones de dinero de la caja. Per
 - [ ] Tiene un filtro para buscar el mes presente, un mes concreto, año presente o un año concreto.
 - [ ] Después de buscar, muestra al principio de la página, los totales.
 
-## `(2) (**) story: Complaints`
+## `(2) story: Complaints`
 > **Autor: Jorge Muñoz Pavón**  
 > **GitHub: [jorge.mpavon](jorge.mpavon)**   
 > **User on commit: `jorgempavon`**
@@ -117,9 +117,17 @@ Quejas de productos comprados. Son quejas por productos que no son satisfactorio
 ```typescript
 interface Complaint{id:string; registrationDate:date; mobile: number; barcode: string; description: string, state: OpenedClosed; reply: string;}
 ```
-- [ ] El cliente, una vez logeado, puede poner una reclamación.
-- [ ] El cliente puede ver sus quejas, y puede actualizar la descripción. Tambien puede eliminarla si se arrepiente.
-- [ ] El empleado (MANAGER y OPERATOR), puede establecer la respuesta y evolucionar a cerrado. En este caso, el cliente, ya no la puede eliminar.
+- [ ] Únicamente puede existir una queja abierta (con estado OPEN) para un único usuario y artículo. Es decir, si el usuario 66 tiene una 
+queja abierta para el artículo 12 , no podrá crear otra queja para ese mismo artículo hasta que la primera no haya pasado a estado cerrado.
+- [ ] Usuarios distintos pueden tener una queja abierta sobre el mismo artículo.
+- [ ] La lista de artículos mostrados para los clientes sobre los que poner queja son los artículos que han comprado y de los que poseen un ticket.
+- [ ] El identificador único de una queja consiste en un hash del barcode del artículo, el número del usuario y el estado de la queja.
+- [ ] El cliente, una vez logeado, puede poner una reclamación. Únicamente el cliente puede crear quejas.
+- [ ] El cliente puede ver sus quejas, y únicamente puede editar la descripción. También puede eliminarla si se arrepiente.
+- [ ] El cliente (CUSTOMER) no podrá visualizar, editar ni borrar una queja que pertenezca a otro usuario.
+- [ ] El ADMIN podrá editar (todos sus atributos) y eliminar cualquier queja.
+- [ ] El ADMIN y empleado empleado (MANAGER y OPERATOR) pueden visualizar cualquier listar y visualizar cualquier queja.
+- [ ] El empleado (MANAGER y OPERATOR), únicamente podrán editar de una quejala respuesta y evolucionar a cerrado. En este caso, el cliente, ya no la puede eliminar.
 
 ## `(3) story: Credit Line`
 > **Autor: ???**  
