@@ -119,7 +119,7 @@ interface Complaint{id:string; registrationDate:date; mobile: number; barcode: s
 ```
 - [ ] El cliente, una vez logeado, puede poner una reclamación.
 - [ ] El cliente puede ver sus quejas, y puede actualizar la descripción. Tambien puede eliminarla si se arrepiente.
-- [ ] El empleado (MANAGER), puede establecer la respuesta y se evoluciona a cerrado. En este caso, el cliente, ya no la puede eliminar.
+- [ ] El empleado (MANAGER y OPERATOR), puede establecer la respuesta y evolucionar a cerrado. En este caso, el cliente, ya no la puede eliminar.
 
 ## `(3) story: Credit Line`
 > **Autor: ???**  
