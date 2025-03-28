@@ -127,7 +127,7 @@ queja abierta para el artículo 12 , no podrá crear otra queja para ese mismo a
 - [ ] El cliente (CUSTOMER) no podrá visualizar, editar ni borrar una queja que pertenezca a otro usuario.
 - [ ] El ADMIN podrá editar (todos sus atributos) y eliminar cualquier queja.
 - [ ] El ADMIN y empleado empleado (MANAGER y OPERATOR) pueden visualizar cualquier listar y visualizar cualquier queja.
-- [ ] El empleado (MANAGER y OPERATOR), únicamente podrán editar de una quejala respuesta y evolucionar a cerrado. En este caso, el cliente, ya no la puede eliminar.
+- [ ] El empleado (MANAGER y OPERATOR), únicamente podrán editar de una queja la respuesta y evolucionar el estado a cerrado. En este caso, el cliente, ya no la puede eliminar.
 
 ## `(3) story: Credit Line`
 > **Autor: ???**  
