@@ -17,7 +17,7 @@
 > **Autor: Victor Martín Díaz**   
 > **Autor: Saúl Eduardo Osorio Hernández**    
 > **Objetivo genérico:Aplicación para la administración de activos e inversiones personales**    
-> **Tecnologías: `Back-end: Spring` `Front-end: Angular` `DataBase: MongoDB` `Hosting: AWS` ...**
+> **Tecnologías: `Back-end: Spring` `Front-end: React` `DataBase: MongoDB` `Hosting: AWS` ...**
 
 ## `story: TFM3`
 > **Titulo aproximado: Aplicaión Web de Un Foro Académico Para La Comunidad de Investigación**  
