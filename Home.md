@@ -27,10 +27,10 @@
 > **Tecnologías: `Back-end: Spring` `Front-end: Angular` `DataBase: PostgreSQL` `Hosting: Render` ...**
 
 ## `story: TFM4`
-> **Titulo aproximado: ???**  
+> **Titulo aproximado: Aplicacion Web de Envios de Paquetes**  
 > **Autor: Brayan P. Vera Montoya**    
 > **Objetivo genérico:???**   
-> **Tecnologías: `Back-end: Spring` `Front-end: Angular` `DataBase: ???` `Hosting: ???` ...**
+> **Tecnologías: `Back-end: Spring` `Front-end: Angular` `DataBase: Postgresql` `Hosting: On-Premises` ...**
 
 ## `story: TFM5`
 > **Titulo aproximado: ???**  
