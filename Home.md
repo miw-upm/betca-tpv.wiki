@@ -39,11 +39,11 @@
 > **Tecnologías: `Back-end: Spring` `Front-end: Angular` `DataBase: MongoDB` `Hosting: AWS` ...**
 
 ## `story: TFM6`
-> **Titulo aproximado: ???**  
+> **Titulo aproximado: Plataforma inmobiliaria-Invierte IO**  
 > **Autor: Luis Castillo**    
 > **Autor: Denilsson Montoya**    
 > **Objetivo genérico:???**   
-> **Tecnologías:  ...**
+> **Tecnologías: `Back-end: Spring` `Front-end: Angular` `DataBase: Postgresql` `Hosting: AWS` ...**
 
 ## `story: TFM7`
 > **Titulo aproximado: Company design system**  
