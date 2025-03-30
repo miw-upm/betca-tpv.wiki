@@ -30,7 +30,7 @@
 > **Titulo aproximado: Aplicacion Web de Envios de Paquetes**  
 > **Autor: Brayan P. Vera Montoya**    
 > **Objetivo genérico:???**   
-> **Tecnologías: `Back-end: Spring` `Front-end: Angular` `DataBase: Postgresql` `Hosting: On-Premises` ...**
+> **Tecnologías: `Back-end: Spring` `Front-end: Angular` `DataBase: Postgresql` `Hosting: On-Premises (VPS)` ...**
 
 ## `story: TFM5`
 > **Titulo aproximado: ???**  
